@@ -1,0 +1,802 @@
+[
+  {
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
+    "snippet": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+    "tier": 1
+  },
+  {
+    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
+    "snippet": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+    "tier": 1
+  },
+  {
+    "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
+    "snippet": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+    "tier": 1
+  },
+  {
+    "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+    "url": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Fri, 27 Nov 2026 13:00:00 +0000",
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Our 2027 Innovators Under 35 competition is now open Every year, MIT Technology Review honors 35 of the world’s brightest young scientists, entrepreneurs, and inventors in our Innovators Under 35 list.…",
+    "tier": 1
+  },
+  {
+    "title": "Our 2027 Innovators Under 35 competition is now open",
+    "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Fri, 27 Nov 2026 10:48:47 +0000",
+    "snippet": "Every year, the editors at MIT Technology Review select 35 of the world’s top young scientists, entrepreneurs, and inventors to honor as our newest class of Innovators Under 35. And starting today, our 2027 competition is officially open for nominations.  We’re on the hunt for researchers and founders who are engineering solutions to some of…",
+    "tier": 1
+  },
+  {
+    "title": "How cutting-edge prosthetics can help probe the human mind",
+    "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Fri, 27 Nov 2026 10:00:00 +0000",
+    "snippet": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand. Today, he uses his own experience to guide his practice as a trauma therapist. He’s also taking…",
+    "tier": 1
+  },
+  {
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "source": "The Verge AI",
+    "publishedAt": "2026-11-28T18:54:58.000Z",
+    "snippet": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading:\nDrag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate.\nAnd:\nMove this slider to make background",
+    "tier": 1
+  },
+  {
+    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+    "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+    "source": "The Verge AI",
+    "publishedAt": "2026-11-27T14:00:00.000Z",
+    "snippet": "Widgets, your way. | Photo: Allison Johnson / The Verge\t\n\nAside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.\nWhat I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to",
+    "tier": 1
+  },
+  {
+    "title": "AI data center boom strains construction labor across the U.S.",
+    "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Sat, 28 Nov 2026 14:00:01 GMT",
+    "snippet": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
+    "tier": 1
+  },
+  {
+    "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
+    "url": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Fri, 27 Nov 2026 18:46:20 GMT",
+    "snippet": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
+    "tier": 1
+  },
+  {
+    "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
+    "url": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Fri, 27 Nov 2026 16:43:14 GMT",
+    "snippet": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
+    "tier": 1
+  },
+  {
+    "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
+    "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Fri, 27 Nov 2026 12:00:22 GMT",
+    "snippet": "AI stocks have fallen in recent times as investors question the sustainability of the AI boom.",
+    "tier": 1
+  },
+  {
+    "title": "Tech rally lifts stock futures to wrap up a volatile week of trading",
+    "url": "https://www.cnbc.com/2026/11/27/tech-rally-lifts-stock-futures-to-wrap-up-a-volatile-week-of-trading.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Fri, 27 Nov 2026 11:55:41 GMT",
+    "snippet": "President Trump demands a probe into the GDP revision data.",
+    "tier": 1
+  },
+  {
+    "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
+    "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Fri, 27 Nov 2026 10:13:44 GMT",
+    "snippet": "Chinese stocks rebounded sharply after a rare intraday state media readout cheered investors as top policymakers pledged market liquidity support.",
+    "tier": 1
+  },
+  {
+    "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+    "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Fri, 27 Nov 2026 14:52:40 GMT",
+    "snippet": "SAP is reportedly considering cutting 10,000 jobs as it reshapes its software business around AI.",
+    "tier": 1
+  },
+  {
+    "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
+    "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+    "source": "CNBC Technology",
+    "publishedAt": "Fri, 27 Nov 2026 18:24:06 GMT",
+    "snippet": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
+    "tier": 1
+  },
+  {
+    "title": "Share infographic",
+    "url": "https://www2.deloitte.com/content/dam/insights/articles/2025/us188546_tt-26/content-images/US188546_Figure1.png",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.181Z",
+    "snippet": "But rapid adoption is only the surface. Innovation is compounding; forces aren’t simply additive, but multiplicative. Think of it as a flywheel: Better technology enables more applications. More applications generate more data. More data attracts more investment. More investment builds better infrastructure. Better infrastructure reduces costs. Lower costs enable more experimentation. Each improvement simultaneously accelerates all the others.",
+    "tier": 2
+  },
+  {
+    "title": "Digital Media Trends",
+    "url": "https://www2.deloitte.com/us/en/insights/industry/technology/digital-media-trends-consumption-habits-survey.html?icid=disidenav_digital-media-trends-consumption-habits-survey",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.183Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "FSI Predictions",
+    "url": "https://www2.deloitte.com/us/en/insights/industry/financial-services/financial-services-industry-predictions.html?icid=disidenav_financial-services-industry-predictions",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.183Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Human Capital Trends",
+    "url": "https://www2.deloitte.com/us/en/insights/topics/talent/human-capital-trends.html?icid=disidenav_human-capital-trends",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.183Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "TMT Predictions",
+    "url": "https://www2.deloitte.com/us/en/insights/industry/technology/technology-media-and-telecom-predictions.html?icid=disidenav_technology-media-and-telecom-predictions",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.183Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Weekly Global Economic Outlook",
+    "url": "https://www2.deloitte.com/us/en/insights/topics/economy/global-economic-outlook/weekly-update.html?icid=disidenav_weekly-update",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.183Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Deloitte Insights Magazine",
+    "url": "https://www2.deloitte.com/us/en/insights/deloitte-insights-magazine.html?icid=disidenav_deloitte-insights-magazine",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.183Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Top 10 Reading Guide",
+    "url": "https://www2.deloitte.com/us/en/insights/top-10-business-insights.html?icid=disidenav_top-10-business-insights",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Consumer Industry Center Home",
+    "url": "https://www2.deloitte.com/us/en/insights/research-centers/consumer-industry-center.html?icid=disidenav_consumer-industry-center",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Consumer Products",
+    "url": "https://www2.deloitte.com/us/en/insights/industry/consumer-products.html?icid=disidenav_consumer-products",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Hospitality & Airlines",
+    "url": "https://www2.deloitte.com/us/en/insights/research-centers/consumer-industry-center/hospitality.html?icid=disidenav_hospitality",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Retail, Wholesale & Distribution",
+    "url": "https://www2.deloitte.com/us/en/insights/industry/retail-distribution.html?icid=disidenav_retail-distribution",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Center for Integrated Research Home",
+    "url": "https://www2.deloitte.com/us/en/insights/research-centers/center-for-integrated-research.html?icid=disidenav_center-for-integrated-research",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Enterprise Growth & Innovation",
+    "url": "https://www2.deloitte.com/us/en/insights/research-centers/center-for-integrated-research/enterprise-growth-and-innovation.html?icid=disidenav_enterprise-growth-and-innovation",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Environmental & Social Issues",
+    "url": "https://www2.deloitte.com/us/en/insights/research-centers/center-for-integrated-research/environmental-and-social-issues.html?icid=disidenav_environmental-and-social-issues",
+    "source": "Deloitte AI Insights",
+    "publishedAt": "2026-11-29T03:31:07.184Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Agentic AI: The Insights You Need from Harvard Business Review",
+    "url": "https://store.hbr.org/product/agentic-ai-the-insights-you-need-from-harvard-business-review/10903?sku=10903-PBK-ENG",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.017Z",
+    "snippet": "Book",
+    "tier": 2
+  },
+  {
+    "title": "From Workforce Intelligence to Action",
+    "url": "https://hbr.org/sponsored/2026/11/from-workforce-intelligence-to-action",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.019Z",
+    "snippet": "Sponsor Content",
+    "tier": 2
+  },
+  {
+    "title": "Procurement 2030: Reimagining the Profession’s Role After AI Webinar",
+    "url": "https://hbr.org/sponsored/2026/11/procurement-2030-reimagining-the-professions-role-after-ai-webinar",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.019Z",
+    "snippet": "Sponsor Content",
+    "tier": 2
+  },
+  {
+    "title": "Is It Real or Is It AI? (Does It Matter?)",
+    "url": "https://store.hbr.org/product/is-it-real-or-is-it-ai-does-it-matter/9133?sku=9133-PDF-ENG",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.019Z",
+    "snippet": "Quick Case",
+    "tier": 2
+  },
+  {
+    "title": "Managing Yourself",
+    "url": "https://hbr.org/topic/managing-yourself",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.029Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Work-life Balance",
+    "url": "https://hbr.org/topic/work-life-balance",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.029Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Case Selections",
+    "url": "https://hbr.org/case-selections",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.030Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Account Settings",
+    "url": "https://hbr.org/my-library/settings",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.030Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Email Preferences",
+    "url": "https://hbr.org/my-library/preferences",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.030Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Magazine Archive",
+    "url": "https://hbr.org/magazine",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.039Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Article Reprints",
+    "url": "https://hbr.org/store/articles",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.039Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Magazine Issues",
+    "url": "https://hbr.org/store/magazine-issues",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.039Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "HBR Guide Series",
+    "url": "https://hbr.org/store/landing/guides",
+    "source": "Harvard Business Review AI",
+    "publishedAt": "2026-11-29T03:31:07.039Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "AI’s Future Is Still a Choice",
+    "url": "https://hai.stanford.edu/news/ais-future-is-still-a-choice",
+    "source": "Stanford HAI",
+    "publishedAt": "2026-11-29T03:31:17.597Z",
+    "snippet": "At Stanford HAI’s fall conference, experts explored how decisions about governance, work, and education can turn AI’s promise into broader public benefit.",
+    "tier": 2
+  },
+  {
+    "title": "AI-Enabled Video System Monitors ICU Patients for Early Signs of Delirium",
+    "url": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium",
+    "source": "Stanford HAI",
+    "publishedAt": "2026-11-29T03:31:17.597Z",
+    "snippet": "Computer vision experts have developed a 24/7 video monitoring system that tracks patient activity and helps doctors identify subtle signs of delirium.",
+    "tier": 2
+  },
+  {
+    "title": "Stanford HAI Backs Ambitious AI Projects with 2026 Hoffman-Yee Grants",
+    "url": "https://hai.stanford.edu/news/stanford-hai-backs-ambitious-ai-projects-with-2026-hoffman-yee-grants",
+    "source": "Stanford HAI",
+    "publishedAt": "2026-11-29T03:31:17.597Z",
+    "snippet": "Seven interdisciplinary research teams win a total of $3.5 million to pursue bold human-centered approaches to AI across medicine, science, law and education.",
+    "tier": 2
+  },
+  {
+    "title": "Research Teams Mine the Intersection of Neuroscience and AI",
+    "url": "https://hai.stanford.edu/news/research-teams-mine-the-intersection-of-neuroscience-and-ai",
+    "source": "Stanford HAI",
+    "publishedAt": "2026-11-29T03:31:17.597Z",
+    "snippet": "Wu Tsai Neuro and HAI are again teaming up to support efforts to better treat psychiatric disease, understand brain development, and improve AI models with inspiration from human experience.",
+    "tier": 2
+  },
+  {
+    "title": "Humans and AI Engage in Meaningful Collaborations",
+    "url": "https://hai.stanford.edu/news/humans-and-ai-engage-in-meaningful-collaborations",
+    "source": "Stanford HAI",
+    "publishedAt": "2026-11-29T03:31:17.597Z",
+    "snippet": "Analyzing thousands of human-AI conversations, a new study shows that people are turning to chatbots for increasingly critical tasks – and that productive outcomes depend on how the collaboration unfolds.",
+    "tier": 2
+  },
+  {
+    "title": "The AA Expands Zscaler Partnership to Strengthen Data Security and Secure Enterprise AI Adoption",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNblMyUVhoQ1NZM0I0ME5DN3ZfZV85ZklhOHo1QWVSUnFHTjVPVXd3dWFkUmh2ejgxNGRmT2FOdFNienplRlVXTHhNSklwU01HZ1I5ZnZkVmZ6WDNETEY4cW9jUVZUd0ZIQk81M3QyY1hTWlEzcC1kcDdPZlk5U1Y0S2NlTExSR2k1TjV1WEU4eFNJN2FHMDRvSzRxUjVCLUVJQThpN0podHNIUTdwNjhtSERid05YTFdDQkItT2Z3QklrZklMTHNWSlhoZVF1MlVZSEE?oc=5",
+    "source": "Cybersecurity Insiders",
+    "publishedAt": "Sat, 28 Nov 2026 16:49:39 GMT",
+    "snippet": "The AA Expands Zscaler Partnership to Strengthen Data Security and Secure Enterprise AI Adoption&nbsp;&nbsp;Cybersecurity Insiders",
+    "tier": 3
+  },
+  {
+    "title": "Rethinking the AI Revolution in Accounting Part 1 - AI Is Revolutionary: The Fundamentals of Business Are Not.",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOR25URXlsMWplTWxwSE9fVEJQVUJka3BvT1Z6SEt0LThRSXQxSnZtWlJiUVBGRVpfQTNLLWdhVkJkVXl1YXJVSXh1MUd2LVY3cEpaRHVyak1tdndTX0o1MXhfejhmOW9qeGRRdllITmJPbDdmQktDTE54MHZQUDJWWkh1ZUxRZVpyRnI1WUNkLTcwUXluTFdUOUxEVUVDWDJmMkJWZ3NhcFk2OE9PNWVrck02enk3ZFlJQWJaZ2lObTFjT0IySU5SeDFONzE5WUJUUE9wOVV1Q3BlUkR4b0g2bEhZWUlSZmMtdWo4NFlxZjZsZw?oc=5",
+    "source": "CPA Practice Advisor",
+    "publishedAt": "Sat, 28 Nov 2026 20:22:43 GMT",
+    "snippet": "Rethinking the AI Revolution in Accounting Part 1 - AI Is Revolutionary: The Fundamentals of Business Are Not.&nbsp;&nbsp;CPA Practice Advisor",
+    "tier": 3
+  },
+  {
+    "title": "AI-nativism: from AI tool to enterprise operating system",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTmxWb2tfeW9lcVRjZHE4RHMyUUFkZ182ZDFLLTNzNU5tOTBqVnlJcFJweHN6Q2ozZUU0RlZIM2J5anhBSVUxTHducGctbmxLemV4TUV0Z2JjYnh3Tno1VDdfdnhrVkhoNjF1MkhzLUY5dHNtdUNYN0RQc1FiRHRuX0FVYk82YWJIT3hLNEtVM2dfN18wNElRTEwwdWdHbW5DUDRibQ?oc=5",
+    "source": "Interesting Engineering",
+    "publishedAt": "Sat, 28 Nov 2026 09:01:00 GMT",
+    "snippet": "AI-nativism: from AI tool to enterprise operating system&nbsp;&nbsp;Interesting Engineering",
+    "tier": 3
+  },
+  {
+    "title": "ProCogia lands C$1.35M federal grant to scale enterprise AI agents",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQVpZbjhPeTJ4dVB5NHFtaURkRlJOcWkzRjFKU2Q3LTViMFFnZEZUU2p6ci05LTQ3NEIxQWlDaFRVb1JFR1V6Ny1jYXVGLTV0Mk9GQmVLMF9qMEp5Ry1WQTNaWlhwUGNvRk9fOWF2UjExOFVoZXRYY21qSmJXeU9mT0J5WUdnWF9zaEhkMFkwQ1VzQld6TjI0SVZsd3hHMlBNbVE?oc=5",
+    "source": "Dealroom",
+    "publishedAt": "Sat, 28 Nov 2026 18:15:57 GMT",
+    "snippet": "ProCogia lands C$1.35M federal grant to scale enterprise AI agents&nbsp;&nbsp;Dealroom",
+    "tier": 3
+  },
+  {
+    "title": "AI revolution comes at a human cost as technology sector sheds more than 226,000 jobs",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGlDSjIxeFRFX0JzUjl5TEdQeWxXdHdGbnU0NHVOVl9xbm5iTGdnTzZZWUkxQ1dyRFd5LXA4MHA1WWxBYUt5RGJ0cDUyUzFJblNRSUtVMUVhV0dMZFg4T2Y4bDZwVmNVYndQZG1TWTVJM2o1aDVzUndCWF9iRFZOMFRCZllfTjNFTktwN0ptZHFfMWtLQkRrNXFrck56Vk4weEd5TU5OV0pMMEMtbVFLWUtscXFaRjNNeHFBM1AwLTRKUQ?oc=5",
+    "source": "Digital Journal",
+    "publishedAt": "Sat, 28 Nov 2026 18:38:36 GMT",
+    "snippet": "AI revolution comes at a human cost as technology sector sheds more than 226,000 jobs&nbsp;&nbsp;Digital Journal",
+    "tier": 3
+  },
+  {
+    "title": "Fintech Penny Stock Jumps 21% as India's Largest Bank Upgrades Compliance Platform",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObVpYLTBJbngyQ3RrdjNRYTNQM1k4YlpyZUQ0VVBFT3pjbmZxaU5HNG9sZWNvMy02UmNpUlNnaGVVNDZRSkh0Z05wUnBwZ2dpMkxSVDBqQkVZdlFGR3ZKVTVTSWp3WEtRUlk3M2d0UjlGcVFqNDA1aUtxa19lRk5ZVm1tQ180QXRWb3ZIOGRaNXZTMWV5TXRLQ0VhdWVYRV9GaXlZTWtnNm5wRGpLVi1qcDJxTnI0eTgzRmhmZktPcjF1cFFSTkROQ1FnZWxuaGFKSVlmY1RlN0FhbUlxV29jVHV1SVl1YlpFXzBIQmJyM2RDdG5wQUoxYVFhZw?oc=5",
+    "source": "The Globe and Mail",
+    "publishedAt": "Sun, 29 Nov 2026 03:05:16 GMT",
+    "snippet": "Fintech Penny Stock Jumps 21% as India's Largest Bank Upgrades Compliance Platform&nbsp;&nbsp;The Globe and Mail",
+    "tier": 3
+  },
+  {
+    "title": "AI agents are coming for big business",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWpwNG9lMGRsOV9qaWw2bDdaMlV4TzhXbVpQZGFCMjlaRWlmT2Nfc0U4WlFHclJldENnX0dKVmJVQ0FFaUh0V3RKWl9odFByV09VZ294dW9SQVFuMEJmbE9FVmVKZFIyRndfQjQ1UFVpZWxaV2swdTE5aU5OZkxLSjJvYjM?oc=5",
+    "source": "Financial Times",
+    "publishedAt": "Sat, 28 Nov 2026 05:00:14 GMT",
+    "snippet": "AI agents are coming for big business&nbsp;&nbsp;Financial Times",
+    "tier": 3
+  },
+  {
+    "title": "ProCogia Recognized Amongst the Top AI Innovators in Canada’s Landmark $1 Billion Initiative",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOXN2WXEtcFNPUUtrVzdxSDl5djQ3cEw1em5NdlhOdlE3czk3S3g0aGtPLVBYNG1MN1MyeWszWU1jczM1c25ZYXhMTzhkdzF2Q3JiV00yeXA4Ni1mXzQ1UWUzV01lclByMnJzMHBYU2diQmZ4RXhWUklBTnk2QVBuWUw2Wi12QjEzcUZQZEhNS2g2NVlGWWxWMVZmSlhRMEFNVmFEdnZHWW9ETXo1QlVURU1yQThQUVl0R1ZMc2FJTUhKS0d5bUZPS0xGSlNpZ1U2NURWQlZKS2xRdk9GcW9Ncg?oc=5",
+    "source": "The Northwest Florida Daily News",
+    "publishedAt": "Sat, 28 Nov 2026 18:31:05 GMT",
+    "snippet": "ProCogia Recognized Amongst the Top AI Innovators in Canada’s Landmark $1 Billion Initiative&nbsp;&nbsp;The Northwest Florida Daily News",
+    "tier": 3
+  },
+  {
+    "title": "AI may shrink traditional IT maintenance, call centre markets: Nasscom",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMGFhTEdxWGUxUG9BcE11dlRhR2tNdGszY2tNclB3cFYyTmdLX0ZYWi1QRlI4b3FiOGllNEJUWDdsQ256emNQVENTLXI3RWdaMVVscGpLYmhlcWFFS1dkaU5TSVoxOS1ONHpXUkVkeDJhNXlrRkd2YnhqUEk0elMtR29ZSlktYmIzdmhoTGlQeFp3S0dzTWtiRDNGT3JfOGY4Z2R0OEdpWnFiWm5ZZmtENnhKdEx2S3QxdDY4aUhnT3ZHWjlhcHlHaTBuZnFoOU9Cbk5QczNDTkFqd9IB3wFBVV95cUxOV3cxOVdxTHVMRVM4NUthd0x2eXcwZTlvUVNSeXBudEFGaTNEQ0JQTG5xXzNYUEdnNnZuRm9pMWQ4Zk1IdFotZHV0RzRBM1JBOEJzRUhIYVZ2a3hYNS1UU0dnX24xQWdtaTE0WjVZVF83X1FQbnJyMVRxb0ItSHR3VUxJNjJZa2ltVTk3NnVfSW4wbmhRNjFlYmxlYzVvbE05VS1LZDZmSG5Lc0VKRTF0NThkQTlWTmtCeUwzVzZVR0JwdEVDZzlUR2dnM2RpY0xTNFEyZnZNMVBPXzRHM3p3?oc=5",
+    "source": "ET Enterprise AI",
+    "publishedAt": "Sat, 28 Nov 2026 16:58:14 GMT",
+    "snippet": "AI may shrink traditional IT maintenance, call centre markets: Nasscom&nbsp;&nbsp;ET Enterprise AI",
+    "tier": 3
+  },
+  {
+    "title": "Jason Selvin Appointed Head of AI Design & Engineering at GE Vernova",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbFMyYjR2bVRIdkFpekZzWVM0WW1ZSzY2RnNORExObEZScjhSWXNPaWpUWVkyLU9vdEE4Y3pIbDg1U0R6UlVJMmZtRUdGTXZuWmtFcElidWlFbzljN2ZuTkxkS2Nmb1dram9DZi10ZGlxcXYyeXpiNFZ5TnhyN0RWX3VuUmRxbVFDXzVYM21pQQ?oc=5",
+    "source": "https://hrtoday.in/",
+    "publishedAt": "Sat, 28 Nov 2026 15:02:07 GMT",
+    "snippet": "Jason Selvin Appointed Head of AI Design & Engineering at GE Vernova&nbsp;&nbsp;https://hrtoday.in/",
+    "tier": 3
+  },
+  {
+    "title": "Bloomberg: SAP Considers Cutting at Least 10,000 Jobs Amid AI Developments",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNWt0UmJyLXNqNzhuRm5lVTZfdE5YaEZ3NW44dzRKaU9vcXZ0WUJ1MzNkRHhvcUoxVTh6cVA4bnJ4b1Z0MDQzQU5lbVRVeHhwNlR5YWRrcUk0ejBpRWxvY1pDTTlzZk9wak53VGRfZmtkNnRVcC1KQjZwWmVYcG9SQkxOYTkzTlFDSjEwQjEwbUNHTmlKN1l6NjVBd1o?oc=5",
+    "source": "ForkLog",
+    "publishedAt": "Sat, 28 Nov 2026 14:15:00 GMT",
+    "snippet": "Bloomberg: SAP Considers Cutting at Least 10,000 Jobs Amid AI Developments&nbsp;&nbsp;ForkLog",
+    "tier": 3
+  },
+  {
+    "title": "ThaiCERT Warns of GT13 Hackers Using Agentic AI to Target Enterprise Systems",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9OX3JRODI5Vmxwcm12QkV3X0FpdlRUMzByOTlwZ2QyU0t1alJJb1ZzQ0VTbjhnX1JTaThVSURRbUlxNVlIQ3FUeDNVZWFUWWJQN09Zc0Nzak1zZlZfQy1iNTZ3?oc=5",
+    "source": "Nation Thailand",
+    "publishedAt": "Sat, 28 Nov 2026 04:53:00 GMT",
+    "snippet": "ThaiCERT Warns of GT13 Hackers Using Agentic AI to Target Enterprise Systems&nbsp;&nbsp;Nation Thailand",
+    "tier": 3
+  },
+  {
+    "title": "Meta-Learning Controller Enhances Isolation Forest Enterprise Financial Anomaly Detection Accuracy",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPenMwdldaakw0SkN1RzFPSzB3X0lLdVRXMmUtcmlIcTU4UkpfX3lyUVVRN05ZU0RuYnN5THc0aERsNGRjMm9aMHJZS3hHX3ZERmkxM0lEV2hLSHgyQ3JxZVZ3NHlvSTVvNGxaVC1aUnhmQXAxRlgydzNCVXY5emZtLW5uc2djbHNMa2JYYXhoTGtJbjkwYWFWWVV3WjItckFteWdfNy1kV2tOa0FHSVRxY1NXbURZNS1Cclk2ZWxNNkw?oc=5",
+    "source": "Bioengineer.org",
+    "publishedAt": "Sat, 28 Nov 2026 15:18:27 GMT",
+    "snippet": "Meta-Learning Controller Enhances Isolation Forest Enterprise Financial Anomaly Detection Accuracy&nbsp;&nbsp;Bioengineer.org",
+    "tier": 3
+  },
+  {
+    "title": "Three Indian-Origin Tech Executives Emerge as Potential Successors to Nvidia CEO Jensen Huang",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEprRnUtNHAzaEVKZ2Rsd0RBVEFoVm1iWGlfWGtqWFEtY08wZzloOWRPSW9NS1YtNzI1blZQMEN0N1hud3N2c0JaSEpKQTVvcVE2MTVfRkg4MDFXY3hweEh6SmtUbmU0VU5oaUFPMHZKTkluV2w3MWtfdE00SFVPYVdFWWtSMjFEOFRaZ2dLcDhMbVV1QXQ1T3JjMXF6dlZvNm5oMmZ5Xzk1MU5xeDI2R0VPZEFoSU83Qzh2c2lSVQ?oc=5",
+    "source": "INDIA New England News",
+    "publishedAt": "Sat, 28 Nov 2026 07:50:57 GMT",
+    "snippet": "Three Indian-Origin Tech Executives Emerge as Potential Successors to Nvidia CEO Jensen Huang&nbsp;&nbsp;INDIA New England News",
+    "tier": 3
+  },
+  {
+    "title": "Custom Server Pre-Configuration: How Tiansheng Cloud Delivers Ready-to-Deploy Hardware",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajYwU1FZQ2g1Tzc5aXM4aS1XN19RT0JrT3lKV1ZSRG0wYjFfRlVMcjdITTJxaEpCTFE4OHdDMnhBM2twdFY1Z2xvSkEzcVlIVHdpejJ4YXU0M05GRDVBMzVtNng5MUlTZFJUb2ZGbnZEYkNBLTNiWFN0TGRtcUpnV3RNd0JIWHRXZmlBV1JFSE5LWTlJeUkyRlQ4RlZ3bGQ3dmktUzdfSHJPVDRhTnFMNllhaEdSLWM?oc=5",
+    "source": "Carroll County Mirror-Democrat",
+    "publishedAt": "Sat, 28 Nov 2026 14:55:02 GMT",
+    "snippet": "Custom Server Pre-Configuration: How Tiansheng Cloud Delivers Ready-to-Deploy Hardware&nbsp;&nbsp;Carroll County Mirror-Democrat",
+    "tier": 3
+  },
+  {
+    "title": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5",
+    "source": "Maui Now",
+    "publishedAt": "Sat, 28 Nov 2026 22:00:00 GMT",
+    "snippet": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government&nbsp;&nbsp;Maui Now",
+    "tier": 3
+  },
+  {
+    "title": "An AI tightrope looms for Hochul",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHEzWXlUX0o2UldIOXJxdGZRREdvSmIyVl9ieWFMUnpKZFFHSzI5MDA2RnM5bXlUc01tQnlpUC1zVllPaHpCWFZ6WXZTaktzU2VaUzVTWFB1THFiQnpWdC1UUlYycnlPWjZCUXA1NUI4Qjd4WjA0Tjk0dEFKMnh4Ym9DWUh0ak8ySGc?oc=5",
+    "source": "Politico",
+    "publishedAt": "Sat, 28 Nov 2026 15:00:00 GMT",
+    "snippet": "An AI tightrope looms for Hochul&nbsp;&nbsp;Politico",
+    "tier": 3
+  },
+  {
+    "title": "Researchers Reveal Flaws in Widely Used AI Patent Data, Introduce More Accurate Alternative | Newswise",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmU5WHQySGYxQVhCOTFhbnc5N3lUZFFGNzdRMHRKNVUxMHZiZUJzUTkyX2JRWnhvRG9YS3ZZclpJak50MGVTRHZQQ3JqUm95bjRvZVNaSmtSa3dPUzhZbk5IaDR4SVBrNF81aDBpT0M5RW9leGtPLVF3VGlfVlV4bUhfQ1VaSldrbVlURjdHVHpqY2pyTVVfejJxSHpYdl8yLXhMUDlqVFIwbjV1VnlrMG9tbjZUODRHNEtaSGVZQ1d3d9IBwgFBVV95cUxPMmU5WHQySGYxQVhCOTFhbnc5N3lUZFFGNzdRMHRKNVUxMHZiZUJzUTkyX2JRWnhvRG9YS3ZZclpJak50MGVTRHZQQ3JqUm95bjRvZVNaSmtSa3dPUzhZbk5IaDR4SVBrNF81aDBpT0M5RW9leGtPLVF3VGlfVlV4bUhfQ1VaSldrbVlURjdHVHpqY2pyTVVfejJxSHpYdl8yLXhMUDlqVFIwbjV1VnlrMG9tbjZUODRHNEtaSGVZQ1d3dw?oc=5",
+    "source": "Newswise",
+    "publishedAt": "Sat, 28 Nov 2026 17:15:00 GMT",
+    "snippet": "Researchers Reveal Flaws in Widely Used AI Patent Data, Introduce More Accurate Alternative | Newswise&nbsp;&nbsp;Newswise",
+    "tier": 3
+  },
+  {
+    "title": "Rep. Pramila Jayapal Pitches Bank-Style Federal Charters for AI Companies",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGpXQ3F3cF8yQS1sYTYzN0QxNE1ZaWxkRnNjeHBqRGlzc1g1TklzNF9Xc1AzSDE0WHdSaDA4TVEyWXVIS3ZSTlNOdXdDTlNsZEZoTVdvV2hIU3lGdzZyU0NqUDJrb0tHcjZDWldES01HejZmQ2FGeEsyTWtRTG1rX0pCeG9mMXhkWTlzRlpRaS1BVnR0dHVHeWVFcms2dWhOZWNWMGQxcw?oc=5",
+    "source": "Broadband Breakfast",
+    "publishedAt": "Sat, 28 Nov 2026 16:09:03 GMT",
+    "snippet": "Rep. Pramila Jayapal Pitches Bank-Style Federal Charters for AI Companies&nbsp;&nbsp;Broadband Breakfast",
+    "tier": 3
+  },
+  {
+    "title": "Letitia James forms AI safety unit with six New York laws to enforce",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVk5Jc2Npc3F2Vl9kRGpVbmlUbElCb2pIeTVVeFI3dF9RdW80YWYyN2NKQUdYSlEtTndIYllodGZ0Y0RVZjN2MlFac3E0LXNqV3dDT3dkYjRMQndfVjFPT2RSRmlNeUoyeFVBZ2hoaWZRLTRoekNEbkp3aVhaRUg5bnlfNHJhOVRTSzZ0Q3g3Yw?oc=5",
+    "source": "PPC Land",
+    "publishedAt": "Sat, 28 Nov 2026 21:15:45 GMT",
+    "snippet": "Letitia James forms AI safety unit with six New York laws to enforce&nbsp;&nbsp;PPC Land",
+    "tier": 3
+  },
+  {
+    "title": "Global Privacy Assembly affirms AI agents must follow existing privacy law",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDF1bzBRWGNXckFzSDAyU0gwN213andiSHNVZDd0Q0prT0swVWRMOVR1MElxZGNuQnZiUTNnaGtWenRxS2lZTkMxN09Ua2M5WF9FXzU0OXFPcklWMEU4dFB6UllzUDVxUGdRaHdLaEx3NmtJeVBWajRVUllOTlpfR1RoZER6c3hWN0dZWllyemdTVnQ0QkVaLUZCMjB0NzU1YXJnMTdiQm9rcngy?oc=5",
+    "source": "Superpower Daily",
+    "publishedAt": "Sun, 29 Nov 2026 00:49:00 GMT",
+    "snippet": "Global Privacy Assembly affirms AI agents must follow existing privacy law&nbsp;&nbsp;Superpower Daily",
+    "tier": 3
+  },
+  {
+    "title": "AI ban, purchasing reforms at DOE causing massive supply delays in NYC classrooms",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOUI5YkpsN0ZsOUxVcEpuZnFPSXJpTjdUR0hnZU5qNGpqNEVFLUJnbUNfSDctRjVFTjB1UnpmYjJKVndCcVRhamlpLWNBaUR3anBBb0hybWY3N3ZhbERPcmV4aWxkNXh1QkdSQ2FiNXd4Y3BYMDRSaldaR3BZVEg2N1hpQk9YeVdkamx2bjljOVBWcjBTR29OaGMxNTdCSHlnYW9ad0x2NEYxellqSDJ5U3RBckpIcHNwak1TVw?oc=5",
+    "source": "New York Daily News",
+    "publishedAt": "Sat, 28 Nov 2026 17:36:17 GMT",
+    "snippet": "AI ban, purchasing reforms at DOE causing massive supply delays in NYC classrooms&nbsp;&nbsp;New York Daily News",
+    "tier": 3
+  },
+  {
+    "title": "Etsy Clarifies AI Policy After Independent Sellers Revolt Over Training Clause",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOemF6RUVVRk1lQTJLV1VReFZuOEpjM2dqdXRPOVRaWXQ3NjJ3dzc1d2J5UUZBQ2Fjb0FZX0M3MndRc0tmaDVHVGFIaVNkQ0RXa3VyUTVscUoybUIzd09QRk9taEJPaEtoWFVZc3YwQmYxY2w0VDlQdGdZUVQ1MGF6cWlxbDBLQmR5TzhqYzdPZEV2UQ?oc=5",
+    "source": "The Hype Magazine",
+    "publishedAt": "Sat, 28 Nov 2026 19:53:09 GMT",
+    "snippet": "Etsy Clarifies AI Policy After Independent Sellers Revolt Over Training Clause&nbsp;&nbsp;The Hype Magazine",
+    "tier": 3
+  },
+  {
+    "title": "Regulations on AI face obstacles in Congress",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZGxVRlVjYmpkLTg4UEhoRENtWlVLOWs5RTFnQzV1Tl93WEhCRzdXZ0dIMEhNYXctTjF5TnJOWDVPU1lKMXhvZmJCRE5PdTE0RTBEX2Q2VHFNQ0NValB5aHZId3pWcUZoYkhEblZxQlhYckR2VzlYV2gycDRqQWdCcmE1SDRYTml4ZFFWRzZYSzhNUQ?oc=5",
+    "source": "Northwest Arkansas Democrat-Gazette",
+    "publishedAt": "Sat, 28 Nov 2026 09:19:00 GMT",
+    "snippet": "Regulations on AI face obstacles in Congress&nbsp;&nbsp;Northwest Arkansas Democrat-Gazette",
+    "tier": 3
+  },
+  {
+    "title": "MCPS Proposes New Rules Governing AI Use by Students and Staff",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0VlU3VSSzBtbF83Tm4xRW9YUWJkdVR0VDVzNTN2eW5BOWZENEFkYVFtX3J3Ri1FanQ2Y3NPSWdyQ3hmT3JkWF9NY1ZFNHAwVEIwczIzYmtPOTlha05XRlFOdDVjNkRPR0gxdzBQeWtoU3hZRjBTZlR4TlEwOS1PQnQ5MldFcldkTG1yNWxHV25hZGY3UElUZTJNYw?oc=5",
+    "source": "The MoCo Show -",
+    "publishedAt": "Sat, 28 Nov 2026 16:00:55 GMT",
+    "snippet": "MCPS Proposes New Rules Governing AI Use by Students and Staff&nbsp;&nbsp;The MoCo Show -",
+    "tier": 3
+  },
+  {
+    "title": "Legislative briefing focuses on responsible AI policy, cy...",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3BBVkQ2S3RVUmhGOGRWV2g1M3ZKbU1PaDZjU3FoMnhkamdfVzBUSEZVQTZta2NMc05fLWpjdVBuSmtZMjlhZThIMFI0cXFfdzM4Q1RBMURCUnhoQnhuM0kzWHR5dGZZZzNVS25ESWstc1FFTk9Ec1Y0U0RFYm8tTXpyQ19BdGFrQXZhNmNtMkZidzM4S0J0em1KMnFncUpJYmM4Y2VBUHpxWkRsSTlVdUViSjlEMEljR2pF?oc=5",
+    "source": "London School of Business and Research (LSBR)",
+    "publishedAt": "Sat, 28 Nov 2026 22:00:00 GMT",
+    "snippet": "Legislative briefing focuses on responsible AI policy, cy...&nbsp;&nbsp;London School of Business and Research (LSBR)",
+    "tier": 3
+  },
+  {
+    "title": "Study Finds Only Fourteen Percent of Major Japanese Firms Disclose AI Ethics",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMDdvSUw0bWV3Z1ExS0RkYmo0RTBMY056b0hpZ2JRNEw0MzRJMDJTRGdLY0hPajYyMTFmcDhiejlLTzE2c09LSUFrUEFwREk5akNEZnBRNGxJQjVlQV8tOGo3MXhTZWREVGh2dXZjS2dlVnVSMVp5bGlFV2sxcTZYalFkWHVTNW5haXFhdTEwanNZQjJxT2hhMlF4Q2R3bjhzV0U0?oc=5",
+    "source": "Bioengineer.org",
+    "publishedAt": "Sat, 28 Nov 2026 17:58:33 GMT",
+    "snippet": "Study Finds Only Fourteen Percent of Major Japanese Firms Disclose AI Ethics&nbsp;&nbsp;Bioengineer.org",
+    "tier": 3
+  },
+  {
+    "title": "AI and the Energy Transition: Implications for U.S. Economic Growth and Inequality",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcU1Vb2pndW9kN3U5ZldEbDFvX3J2SWdlMHBoWWhaakJLQ3JwVllxZ045RkF1SWxfQjVMTlM4dTRtWVV5YWxVdDFKQlJWeEM1RXF6R1lCY25ON21aWExicEV3alctZVh4UExqNGwyOE1QR3MyUy1DbmY3QVNmZGtRYnpsbEJpMTJqQ0lwTGQtTnR3TnlINFJJUDhXeHdQb0JyUVZOeng5YWF0OEgwNVhxNFdEc2xGNlJsWk9YcA?oc=5",
+    "source": "Equitable Growth",
+    "publishedAt": "Sat, 28 Nov 2026 11:14:33 GMT",
+    "snippet": "AI and the Energy Transition: Implications for U.S. Economic Growth and Inequality&nbsp;&nbsp;Equitable Growth",
+    "tier": 3
+  },
+  {
+    "title": "N.J. wants tougher rules for AI chatbots. Could Big Tech benefit?",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZjVOVWJWRzZDX2xwTHNidS16NHlHYzlpQVhpcEJOS1pNNUVXS182S0VyOFJlUWFwa1BsNkQzdjRUSzVxZGNTMHpUZXpaNHVTdGpRYXB3My1PekFmQTd6SFJTckVNN0ZXTnlDUm52WkV3WVlfcVlhT0F5c1VHWFdSSHl0ekZRY29nY1N1eTJ6SUhpcUNDM2JtcWVTeC0zU2Z4N3Azc3M0eEstQzlQc3JYdEhyaHlodGMzdF9vemZnb3JNc01H?oc=5",
+    "source": "NJ.com",
+    "publishedAt": "Sat, 28 Nov 2026 11:30:00 GMT",
+    "snippet": "N.J. wants tougher rules for AI chatbots. Could Big Tech benefit?&nbsp;&nbsp;NJ.com",
+    "tier": 3
+  },
+  {
+    "title": "AI-enabled cyber risks drive changes in cyber insurance coverage",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQk5CTGFCLXJoQmNTXzJ1RnBVbkk1V3M5WFQ3SjJTSkdac2FoTklhT3piZ1N4dWFhNnk3YS13bW9FZnZzUzlYbUhKSDRqV1RlMXNLOHFoNkNyT1Q0LU9rbWYzVmVrV0hkZHh2ZTNTVVQ3OTl3cUNuU1FPSV93eXMzQ0VpbWd2Mm95eV8yVVo1WlJ4cHFjQ1E?oc=5",
+    "source": "Beinsure",
+    "publishedAt": "Sat, 28 Nov 2026 14:29:53 GMT",
+    "snippet": "AI-enabled cyber risks drive changes in cyber insurance coverage&nbsp;&nbsp;Beinsure",
+    "tier": 3
+  },
+  {
+    "title": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNUUtSHF1a2hNRGVmamhFUFpXVzdSWWRsNzJTdTJ1X2IwNTQtVEpSWHBleEZhSnJJanI3c3lLNy1DTkVyaDJtSnZjejRoNFR6SHFyWlowRFJvUXltTGZVN1FCNW53Vi14bEtrN3NKM29Jb2Z4bHFoVHFxc01RU0VHQjFSeEoyNkdDWjJpRTFFdUJBNjUt?oc=5",
+    "source": "Unite.AI",
+    "publishedAt": "Sun, 29 Nov 2026 02:54:02 GMT",
+    "snippet": "Arvica Cloud Secures US$28M Commitment for Queensland AI Data Centre&nbsp;&nbsp;Unite.AI",
+    "tier": 3
+  },
+  {
+    "title": "Startup Wrap: Saudi fintech and AI deals headline latest regional startup funding activity",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaUZxWDlhbjFkcDF4enpnbU9GelRzZXRrUnJFLUd5SkFSdGlxT1lMWGIwY1B5dmFaT1ZJdEo1eWVDU2JqZWRLT0stQVc1RmpZa0w1azlOR0toZjlIeEtUb3QxM0w0cHE4LV9rbVh2WkdxNjFHZTJLU2tQZzI2dlFmaGwxcWk4VmhEalo5cHFNY1VFR3FFMGc4ckUycGFRZzk5d1gyVENGcmNDZmp1dndJTW4xb3MydnBRa2ItNjhOUm1TWWFRbDJaaEVMMA?oc=5",
+    "source": "Arab News",
+    "publishedAt": "Sat, 28 Nov 2026 12:02:00 GMT",
+    "snippet": "Startup Wrap: Saudi fintech and AI deals headline latest regional startup funding activity&nbsp;&nbsp;Arab News",
+    "tier": 3
+  },
+  {
+    "title": "Firebird plans to double AI investment in Armenia to $8 billion: THIS WEEK IN BUSINESS",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlZHRxTzRjMTZCM21vRXpqMVo0Znh0R3VtVFVsZ3EzWmtJMDRNNHZjbVdKeU84UDRjNG16NlVKTW5jSWo1ZFpDQmN1MA?oc=5",
+    "source": "CIVILNET",
+    "publishedAt": "Sat, 28 Nov 2026 15:05:00 GMT",
+    "snippet": "Firebird plans to double AI investment in Armenia to $8 billion: THIS WEEK IN BUSINESS&nbsp;&nbsp;CIVILNET",
+    "tier": 3
+  },
+  {
+    "title": "YC's QM Lets You Swap Models After Refusal",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdkpJVmNsRFFqdkRXbTlnNnNHd1ZEX19naGR1Vlh4QmNWU1I0NWZWWUZKMkdJOTBFb2V2NW1KMnk1Y3ZyQnRTT3Z2LXMwQU15MTBNRkR5a0FXck9qUVNHZFpEdzVnMzNKejRqdjJFRlVjQjZsMWJWNlRSTGp2TkNmYU41Y3YwREt3OHZZSU42empXRXRnVmpYYmZaWFFCalJNeUdCYnZiLUc?oc=5",
+    "source": "StartupHub.ai",
+    "publishedAt": "Sat, 28 Nov 2026 15:32:52 GMT",
+    "snippet": "YC's QM Lets You Swap Models After Refusal&nbsp;&nbsp;StartupHub.ai",
+    "tier": 3
+  },
+  {
+    "title": "Korea Weighs Residency for Foreigners Investing 1 Billion Won in Startup Funds",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbmlsMHByZFQ1NUtWdWJLRnVqM3U3dHRsUGp1WFJEdDNtd2d3Q1QyNmhBelNyenZmSHpKZDMtOE9JLTlVWVN4VzkwdndlNFJsLTF1YmJ6ejNBY3BUS3VoV1A2MVUyblFUQTVvVkx5dFdCV2toeFhzaUVDSW96ekNuaHZDU08zVmdpeFBDVEJpWUdYdnAtZkZZMWI5VlBlRUhk?oc=5",
+    "source": "Seoul Economic Daily",
+    "publishedAt": "Sat, 28 Nov 2026 22:32:44 GMT",
+    "snippet": "Korea Weighs Residency for Foreigners Investing 1 Billion Won in Startup Funds&nbsp;&nbsp;Seoul Economic Daily",
+    "tier": 3
+  },
+  {
+    "title": "Global Fintech Investment Trends: How Startups Are Reshaping the Finan",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmVid2pVSWhoeVNrYWIzMFgyUVBycmN5Z2EyV1hGSENFcVlVWXVZZmUxVVRuU2NsNloyQWpZNTd6YVJsMklNRzd5aXc5X0ZFMVZHWkVWLXQzLVJfNS1rQlJia01RMmRGOFpTZGk5RmRFNEJlLXNTZmVMN1p2bnluX0gybmRTcWU2cTBkYmJRMWtLNDVveWRQeEpPejRodnJITE0zQWs3YWt1S2k2YWhRZmdpM1luYkI4X296TTdn?oc=5",
+    "source": "Spherical Insights",
+    "publishedAt": "Sat, 28 Nov 2026 15:17:30 GMT",
+    "snippet": "Global Fintech Investment Trends: How Startups Are Reshaping the Finan&nbsp;&nbsp;Spherical Insights",
+    "tier": 3
+  },
+  {
+    "title": "Dunzo co-founder Kabeer Biswas’s AI startup M reportedly raises $9 million",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQzlGQ3g5SDVkLURBWmhaQ3VjaTNFM290bFdvYmJ3M3kwUGswNnBwQUhUNjdVdTdER2lycjlzT1J2QjNnOVhLVUVJS3BZSzh2bnVTZ0M1MG1lV1VZS0Q4NWpGeTI4eC1aaVNueVA1eU82RWJST1pxemxqcWNNRDdwQnBZUFk1LWJLczlnZU1oTHFTY2FudlZhVDVtckdoSHR4SVB3NDladFo?oc=5",
+    "source": "CXO Digitalpulse",
+    "publishedAt": "Sat, 28 Nov 2026 10:47:10 GMT",
+    "snippet": "Dunzo co-founder Kabeer Biswas’s AI startup M reportedly raises $9 million&nbsp;&nbsp;CXO Digitalpulse",
+    "tier": 3
+  },
+  {
+    "title": "Kazakhstan plans $2 billion sovereign AI hub with Nvidia B300 chips",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUklEb1RYQjJsaUZrU3RQN3dkX0pmb2ZDR3Nic0hRNjNfbEFFNGw0Q2IyV0U5S1lwU0FDc3pJOERTckViM2l4RVBQcnpkcXcwZXloZHg3M293YVRONGZfTHc2Ylc0aW1WUHdtWU0teXFhU2F2Sm5DNThjbDc5RjRkbU1pNFl4aGpIRlJraTZJMFlzb0FmZ3FXVmQ1NFR3eGZKb2hJLXpwMDZNYUUxU2xQWDZzTzNXMnN1M0tNd0hra014V3Yyck1lQ3FxVjJqaHpUOUxQR0gwcE1LWERLSnRYT0pRMlF0QWthODI2WtIB8gFBVV95cUxPbUhZNU1EaWNhc2JFTFFLYlNKSlp3anJfOVRYYmlKYnNsc1R5NlhMSTBGenhJR1BwZUdyeVNzSmtJNVMtRlJaa3NSc052MU1CZjljamZfdHRKV2swUFdYcklkeGZpVEswcTJzZi1HMk5iUHBqXzhNdnVub0tOc08zWFBObXl4eHVWd0gxaEEyaVZhZTIzbXR0eWg0TzlPN25kZ1hpTmc2aDM4cEg4RTg3UUVsZXBudENsaVBlUVJlR0VsVjVIdHZZQzVXbnE1LWFEVTh4T0s1TWMyU3ozT3RjNHVGam9fVGtEa0F1bi0zTi1xdw?oc=5",
+    "source": "ET Datacenters",
+    "publishedAt": "Sat, 28 Nov 2026 03:33:45 GMT",
+    "snippet": "Kazakhstan plans $2 billion sovereign AI hub with Nvidia B300 chips&nbsp;&nbsp;ET Datacenters",
+    "tier": 3
+  },
+  {
+    "title": "Anthropic Shares Close Above IPO Price After Two Sessions Below It",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTnpzTG4wZk1RZDZOT3lCUTYtUllBdUFQTmRvQ1RpWjhqT2JucUx2amx2QTdXSkI0MnZsX3dvNDF3YTY2QTlONUxuMTJKUUZpcjlkVmJ3eGQwWk9DbTdKejNOcEtuZkxqOWVndFJLaVFQcjczNXhQQ3puWC1MVmEzV256elB6blItcDQyLVRkVEVWZw?oc=5",
+    "source": "Unite.AI",
+    "publishedAt": "Sat, 28 Nov 2026 03:36:04 GMT",
+    "snippet": "Anthropic Shares Close Above IPO Price After Two Sessions Below It&nbsp;&nbsp;Unite.AI",
+    "tier": 3
+  },
+  {
+    "title": "Groww expands AI assistant in more than 20 Indian languages",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY2FNLUlRbFVkTDlZdDFFYXlBS0I0WFNDTkdzT1FoNmVKdnZBSXRtcHpaeE1WMElGNTExR3k5Mnd6SVMwb0t6MG4wa2RuNTYtaTlJak5VdGJVQUF3S2FNQi1vazd4akdDcFY4S2VKeUozZUdXZFNUTG91bEs4ZTdtUnZWeThKbmI4QTkzNTNuaURQMGx4Q0RicG9nQ05RSE5URXFNMllUYUhvT3ZBQmRZazJqRi1WdDZkQmFtY0Z1bkw1NThDZWwtN3VLc9IB0AFBVV95cUxOTGNRajVxdC1sOS1xa1A2d2M1SXJTbTh0N3JINGxnV1UzeUdwdDMxOEVBWWhoLTRKc1VKbjJDN3A5Qm1Oa2hYNXl2TFNaSzZ3Zk40N3ZhMl8yTGRQV0dtMGJYNkxQb1NOZXB5VGdZV01sYXRJelNza1g4U1ZHT1NIajhnOEpCZkdLUzk3ajhoQnQtdW1DX0NzbkdIdTFmNW14OHJyaEdWMmo2TWdfNHdHOXk4ZGFaS1RITTd5Q29HeV9QVThtT0J4VldZZGZIR1hV?oc=5",
+    "source": "Business Standard",
+    "publishedAt": "Sat, 28 Nov 2026 10:27:14 GMT",
+    "snippet": "Groww expands AI assistant in more than 20 Indian languages&nbsp;&nbsp;Business Standard",
+    "tier": 3
+  },
+  {
+    "title": "The Startup Ecosystem Leaders 100: India’s Most Influential Leaders Supporting Innovation & Entrepreneurship – 2026",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMHMySnZ4cDNIaGF2YlpLY2l0MU4yUENhYTZIQXgwaWNkTldTNmw4X2doZWprQnlHeXZBdkRtaV9zcUd4Mk02Qm42WFV3TFVtV3QtS0NWVWcxdnRCTTdSejg2NWVfbGNDN0R2LTBSMWQ4RW56N3NDdU5LenBaUjZueF95M3dMYm5PSl96RFVOcFotR3F4ZE9EOFZYQWNWS1B0YWVsd0RhdVFaanEwdFg2LXhmb3NLSExIemFyQzhKdVdoeHpNYmNiaVRJMF9UTFRocW5iTGJoZEcyOXEzZUR6SVZOYVYxYjloQnc?oc=5",
+    "source": "Indian Startup Times",
+    "publishedAt": "Sat, 28 Nov 2026 13:39:13 GMT",
+    "snippet": "The Startup Ecosystem Leaders 100: India’s Most Influential Leaders Supporting Innovation & Entrepreneurship – 2026&nbsp;&nbsp;Indian Startup Times",
+    "tier": 3
+  },
+  {
+    "title": "Ramaphosa urges SA to ‘immerse itself’ in building AI-ready workforce",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQms2NkJXV0UwVmM3Wm1zWmdlQU9uTVZKdVpGSThXdjJvcWRlZ0RjN1ZBRXdGVmZ2VEcxN1pWbWMtVzNka0duajhvTHVfRGVzdjhjOHZVa3IxWWZwU2Y3THBYc0JyeUpGUXJSZnE0YWJCS0dsQXVwa29QZ1ctVUtCZmVLX3MtODNBQ21SUFF5aE1jY1ljd2ppNG45QWdjcVdTVnZ5Vl9mbzJjU21iQXpfY1VlN0FWVHRsYkVSS3Bxd3M?oc=5",
+    "source": "News24",
+    "publishedAt": "Sat, 28 Nov 2026 12:11:26 GMT",
+    "snippet": "Ramaphosa urges SA to ‘immerse itself’ in building AI-ready workforce&nbsp;&nbsp;News24",
+    "tier": 3
+  },
+  {
+    "title": "TiEcon Delhi-NCR 2026 to bring founders and investors together in December",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTUl4U3V0LWdJMDl6RUU5eDRNMHc1UEtOTWxwQW1BOFhvXzVoam5nZTZOdkk3Mkk1c1dtOGw2VjBZdHMxUGZ2M1M2Q2swZGhPcTB4Z2pUMmRlQld3Yk9Wd1VGSlk0enhJRXlYM29oYXk3b1NSd01JS0NfaE9JY2RLN202MVE4QkUxT3hRZlM4ekZTSzRlLW1QZFl2MXpPbzdvODJud3RYMA?oc=5",
+    "source": "varindia",
+    "publishedAt": "Sat, 28 Nov 2026 07:15:26 GMT",
+    "snippet": "TiEcon Delhi-NCR 2026 to bring founders and investors together in December&nbsp;&nbsp;varindia",
+    "tier": 3
+  },
+  {
+    "title": "An AI startup killed its job interview test because 'everybody was cheating'",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN3NvdW9Wd24tRXhTREhfOE1oRHpJTmo1NDRxSEdwbk9ZZ1FDNzdGV0lLOUlkaGNLTEwwV1hqaUFTNk5vMVFKUWtMb3d1aEJRN1FqazQwQ1lZLTJTN0cxOHBOcFZBNVg3TElGS19PR21YWXVIdHFFckNfUU1KTWlLR0xVVF9zd2NoYUloRXdrVngwamYy?oc=5",
+    "source": "Business Insider",
+    "publishedAt": "Sat, 28 Nov 2026 10:53:00 GMT",
+    "snippet": "An AI startup killed its job interview test because 'everybody was cheating'&nbsp;&nbsp;Business Insider",
+    "tier": 3
+  },
+  {
+    "title": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FoaUJHQ0R6c28wb1JHTlg3YnA3em44ZUZWNmUzNFVfV1dhV1BZX1dZb3lOSkdCWkZjWFl0LXVhQTRhQjFGUVZ6WGpmd01vZlgzbFRSY05QTE5OWV9HUEpRdlhNeVVNbTVGYnRyVEdKRTRnVU11VDlobS11TE52NklabWJXMENmZFNVek1uWS1LbUtyM1VfYQ?oc=5",
+    "source": "shattered.io",
+    "publishedAt": "Sat, 28 Nov 2026 12:35:21 GMT",
+    "snippet": "Tamara Lands $400M as Africa, Mideast Raise $552.6M&nbsp;&nbsp;shattered.io",
+    "tier": 3
+  },
+  {
+    "title": "AI agents could make Big Tech bigger",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSlVmMFluYVJJX1NyVkw3RV9FZE5TYlRkbGYyTmZZYktOUGhmRktLdnVXQ24zM2c1RV8zZU92R0oxb3NGWW9SMEtvRVJOVDlkUXViWG5GbVpNamN1WWFBX1NKN2tfU2lmN1ZGcFhKbmdPNzVBNC1YMmFRSEE3ODFjVWVyVDR6WFR2YWpxOVdRWdIBjwFBVV95cUxQSlVmMFluYVJJX1NyVkw3RV9FZE5TYlRkbGYyTmZZYktOUGhmRktLdnVXQ24zM2c1RV8zZU92R0oxb3NGWW9SMEtvRVJOVDlkUXViWG5GbVpNamN1WWFBX1NKN2tfU2lmN1ZGcFhKbmdPNzVBNC1YMmFRSEE3ODFjVWVyVDR6WFR2YWpxOVdRWQ?oc=5",
+    "source": "The Korea Times",
+    "publishedAt": "Sun, 29 Nov 2026 01:00:04 GMT",
+    "snippet": "AI agents could make Big Tech bigger&nbsp;&nbsp;The Korea Times",
+    "tier": 3
+  },
+  {
+    "title": "Switzerland Confirms First AI Agent Attacks on Critical Infrastructure",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyS2xzTDU3d2VQMHJWYUZNNEQ2U3FXd1k5d1M5RW5tRk52Y3dTVmI2NnBpRGhVWU5TTW4wSVlnX05naW5DWnlVeE83TkZ2ZEpmS0JIdG5wSXpkLUdiQm5kWlVsdS0teUd6SlIyRnJXWEVNWGFscnUzcFBxSdIBe0FVX3lxTFAyS2xzTDU3d2VQMHJWYUZNNEQ2U3FXd1k5d1M5RW5tRk52Y3dTVmI2NnBpRGhVWU5TTW4wSVlnX05naW5DWnlVeE83TkZ2ZEpmS0JIdG5wSXpkLUdiQm5kWlVsdS0teUd6SlIyRnJXWEVNWGFscnUzcFBxSQ?oc=5",
+    "source": "The Defense Post",
+    "publishedAt": "Sun, 29 Nov 2026 00:01:09 GMT",
+    "snippet": "Switzerland Confirms First AI Agent Attacks on Critical Infrastructure&nbsp;&nbsp;The Defense Post",
+    "tier": 3
+  },
+  {
+    "title": "Global Privacy Assembly tells AI agent makers privacy law already applies",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0tiUllZMnFjTjE4MUl4XzdFTUdaVi1ScXpldU9kTTZDd2xxV28wUnN0NzgyYXRqX04xajlmQkh1X3ctR2ZXVE5jY2RVM21Hb2FySmxJLTI5RDItMHdmWlU0RUNaWlhuOGhCZDF0ZnpvVkwzeUI1VXVkU0o3ZF9wNjE3WHpPTU54RDNJX0tKMkFrNV93akE?oc=5",
+    "source": "PPC Land",
+    "publishedAt": "Sat, 28 Nov 2026 21:35:45 GMT",
+    "snippet": "Global Privacy Assembly tells AI agent makers privacy law already applies&nbsp;&nbsp;PPC Land",
+    "tier": 3
+  },
+  {
+    "title": "Meta’s Muse Enters UK: The Consumer Agentic AI Race Is On",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObHc1ZUtFbVpqYlhjdEtLM0kwZVVib2trQ2tueUc3czA1ZnVBT09JWkFPVG11cVUySi1EaFd1SktfU2xWRkVCbzJDTTUzRVZibVkyZDBzZ1RpbTBqLU5lbWFVTzd1YmlJQjU5dG1ybHYtV2wwalJ4bjR1bk5FaVFXSHBhbUlfczRGa0FhWDB6dUJiMFZl?oc=5",
+    "source": "The Futurum Group",
+    "publishedAt": "Sat, 28 Nov 2026 12:12:40 GMT",
+    "snippet": "Meta’s Muse Enters UK: The Consumer Agentic AI Race Is On&nbsp;&nbsp;The Futurum Group",
+    "tier": 3
+  },
+  {
+    "title": "Stripe data: AI agents’ Black Friday shopping on Link included a $12,600 3D-printer haul",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9WaE5nS2tRV1ZncElSM3pMQmk4VTlhSEszVHBmY1F3TnZ3SzJZOGx6ZXVHWThyVVVKdVJlNzJWbndLQQ?oc=5",
+    "source": "Digg",
+    "publishedAt": "Sat, 28 Nov 2026 22:06:15 GMT",
+    "snippet": "Stripe data: AI agents’ Black Friday shopping on Link included a $12,600 3D-printer haul&nbsp;&nbsp;Digg",
+    "tier": 3
+  },
+  {
+    "title": "Agentic AI: The Threat Is More Real Than We Think!",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3Y2UzZVbXdtR0JrMG5paXAtLXlOYlYxMU0yOWhRRHhSU2dBMTVTdlVhU3FUMHg4bHRXOXBjd2JLUlo4SjhNSnNXdjVjUXppOUpzWE80Ty1SZU9FVmxIRVdDWjl5cWhyMnI0UklWTWk3LThnRl80eXFfUUFHV21fRUhPaGxoQXpGS1hRMk9RUUF0cmJDSGdDRk1vZGV0djAzVk5fMF9qYlVZc3JmdU5wNNIBsAFBVV95cUxPU3Y2UzZVbXdtR0JrMG5paXAtLXlOYlYxMU0yOWhRRHhSU2dBMTVTdlVhU3FUMHg4bHRXOXBjd2JLUlo4SjhNSnNXdjVjUXppOUpzWE80Ty1SZU9FVmxIRVdDWjl5cWhyMnI0UklWTWk3LThnRl80eXFfUUFHV21fRUhPaGxoQXpGS1hRMk9RUUF0cmJDSGdDRk1vZGV0djAzVk5fMF9qYlVZc3JmdU5wNA?oc=5",
+    "source": "Deccan Chronicle",
+    "publishedAt": "Sat, 28 Nov 2026 15:17:54 GMT",
+    "snippet": "Agentic AI: The Threat Is More Real Than We Think!&nbsp;&nbsp;Deccan Chronicle",
+    "tier": 3
+  }
+]
