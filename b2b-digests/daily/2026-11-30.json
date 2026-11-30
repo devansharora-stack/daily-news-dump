@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "type": "resource",
+  "topic": "AI-Era Attribution and Marketing Measurement",
+  "dayLabel": "Day 1 of 3",
+  "headline": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit via @sejournal, @gregjarboe",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
+  "keyNotes": [
+    "Surprisingly, even when an AI assistant recommends a brand, most people don't click directly from the AI; instead, 55.9% of those visits are currently counted as coming from regular search engines, making it hard for companies to see AI's true influence.",
+    "A new guide from the IAB (Interactive Advertising Bureau), a group that sets standards for online advertising, helps businesses figure out if a sale was truly made by a person, helped by AI, or mostly done by AI, by asking who created the initial interest, who made the final choice, and who completed the purchase.",
+    "It's crucial to understand that just because a marketing channel, like a search ad, *claims* a sale, it doesn't automatically *get credit* for creating the initial interest, especially when an AI might have been the real spark.",
+    "Many businesses (44%) are currently guessing how much AI influences their customers by looking at things like how many people search for their brand name or type their website address directly, because they lack better ways to track AI's role.",
+    "People who get brand ideas from AI assistants are 2.5 times more likely to visit that brand's website, and once there, they also look at almost twice as many pages (about 12 pages compared to 6.5 for others), showing AI's strong impact on customer interest."
+  ],
+  "question": "The article points out that AI can spark a customer's interest, but then traditional tracking often gives credit to something else, like a simple search for your brand name. In your own work, where might you be observing a customer action (like someone directly coming to your website or searching for your company) and assuming it's the *start* of their interest, when in reality, something else, perhaps even an AI, planted that seed much earlier?"
+}
