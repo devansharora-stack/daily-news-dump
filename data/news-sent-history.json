@@ -1,110 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://www.hntrends.com/2026/november.html",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/15/is-bad-news-for-jensen-huang-also-bad-news-for-the-ai-industry",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://openai.com/index/lvmh-media-division-partnership",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/15/indian-chip-startup-bharat-semi-lands-24m-seed-round-as-it-eyes-global-ai-sensor-market",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://www.wired.com/story/beware-the-new-ai-fueled-ransomware-boom",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://www.wired.com/story/no-pilots-few-air-traffic-controllers-what-could-go-wrong",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17938",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17696",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17820",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17880",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17515",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17338",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17796",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.18395",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17610",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.18392",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17814",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://jakub.jankiewicz.org/blog/ai-code-open-source",
-      "date": "2026-11-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17339",
-      "date": "2026-11-16"
-    },
-    {
       "key": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
       "date": "2026-11-17"
     },
@@ -1471,6 +1367,118 @@
     {
       "key": "https://hai.stanford.edu/news/humans-and-ai-engage-in-meaningful-collaborations",
       "date": "2026-11-29"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yYjh5UDhaeWhpZ1pQbDJ6aVA0QmVQbXBKV2dPVXRqN1dqNkRUaThnckUxallNVmFpbGRBNWQxVFMtWEJZdmkyeGZqeE1ZWTNpNmRIcjVoSW45SU1zVTBQbEFxU3hja1I0NFVJZUhJblBralZGbi12OQ",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMjRjZGYyaWVBLXBhbXIzc25DT29aWHZ4RDY2VWRiaWhtMzA1SHJudHBxV3hKamNZSWZtOV9IeUFJdGdidTFaSG9BUUhvMi1LWEpENXF6dkFqUW82R0hzM1RqQ2hPXzJHSmRpckFDalJSVWw4WlU0c3hLMVF3NDZocVR1M25pTGMzRzBOS0ljNU5Udl82TWk4X3E0QXV2WE14aGVfaHBwUTU",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbmRNVWFIY0ROV0twb3RFXzc3UVl5TFZJV095bHpZbXAxb0VZM0tFVHdSNkFIODVrdVdzX3dLM0dMYnc4STdmZW5FdU9iZEJxSGhXVmlJRUxubGV3cnE5cjJOa2VHc0lJSjlGTlhfWWppQWY1cWhtaTZ1ZVcwMmtNcWRVcDJsNi1VX3lxc1VFZ2xHb0hUaU5tQlhkaWJBM3RDV0M1MkpaTFNRbmpEYkozb2VqWHRQQXN5eHlEM9IBwgFBVV95cUxNRnRkcnd6ZHVDS2NrZVFEZ19MSm9Cd29iYkdLUnJ0TXBBS3hNTS1SeURhZWZOc1lPOVRydE0wOG5lSUt5eGtEV1BsWlBaMVNnWGF3bHNaU2ZYYnNKc3A0U1daZ1pNLUVRTUVrT0d6bDdtUE1Ja0ltU05CODRUUmFGNDR0eVJPSk8tU3lBWWVlUzNhSGNoTXpxV19ELTdtd0szYlhqYW9aX2FZSG9oRi1CTGdWZENDZ0xFMHpTSXI4Qmtkdw",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRXhGQTg2b2UzRktMMVY3RnlZSENvZVZqZlRnTmdqTDBLQTJZVFJ6ZHFXcUZEeGo5X2t0cjlxamE3dXJONllEZDltcXNjYVQwcnYtWGdrcUIxNERQb20tbVQtS1p0UTJZZGhSSWdBVnAycll6UlF4VVlNWGppMzVPNUlpR3FsMC1IX3Zld1JYYk5FX1VjY0VuT2phdnFSejV3aElLVkpEQzFleWlXbDhwMFUxdkRaOTkwREx6V0NXdTN6QQ",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjBwbkNGc0Q2MTlmZEtHTXAtRFNsdlJ2Uk1meG95V191bW9zSXdHT05GbURtMndNcE9ZeUt0WVNuQzVvUk5HTFBnUXRTRUQwU3RxckdRYl9lT2kwNDlYU1RYX2wwTW4tYzZlUXR5QlNmNG9QTkhRYnZBVU5oNGZfa0J1ZHFOZUUxYjNpaVNpR0dXbm04U2Mza3pLSngtUVdZUFhqZHl1LTdudw",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLWNoa3pNSGRYdk05MWt3bmowUGx3R1JpajJHTE5HNlJ0WTA4cWNRNEhjMDFUMDVzeTZSZlNfRktia1pjb09jdWdfajFkQ3ZiWDBPNEpaYVdobWNoZlhpR2hBaDBoU2FHYVJhVi05ZFk2STlqRHUyWG5tN3I4Wmhha25kbmhBVFhS",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1keWtEUEFNd0ZLcEViOEVtcTFFajhiS2Z3SnFGTm9JM1RQRmIwN0JRRjIzRXhkNDRsRXp1Ml9rUVZmQ0xkN3ctZWMtTVhZcG43VWNYWGdBajBhYlc0UzV1Y1JkanhDNmpaYWc",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUZMVzlhaURwZFZ2WjBtRUN2RVczMnF6RGdpcnhNRk1yY3NfOW9MeGEzN25mc2VTN1RXdERmNEQycmx1X1VsVDhCNzM5S3hTOEI0cTBJa0dVY20zd0hBbDRGS2IwWldmUk1TMkY4eDE3UVlzZFhWWVB2WnloaTdjcUw4cm50bkpwRkg4",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JSjBvSUFoLV9iTmFqMUcyUkM5LWNGQlNUM1lWVzJNWUV3UW1TY3VCemVMMC1rMVZRMXAxcE14cXdZNS1xNVE4XzVtNkFrb1dNUjc4aGx6RnJMaW1LNGpXd1g5WVdESXRFdXU4b1loWHNLdFdzd184SEZjZw",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTjkyb185a2JXaEowLTRsVWl5ay12eTFjcGgtcDBTaHQ3cTNkUUl4NWY5cEZIQ183Z0ZIM3poaHVIMHVqemxzbXAwV014WHpUVXlzMk5ab0J0VW5faEZldUtCdnF5MVZuWFJsVUVEdWdZY0dJQ3hiOVRSYVYtV0VhUTQ5VlZ5N2RrYl8wM0Z0RFpKQ2c5a0szcVgyZ19obGNtRkY4eDRZOA",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUVEpkMWJyVG1vdmlNMjJzaG52YkRpMG9TWEwyaTJrOUt5SXI2elh6bTQ4bEZPcGF5WEVvNDNnb0pwOUZrYnV6dTRPaDVXUUVEMldfQw",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOczdhRTBWWGpUeWpZVFNpekhwV1lWZXNsZl9PSVhlck1pZ0VpRVBvRERZd3lESlA1cDBjZFBXVDhnMzgtN25zYVFjckV1dWVMZ0t1ODZINFBlSFBiOXdOZV93VG5KWVFXbWFNQWk4VC1NY19hMHhYeHhaSTRaNmFwNGUzcF9KYXpRQmxhb18xYkxEY1JXNW5TQl90bjJ3X0Vua0E",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KZnpGT3kzcVQ0RlN5YmpVanFJSVlhaF9yWEczR3BaRlNOVHpuaHVweFJERktSUVQ3a01xanBROE1lblllazAzZ0VrQU15MFJCTG01NGFkVFBEa01wNXRHNGdFdXZWRF84c3hfQUVEb1ZTQQ",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQmFiQ2EwU2RsVDN6WXI3UGZiQVpKVlhvdmdTNWRPQUY0cHpNWTVWU1pFRHZ2cDdlN3Z0THpxZGowT1p0RFppQVBMNmFFeFF0QVdTZGxrdnNpNzYxeHFEcTJKQm9VQ3EwU2J2VXRZLVdMNEVxMEZlbV9ESlRGRGotdmo4TlpsNWh2TUFlNlhDU1BPTFFJcGNTamQwNUxTNEpGa1pZdlZhZmF4Rk9JbmpfUVJBR0VzbWlsNkE",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEVmRlVKWTBrdUM3d0Eza1hGSmNCR1ZCREpyNy1VRWtmMDZod3NfMldSNzlYMW1wRE1CcG93eHFOZURTTi13VDRJeTd4OTdSeG44QlhDN3d2cElJTFhENUpoMkVrdkt6OFdzclJEclpEdXVFNG1aSExDMC03VUxwTWs5dS1BU193TEFGV3pRWjN0MXNQa3ItdVZadGpWclQwaGp2VGhiekZUMjlIVG1Z",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVGFWQ3hybHFJUGlOSzA0RnU1RUwybjRyOWhzcjd1UkNRZ3BfRXN0S0x2N2tzYmkwODZzTnN1NTZqZWEtYy1nZzFxNUJRQzRPcEpNREFTVzJodG9Jbkt2UXg0ck0yN2RBVHlnbUpkTUdzM0hJQzZ2VlZMbDhLME45WVdXWnExbnVwSmtOdHEtb1JObG01b2lfaUlqV0laMmJkWUE",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRm5VTGVTU2FrRnV3THlyNV8wN0l6OXRmMU41TThwRVlobGtrN251eHBaTUk5dE15a3MwczFMdWZRY3ZHamRqWHBhRV9jLUYxaDZQZXBfcWdvY2Q0QVR3UDFnOFpfYmpvZ3F6TGI2Y051R1Zqek80c0tITTNfWDEyYkdQM3VNZWNyNW5neVhDd0hEcU9ucmxENXU4em9BdWdmYnB4LWJIQUR0ZXJCUU13",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVYS045SFhROWl1V0N5akFhWnFEbUtpSWx4Y1A0QUdpZlNkcG9wSDVDdF9HQzduaDkxR2dIeDMyWktKX1FYbzI5dG5qUWxVaXMzcS1xQWNZd1Z5Qi1WTUQ2RDRiV1lVVkZPYy01WGVOSlQyN2k2RVE5NWtqMDN2SEg2VDAzYXlnRHV0LWNkdmo3eEJVckYtalJrdW9vSnM",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUUJIeC1vSW1haTBGWHhaaVRWM0RGb3NXY0lfbFdUY1B5eUthU3pqRC1oWkpRWklqMjJJb1dXRDVBaVU5d0N0NXlxUkcyelhENjB4bGYxLUE0NHVudTktWUp0R1g5Z2c5ZnlydVJjNHl2Q1dkLVMwdDZaX0Y2cEE2clc4d1VlVFNHUld5QnBGaXhlMGxLSDNLSUIwT3pfejF4cnFWUnNtTUFqM1hGanRRSUE1OTZ0TkVDWnBUYQ",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://hai.stanford.edu/news/ai-enabled-video-system-monitors-icu-patients-for-early-signs-of-delirium",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUQzXzZFU2dCZjVnb3M3Q2pfWllPUURZOVk2RTVWNGVKQVZ2eWZJRkMtRTVvWE5XeGdOYlhXVExjT2o2NWR4Ulh1bGk5YXowRzJlQzFCNl9OUk82bzQ2RHBqeXdZMGF1YU10cGdGd1RwM3JoUmViMDhScEZOWF9iaVphZkZCZllMbXJUODBkbjltQ2o4Z256M2FkUWZ3ZHFRSkhHMEdyRzZwakttY09oZlhhZw",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wTmFWLTVlQ2NKRkVvZVRSNkY2YmxXN25kbjF2QnVkRDYxTkFLb0lENjlmdXo4Y3dSZ2dMSjlhWVRlLUdLY2t5SGFSWVFLdE9xNmRzdnhKOUc2WV9XZWhKQlFJRnhZVGxuUWtqdTJZVzVja2hNVE9aQnJR",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOU2JGNlRNcFh0Y1M1M3JqN1NNT0VTTHE1cG1uTzZmbEZPWF9RbHdoZ0hjU2FIQmZOQjhPa2tsNWp3QjV6S3hQbk9oa2w0MTB6Z1Y1dnh0bldxbXB6TDh5c1JSSTRBNUNhSkFvUnVEZzJoaVlDWW8xa2RNOG9kMHZFQ3FrNW5jVHdNT0FYcVNNYTFkZnRvUWZyb3gtdlJ5ZUlZVkg0MTl30gGrAUFVX3lxTE1NOVltaU9JNHpGR2J1N2xZMjNFMGt4dDBGZkktNC0wblBxd04wNnBnT0JpYk5qSUFCRDJBaVhoV0RncVIzZnZuM1JJbW54c3ZDNmN2dGFJTkFxalRBakk0OWwwaGhlREw3WFZobkk4RHE1TXp6cTVpQTlnaVpYT2RSbk9ETjJLdGpud1c0Z1NTYkE0ODBIRmZScUd3WTgzQmRLRFZZcHlKNk1xYw",
+      "date": "2026-11-30"
+    },
+    {
+      "key": "https://hai.stanford.edu/news/ais-future-is-still-a-choice",
+      "date": "2026-11-30"
     }
   ]
 }
