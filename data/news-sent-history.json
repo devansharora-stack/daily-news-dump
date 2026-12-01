@@ -1,106 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/openai-will-embed-apollo-researchers-to-investigate-ai-subversion",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.wired.com/story/nvidia-was-already-in-trouble-before-the-jensen-huang-mess",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://openai.com/index/the-kings-trust-and-openai",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.18098",
-      "date": "2026-11-17"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.17620",
-      "date": "2026-11-17"
-    },
-    {
       "key": "https://www.wired.com/story/nvidias-board-has-no-plans-to-reinstate-jensen-huang",
       "date": "2026-11-18"
     },
@@ -1479,6 +1379,114 @@
     {
       "key": "https://hai.stanford.edu/news/ais-future-is-still-a-choice",
       "date": "2026-11-30"
+    },
+    {
+      "key": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.35273",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.35492",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.35727",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.35773",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.35150",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.35494",
+      "date": "2026-12-01"
+    },
+    {
+      "key": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "date": "2026-12-01"
     }
   ]
 }
