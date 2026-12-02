@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "type": "resource",
+  "topic": "AI-Era Attribution and Marketing Measurement",
+  "dayLabel": "Day 3 of 3",
+  "headline": "Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/",
+  "keyNotes": [
+    "Surprisingly, a recent survey found that 82% of big companies are already using or planning to use special AI tools, called 'AI agents,' to help their information appear in AI-powered search results, a process known as 'Answer Engine Optimization' (AEO).",
+    "It's not enough to just start using these AI agents; the article stresses that companies also need to figure out how to measure if they are actually working and ensure the data these agents use is reliable.",
+    "Before expanding the use of AI agents, it's critical to identify and fix any 'data gaps' – essentially, missing or poor-quality information – because these AI tools depend on good data to perform well.",
+    "Companies face a big decision: whether to create their own AI agents from scratch ('build') or purchase them from a vendor ('buy'), and then decide who within the company will be responsible for managing them."
+  ],
+  "question": "The article highlights the importance of identifying and fixing 'data gaps' before using AI tools like 'AI agents' for better search results. Thinking about your own work, what specific pieces of information or data do you currently rely on that might be incomplete or inaccurate, and how might improving that data change your outcomes, even without AI?"
+}
