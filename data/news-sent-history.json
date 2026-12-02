@@ -1,118 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://www.wired.com/story/nvidias-board-has-no-plans-to-reinstate-jensen-huang",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://www.theverge.com/policy/1035410/doj-megaspeed-nvidia-investigation-update",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.19339",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://www.wired.com/story/wired-yearbook-2026-clement-delangue",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://openai.com/index/astra-law-6-2",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/revolut",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.19099",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://www.wired.com/story/ai-told-these-ex-google-guys-how-to-build-a-billion-dollar-weapons-business",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.18642",
-      "date": "2026-11-18"
-    },
-    {
-      "key": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "date": "2026-11-18"
-    },
-    {
       "key": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range",
       "date": "2026-11-19"
     },
@@ -1487,6 +1375,106 @@
     {
       "key": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
       "date": "2026-12-01"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.38503",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2611.38551",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "date": "2026-12-02"
+    },
+    {
+      "key": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai",
+      "date": "2026-12-02"
     }
   ]
 }
