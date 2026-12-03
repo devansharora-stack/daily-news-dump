@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "type": "recap-and-resource",
+  "recapTopic": "AI-Era Attribution and Marketing Measurement",
+  "recap": {
+    "intro": "Hey everyone! This week, we chatted all about how tricky it is to figure out if AI is helping our marketing efforts and how we can actually measure that impact.",
+    "bullets": [
+      "First, we saw that even when AI assistants give people brand ideas, it's super hard to track! A huge 55.9% of those visits get counted as coming from regular search, making AI's real influence almost invisible. It's like AI is doing a lot of the heavy lifting, making people 2.5 times more likely to visit a brand's site and look at way more pages (about 12 versus 6.5!), but we're often just guessing its impact, with 44% of businesses looking at things like direct website visits instead of actual AI credit.",
+      "Building on that, we learned that while AI's impact is often hidden, other marketing efforts can show clear wins. For example, Trustpilot saw a massive 229% jump in people filling out their online forms (that's what 'lead form completions' means – showing interest!) across nine different regions, thanks to LinkedIn. This shows how awesome it is when you *can* clearly see what's working, which makes the AI measurement problem even more urgent.",
+      "Finally, the big picture is that companies are already gearing up for a future where AI is everywhere in marketing. A surprising 82% of big companies are using or planning to use special AI tools, called 'AI agents,' to get their info into AI search results (that's 'Answer Engine Optimization' or AEO!). But here's the catch: for these AI agents to actually work and for us to know if they're doing a good job, we absolutely need to fix any 'data gaps' – basically, missing or bad information – and figure out how to measure their success before we go all-in."
+    ]
+  },
+  "recapResources": [
+    {
+      "headline": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit via @sejournal, @gregjarboe",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/"
+    },
+    {
+      "headline": "LinkedIn says Trustpilot's lead form completions rose 229% in nine markets",
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaS1scS1IS3V2STdBd29uS1lZQ3NrM1BXLVhfSmdNNllUZXRSSy1maTNqaTN4U1EzYkVnNTFrbEVzSC1pRHpmTnhTSENETUtnMG5ZWFZQeDNudmtEbUlLVHYyT0g5NVBSMVdIeERDcVVUTFpuSzBGOF8ya1E2d254RDVCZkh2NUNUYWc2dDRzVXlFMEFC?oc=5"
+    },
+    {
+      "headline": "Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/"
+    }
+  ],
+  "topic": "B2B SEO and Search Visibility",
+  "dayLabel": "Day 1 of 3 — Intro",
+  "headline": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+  "keyNotes": [
+    "Google constantly updates how it ranks websites, sometimes announcing a new major change (like the December 2026 update) just an hour after finishing a previous one (like November 2026). This means how your website appears in search results can shift frequently.",
+    "Even if you use Google's feedback tool to tell them about issues after a ranking update, they state this feedback won't automatically trigger manual adjustments for your specific website. So, direct complaints about individual pages won't necessarily change their ranking.",
+    "WordPress, a widely used tool for building websites, saw its share of all websites drop by nearly 5 percentage points in just one year, now powering 38.4% of sites. This means it's becoming less safe to assume a website uses common, pre-set tools for things like titles or sitemaps.",
+    "There's a surprising difference of opinion within Salesforce, a major tech company, regarding Search Engine Optimization (SEO), which helps websites appear in search results. Their CEO reportedly said \"goodbye SEO,\" while a company guide still calls it the \"foundation.\""
+  ],
+  "question": "The article highlights how even within a major company like Salesforce, there are conflicting views on the importance of Search Engine Optimization (SEO) – with the CEO saying \"goodbye\" while a guide calls it a \"foundation.\" In your own field, what's a core practice or tool that some might see as outdated or unnecessary, while others still consider it absolutely essential for achieving your goals?"
+}
