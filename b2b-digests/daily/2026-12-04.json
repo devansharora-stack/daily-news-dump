@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-04",
+  "type": "resource",
+  "topic": "B2B SEO and Search Visibility",
+  "dayLabel": "Day 2 of 3",
+  "headline": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note via @sejournal, @MattGSouthern",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
+  "keyNotes": [
+    "Even though Google treats pages that are 'not found' (404) and pages that are 'gone permanently' (410) the same when deciding if they should appear in search results, it will check pages marked as 'gone permanently' (410) less often.",
+    "This new information is helpful if you're getting rid of many old pages, like an archive of discontinued products, because using the 'gone permanently' (410) code can reduce how often Google checks those specific pages.",
+    "It's important not to block pages that are 'not found' (404) using a special file called 'robots.txt,' because Google needs to visit the page to understand its status.",
+    "When you remove pages from your website, you should also remove their links from your 'sitemap,' which is a list of all the pages on your site that you share with Google."
+  ],
+  "question": "The article mentions that if you have many old pages, like an archive of discontinued products, using a 'page gone' (410) code can make Google check them less often. If you were in charge of a website that needed to remove a large number of old items, how might this specific detail change your approach to cleaning up the site?"
+}
