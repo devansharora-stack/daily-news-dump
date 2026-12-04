@@ -1,0 +1,170 @@
+[
+  {
+    "headline": "Nvidia CEO Jensen Huang's credibility takes a beating in the Senate",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "theme": "Regulatory",
+    "summary": "Senators from both parties grilled Nvidia CEO Jensen Huang during Senate Banking Committee testimony over chip smuggling to China, his relationship with the Trump administration, and personal conduct issues. Huang admitted Nvidia couldn't reliably track its chips once sold to customers, blaming 'supply chain leakages.' The hearings raise serious questions about governance and export control enforcement at the most valuable AI chipmaker in the world."
+  },
+  {
+    "headline": "Warren says Jensen Huang lied to Congress and should be prosecuted",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "theme": "Regulatory",
+    "summary": "Senator Elizabeth Warren, the Senate Banking Committee's top Democrat, said she would discuss with colleagues referring Huang to the Justice Department for possible criminal prosecution. This escalation transforms the Nvidia saga from a corporate scandal into a potential legal crisis with implications for Nvidia's leadership, stock, and the broader AI supply chain."
+  },
+  {
+    "headline": "Jensen Huang says Nvidia board did not ask him to leave; resigned over code of conduct violation",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "theme": "Regulatory",
+    "summary": "Huang testified that he voluntarily resigned from Nvidia after breaching the company's code of conduct through an affair with a senior employee. The admission raises corporate governance questions about whether Nvidia's board exercised adequate oversight of its founder-CEO, relevant to any investor assessing leadership risk at the $2T+ company."
+  },
+  {
+    "headline": "Huang explains why Nvidia banned Malaysian data center operator Megaspeed in June 2025",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+    "theme": "Regulatory",
+    "summary": "Nvidia stopped supplying AI chips to Malaysian data center operator Megaspeed after the company resisted equipment inspections amid concerns about chip diversion to China. This reveals systemic weaknesses in export control enforcement for AI hardware and highlights the difficulty of policing the global AI chip supply chain through intermediary countries."
+  },
+  {
+    "headline": "GPU rental prices hold steady despite Nvidia turmoil — 'the most important indicator in AI hasn't turned red yet'",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "theme": "AI Strategy",
+    "summary": "Despite the political crisis engulfing Nvidia's leadership, closely watched GPU rental prices remain stable, suggesting the compute market sees no immediate disruption to supply. This is a key signal for enterprises and investors — demand for AI training and inference capacity continues unabated, and the market is pricing in Nvidia's continued dominance regardless of its governance crisis."
+  },
+  {
+    "headline": "Bitcoin prices plunge to two-year low after AI cryptography risk warnings",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+    "theme": "AI Risk",
+    "summary": "Bitcoin fell to around $52,000 — its lowest since September 2024 — after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle jointly backed government guidance to migrate to post-quantum cryptography amid undisclosed AI security risks. The NSA called on agencies to accelerate their transition, suggesting AI may be approaching the ability to compromise current encryption standards. This has massive implications for financial services, cybersecurity, and any business relying on current cryptographic protections."
+  },
+  {
+    "headline": "Anthropic, OpenAI, and tech giants push for urgent upgrade to advanced encryption",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+    "theme": "AI Risk",
+    "summary": "Eight major tech companies issued a joint statement calling for swift adoption of post-quantum cryptography standards following an NSA warning about 'recent discoveries' that pose a 'significant threat to cryptographic security.' The unprecedented coalition and urgency suggest that AI-driven threats to current encryption may be closer to reality than previously expected, requiring immediate enterprise attention to data protection strategies."
+  },
+  {
+    "headline": "Rumors of the encryption AI apocalypse keep coming",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "theme": "AI Risk",
+    "summary": "Cloudflare CEO Matthew Prince warned 'do not ignore this' as rumors swirled about unpublished Anthropic research potentially breaking fundamental encryption. While specifics remain undisclosed, the volume and credibility of warnings from industry leaders suggests enterprises should accelerate their post-quantum cryptography migration plans rather than wait for confirmed breaches."
+  },
+  {
+    "headline": "My AI shopping agent failed me on Black Friday",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+    "theme": "Agentic AI",
+    "summary": "The first major consumer test of AI shopping agents during Black Friday and Cyber Monday was a failure — agents that promised to browse, find deals, and autonomously make purchases couldn't reliably complete the checkout process. This is a real-world stress test exposing the gap between agentic AI marketing promises and actual capability, relevant to any retailer or consumer platform investing in agent-based commerce."
+  },
+  {
+    "headline": "OpenAI rolls out Dots agent to ChatGPT Plus subscribers",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "theme": "Agentic AI",
+    "summary": "OpenAI is expanding its 'Dots' autonomous agent feature to ChatGPT Plus subscribers, with a redesigned mobile interface featuring a dedicated tab for agent interactions. This represents OpenAI's move to make persistent, task-executing AI agents a mainstream consumer product rather than an enterprise-only feature."
+  },
+  {
+    "headline": "Zocdoc CEO preparing for a world without websites as AI agents reshape healthcare booking",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+    "theme": "Agentic AI",
+    "summary": "Zocdoc CEO Oliver Kharraz is now preparing for AI agents that could book appointments directly with doctors, bypassing traditional web interfaces — a shift from his stance a year ago when he dismissed the threat. This signals that even platform businesses with strong data moats are beginning to take agent-driven disintermediation seriously."
+  },
+  {
+    "headline": "Aikido quadruples valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+    "theme": "Funding & M&A",
+    "summary": "AI-powered cybersecurity startup Aikido reached a $4B valuation after quadrupling in value, with revenue growing 400% in 10 months to approximately $100 million. The velocity of growth underscores how AI-native security companies are capturing enterprise budgets as organizations face escalating AI-related threats."
+  },
+  {
+    "headline": "Intuit and OpenAI build NightFalcon to automate cybersecurity investigations",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "theme": "Enterprise ROI",
+    "summary": "Intuit partnered with OpenAI to build NightFalcon, a system that combines Intuit's business context with OpenAI's capabilities to automate security investigations and guide remediation of complex workflows. This is a concrete example of an enterprise deploying AI for security operations — a use case with measurable ROI through faster incident response and reduced analyst workload."
+  },
+  {
+    "headline": "Pillsbury law firm rethinks access to collective legal knowledge with AI",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "theme": "Enterprise ROI",
+    "summary": "Major law firm Pillsbury appointed a Chief AI Officer and is deploying AI to help lawyers draw on the firm's prior work product while keeping legal judgment in human hands. This illustrates how professional services firms are operationalizing AI for institutional knowledge retrieval — a high-value use case in knowledge-intensive industries."
+  },
+  {
+    "headline": "LinkedIn AI-generated posts jump from 30% to 42% despite crackdown efforts",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+    "theme": "AI Ethics & Trust",
+    "summary": "AI content detection company GPTZero found that LinkedIn posts written entirely by AI jumped from 30% in March to 42% in July, despite LinkedIn's May policy to limit AI-generated content visibility. This demonstrates that platform-level content moderation is failing to stem the tide of AI-generated material, with implications for trust, authenticity, and the value of professional social networks."
+  },
+  {
+    "headline": "Instagram cracks down on undisclosed realistic AI-generated content",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+    "theme": "AI Ethics & Trust",
+    "summary": "Instagram now requires AI-generated content that could be mistaken for authentic photos to carry an AI disclosure label. This is a significant policy shift for one of the world's largest visual platforms, setting a precedent for how social media companies handle synthetic content transparency at scale."
+  },
+  {
+    "headline": "OpenAI slapped with UN human rights complaint over AI climate pollution",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+    "theme": "AI Ethics & Trust",
+    "summary": "A complaint filed with the UN Human Rights Council alleges OpenAI is failing to prevent human rights harms from the climate impact of energy-hungry AI data centers. The complaint argues OpenAI's planned data center expansion through the end of the decade will significantly increase emissions, establishing a new legal and reputational risk vector for AI companies around environmental accountability."
+  },
+  {
+    "headline": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+    "theme": "AI Risk",
+    "summary": "Amazon is requiring sellers of AI-enabled toys to obtain pre-approval before listing products after researchers discovered multiple AI chatbot toys lacked appropriate guardrails for interacting with children. This highlights the AI safety gap in consumer products and the emerging regulatory and liability risks for retailers and manufacturers deploying generative AI in products for vulnerable users."
+  },
+  {
+    "headline": "Vibe-coding startups integrate advertising for growth, but spam risks loom",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "theme": "AI Strategy",
+    "summary": "Google-backed Emergent and Replit are integrating Google Ads into AI coding platforms to help users attract customers for apps they build. This creates a new monetization model for AI-generated software but raises concerns about a flood of low-quality, ad-supported applications — potentially creating an AI-generated app spam problem."
+  },
+  {
+    "headline": "Rethinking governance for AI at scale",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+    "theme": "AI Strategy",
+    "summary": "MIT Technology Review examines how AI governance frameworks need to evolve as organizations scale their deployments, arguing that the best governance is 'almost invisible' — embedded into systems rather than bolted on. With Gartner predicting AI will resolve 80% of common customer service issues by 2029, enterprises need governance models that can handle the transition from AI assistance to AI autonomy."
+  },
+  {
+    "headline": "Joint statement on transition to post-quantum cryptography from eight tech giants",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "theme": "AI Risk",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly backed the U.S. government's call for faster adoption of NIST's post-quantum cryptography standards. The unprecedented coalition of AI and cloud providers signals that the threat to current encryption from AI advances is being treated as an industry-wide emergency requiring coordinated action."
+  },
+  {
+    "headline": "How OpenAI measures alignment in its AI models",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "theme": "AI Ethics & Trust",
+    "summary": "OpenAI published its framework for measuring AI alignment through static evaluations, real-time monitoring during training and deployment, and adversarial auditing — while acknowledging where each approach falls short. This transparency is relevant for enterprise buyers evaluating AI safety claims and for regulators developing compliance standards."
+  },
+  {
+    "headline": "The Jensen Huang scandal has only gotten worse since his return",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+    "theme": "Regulatory",
+    "summary": "New information has emerged about Huang's and Nvidia's alleged entanglements as the former CEO spent his week testifying before Congress. The expanding scope of the scandal creates ongoing uncertainty for Nvidia investors and customers who depend on the company's dominant position in AI infrastructure."
+  },
+  {
+    "headline": "AI has so many problems — local AI might solve them all",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+    "theme": "AI Strategy",
+    "summary": "Wired makes the case for running AI models locally rather than through cloud providers, citing privacy breaches, hacking risks, and corporate control concerns. For enterprises handling sensitive data, local AI deployment is increasingly viable and may become a competitive differentiator as encryption threats and data sovereignty concerns intensify."
+  }
+]
