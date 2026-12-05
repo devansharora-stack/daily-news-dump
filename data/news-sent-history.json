@@ -1,110 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1035384/anthropic-ipo-trading-nasdaq",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/hebbia",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://openai.com/index/introducing-medchembench",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://openai.com/index/combatting-adversarial-distillation",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25325",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25839",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25841",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25184",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25905",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25590",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25492",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.25109",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building",
-      "date": "2026-11-21"
-    },
-    {
-      "key": "https://www.wired.com/story/muse-is-unleashing-a-world-of-pettiness-on-instagram",
-      "date": "2026-11-21"
-    },
-    {
       "key": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html",
       "date": "2026-11-22"
     },
@@ -1455,6 +1351,110 @@
     {
       "key": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all",
       "date": "2026-12-04"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://openai.com/index/expanding-ai-access-california-government",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.wired.com/story/jensen-huangs-story-keeps-changing",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.04441",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.04464",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.04538",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.04866",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.05459",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.05529",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.05155",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.05434",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.05227",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.04590",
+      "date": "2026-12-05"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.05484",
+      "date": "2026-12-05"
     }
   ]
 }

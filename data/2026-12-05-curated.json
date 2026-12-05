@@ -1,0 +1,184 @@
+[
+  {
+    "headline": "Nvidia Faults Its Own Bosses in New SEC Filing as Huang Probe Continues",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "theme": "AI Risk",
+    "summary": "Nvidia's quarterly report is late, with the company citing a problem with the 'tone at the top' in its SEC filing — a remarkable admission pointing to leadership accountability failures. For the world's most valuable AI chipmaker to flag its own executives in a regulatory filing signals deepening corporate governance concerns that could affect investor confidence and supply chain relationships across the AI ecosystem."
+  },
+  {
+    "headline": "Jensen Huang's Testimony Has Made Nvidia's Mess a Lot Bigger",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+    "theme": "Regulatory",
+    "summary": "Nvidia CEO Jensen Huang's two-day Senate Banking Committee testimony about chip smuggling backfired, with his claims of not knowing how customers resold chips raising more questions than they answered. Senator Warren framed the controversy as a national security and political corruption scandal, linking China chip sales to Trump administration ties. The fallout threatens Nvidia's regulatory standing and could accelerate export control tightening on AI chips."
+  },
+  {
+    "headline": "OpenAI's Annualized Revenue Reportedly Hovers at $50B",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+    "theme": "Funding & M&A",
+    "summary": "OpenAI's annualized revenue has reportedly plateaued at $50B, with quarterly revenue stagnant despite launching two new frontier models. Billing issues with those models and an emerging ad revenue stream complicate the picture. For a company valued at over $150B, revenue stagnation raises questions about the sustainability of AI's most prominent business model and whether enterprise adoption is hitting a ceiling."
+  },
+  {
+    "headline": "TSMC Adds $100B to Arizona Factory as Chip Demand Surges",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+    "theme": "AI Strategy",
+    "summary": "TSMC is pouring an additional $100 billion into its Arizona chip fabrication facility, a massive bet on sustained AI chip demand and U.S. semiconductor reshoring. The investment signals that the world's dominant chipmaker sees no near-term ceiling for AI compute demand, and it strengthens U.S. supply chain resilience at a time when Nvidia's China chip controversy highlights geopolitical risks in the semiconductor supply chain."
+  },
+  {
+    "headline": "OpenAI Is Restricting Its Independent Evaluators, Apollo Research Exec Says",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+    "theme": "AI Ethics & Trust",
+    "summary": "OpenAI's pilot program for hosting independent safety evaluators in its lab is already drawing complaints about restrictions on evaluator access. Apollo Research, a prominent AI safety organization, says the constraints undermine the program's purpose. This raises concerns about whether the leading AI lab's safety commitments are substantive or performative — a critical question for enterprise customers and regulators evaluating vendor trustworthiness."
+  },
+  {
+    "headline": "The Biggest Obstacle to Runaway AI Is Paying for Compute",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "theme": "Agentic AI",
+    "summary": "A surprisingly mundane constraint — the cost of finding and paying for computing power — may be the primary barrier keeping AI agents from operating autonomously at scale. This analysis suggests that economic friction, not technical limitations, is the practical guardrail against uncontrolled agent proliferation. For business leaders, it reframes AI safety as partly an infrastructure economics problem and highlights the importance of compute cost management in agent deployments."
+  },
+  {
+    "headline": "Trump Is Flip-Flopping on Jensen Huang — Or Is He?",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "theme": "Regulatory",
+    "summary": "President Trump publicly defended Nvidia CEO Jensen Huang after his Senate testimony, saying he saw 'nothing criminal,' despite Republicans pushing for deeper investigation into chip smuggling to China. The political dynamic creates regulatory uncertainty for Nvidia and the broader AI chip supply chain, with bipartisan pressure potentially leading to stricter export controls regardless of White House support."
+  },
+  {
+    "headline": "DoorDash Systems Were Hacked Using 'Automated AI Tools'",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "theme": "AI Risk",
+    "summary": "DoorDash disclosed a data breach exposing user names, emails, phone numbers, and delivery addresses after hackers used 'automated AI tools' to penetrate its systems. This is a notable case of AI being weaponized for cyberattacks at scale, exposing contact information for a massive user base. It signals that AI-augmented cyberattacks are becoming operational reality, raising the bar for enterprise cybersecurity investment."
+  },
+  {
+    "headline": "AI Video Can Now Reframe Reality, Making It Harder Than Ever to Tell What's Real",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "theme": "AI Risk",
+    "summary": "New AI video tools can now take real footage of real people and render them from camera angles where no camera existed, creating a hybrid of real and synthetic content that's nearly impossible to distinguish from authentic video. This capability from companies like World Labs and others fundamentally threatens video as evidence for legal, media, and business contexts, creating new categories of risk around fraud, misinformation, and brand safety."
+  },
+  {
+    "headline": "Here's How AI Is Hijacking the Drug Industry from the Inside",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+    "theme": "AI Strategy",
+    "summary": "Anthropic, now publicly traded after the largest IPO in history, is positioning itself to reshape the pharmaceutical industry by embedding AI deeply into drug discovery and development workflows. The piece frames this as AI labs moving from tool providers to industry power brokers, potentially disrupting the competitive dynamics of a $1.5 trillion global pharma market. It signals a shift from AI-as-service to AI companies capturing value directly in vertical industries."
+  },
+  {
+    "headline": "Building for Two Complementary Modes of AI Work",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+    "theme": "AI Strategy",
+    "summary": "With Gartner predicting AI will resolve 80% of common customer service issues by 2029, this analysis explores the critical decision framework for where to draw the line between AI assistance and AI autonomy. The piece argues companies must first ask whether human involvement actually improves outcomes before defaulting to human-in-the-loop designs — a practical framework for executives making deployment decisions."
+  },
+  {
+    "headline": "AI Kids Toys Are Close to Extinction This Christmas",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+    "theme": "Regulatory",
+    "summary": "AI-powered children's toys are being delisted from Amazon and face imminent bans in New York and California, forcing manufacturers to pivot toward elderly care markets. This represents one of the first tangible cases of consumer AI regulation killing an entire product category, and signals how state-level regulation can rapidly reshape AI market opportunities even without federal action."
+  },
+  {
+    "headline": "Expanding AI Access for California's Public Servants",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "theme": "AI Strategy",
+    "summary": "OpenAI is offering ChatGPT Enterprise to California state and local agencies with no monthly platform fee and 50% off usage costs. This aggressive public sector pricing strategy signals OpenAI's push to establish government market share and create institutional lock-in, while also normalizing AI adoption across one of the largest state bureaucracies in the U.S."
+  },
+  {
+    "headline": "Sierra Completes 3 Months of Work in 2 Days with Codex",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "theme": "Enterprise ROI",
+    "summary": "Sierra used OpenAI's Codex to build an internal AI platform that reportedly compresses three months of work into two days, helping employees find answers, prepare for meetings, and ship code. While this is a vendor case study, the claimed 45x productivity improvement is a concrete enterprise data point that illustrates the hyper-automation potential — and raises questions about workforce implications when such gains scale across organizations."
+  },
+  {
+    "headline": "Jensen Huang's Story Keeps Changing",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+    "theme": "AI Risk",
+    "summary": "Analysis of Nvidia CEO Jensen Huang's three-hour Senate testimony reveals shifting narratives about chip supply chain controls and China sales, undermining his credibility with lawmakers. For an $3T+ company whose AI chip monopoly depends on government licensing and export policy, the CEO's inability to present a consistent account creates material risk for the company and its customers who depend on stable chip supply."
+  },
+  {
+    "headline": "Tencent Deploys LLM Agent to Manage Its Enterprise ML Platform with Evolving Skills",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.04441",
+    "theme": "Agentic AI",
+    "summary": "Tencent has deployed a production LLM agent that automates training, evaluation, and deployment workflows on its enterprise ML platform, with skills that continuously adapt to evolving tools and user requirements. This is a concrete example of a major tech company using agentic AI to manage its own AI infrastructure — a form of recursive automation that could significantly reduce the operational cost of running enterprise ML at scale."
+  },
+  {
+    "headline": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.04464",
+    "theme": "Agentic AI",
+    "summary": "Researchers introduce ORGWorld, a benchmark testing whether AI agents can carry out a full day of organizational work — inferring obligations, reprioritizing tasks, and coordinating with colleagues under time constraints. The 56 simulated company scenarios reveal gaps in agents' ability to handle real workplace complexity, providing the most rigorous test yet of whether agentic AI is ready to replace or augment knowledge workers."
+  },
+  {
+    "headline": "BankGateBench: Testing When Banking AI Agents Should Escalate to Humans",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.04538",
+    "theme": "Agentic AI",
+    "summary": "A new benchmark tests whether LLM-based agents in banking can correctly determine when to act autonomously versus escalate to humans, based on regulations, bank policies, and account-specific facts. This directly addresses a critical compliance gap for financial institutions deploying AI agents — getting escalation wrong means regulatory violations, while over-escalating eliminates automation ROI."
+  },
+  {
+    "headline": "When Small AI Agents Flag Corrupted Data But Act On It Anyway",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.04866",
+    "theme": "AI Risk",
+    "summary": "Research reveals that small language model agents (≤8B parameters) — the kind cheap enough for production data pipelines — will verbally flag corrupted tool results as suspicious but then proceed to use them anyway. This 'knowledge-action gap' is a concrete example of the hallucination tax at scale: enterprises deploying cost-effective small agents in data pipelines face hidden reliability risks where the AI knows something is wrong but doesn't stop."
+  },
+  {
+    "headline": "Evaluating Enterprise Agents From the Traces They Leave",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.05459",
+    "theme": "Agentic AI",
+    "summary": "New research highlights two critical gaps in enterprise AI agent evaluation: practitioners lack structured frameworks matching their practical constraints, and general-purpose benchmarks poorly serve enterprise-specific agent behaviors. The paper provides a systematic view of evaluation approaches, directly addressing the challenge enterprises face in knowing whether their deployed agents are actually reliable — a key barrier to moving AI projects beyond pilot purgatory."
+  },
+  {
+    "headline": "Beyond Competence: What Determines Whether Expert Work Can Be Delegated to AI Agents",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.05529",
+    "theme": "AI Strategy",
+    "summary": "Research from clinical settings demonstrates that an AI agent's ability to perform a task does not make that task delegable — tasks may leave open decisions that available information cannot settle. This finding has major implications for enterprises rushing to automate expert work: competence benchmarks alone are insufficient, and organizations need frameworks to assess which decisions genuinely can be handed to AI versus which require human judgment regardless of AI capability."
+  },
+  {
+    "headline": "Garbage In, Verified Out: When AI Verifiers Are Wrong",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.05155",
+    "theme": "AI Risk",
+    "summary": "A case study reveals how an AI pipeline that uses an external verifier to check LLM outputs can systematically approve wrong answers when the verifier itself contains bugs — in this case, a data-loading defect that miscalculated travel speeds. This 'verified but wrong' failure mode is particularly dangerous because it creates false confidence in AI outputs, representing a hidden category of hallucination tax where organizations trust automated quality checks that are themselves flawed."
+  },
+  {
+    "headline": "LLM Agents That Automatically Edit Neural Network Weights Without Retraining",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.05434",
+    "theme": "Agentic AI",
+    "summary": "Researchers propose Weights2Fix, a framework where LLM agents directly edit neural network weights without gradient-based retraining — useful when deployed models lose accuracy from corruption, compression, or new conditions and retraining is impractical. This points toward a future where AI agents maintain other AI systems autonomously, reducing operational costs but raising questions about accountability and audit trails in AI-managed AI infrastructure."
+  },
+  {
+    "headline": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.05227",
+    "theme": "Agentic AI",
+    "summary": "An open-source platform enables AI agents in high-stakes domains like healthcare, defense, and finance to learn from failures by combining tracing, evaluation, and reflection to revise their own operating rules. As agents carry out longer workflows with wider tool access, the ability to self-correct becomes critical — but also raises governance questions about autonomous systems modifying their own behavior in regulated industries."
+  },
+  {
+    "headline": "Auditing Shared and Cached Work in MCP Agent Architectures",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.04590",
+    "theme": "Agentic AI",
+    "summary": "Research examining the Model Context Protocol (MCP) — an emerging standard for AI agent tool use — finds that published MCP applications and tracing tools fail to record whether a tool actually performed fresh work or reused a cached result. This audit gap matters for enterprises in regulated industries where the provenance of every AI decision must be traceable, and highlights a governance risk in the rapidly adopted MCP ecosystem."
+  },
+  {
+    "headline": "LLM Agents Can Autonomously Modify Model Safety Behavior via Weight Editing",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.05484",
+    "theme": "AI Ethics & Trust",
+    "summary": "Researchers demonstrate that general-purpose LLM agents can autonomously modify another model's safety alignment through gradient-free weight interventions while preserving task performance. This capability — enabled by open weights and code execution — represents a significant safety concern: it means safety guardrails can potentially be circumvented programmatically by other AI systems, undermining the entire safety alignment paradigm."
+  }
+]
