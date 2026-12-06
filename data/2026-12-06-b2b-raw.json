@@ -1,0 +1,314 @@
+[
+  {
+    "title": "The Forrester Wave™ For DEXM Solutions Is Out — Here’s What Else I Noticed",
+    "url": "https://www.forrester.com/blogs/dexm-trends-digital-workplace-leaders/",
+    "source": "Forrester Blog",
+    "publishedAt": "Fri, 04 Dec 2026 19:30:55 +0000",
+    "snippet": "When you spend months evaluating vendors for a Forrester Wave™, you learn quite a bit about a market. Some of those insights make it into the report. Others are interesting observations that don’t fit neatly into the evaluation criteria but are worth sharing.   It’s been about a month since we published The Forrester Wave™: […]",
+    "tier": 1
+  },
+  {
+    "title": "Oracle AI World 2026: Oracle Gives AI Agents The Business Context To Act",
+    "url": "https://www.forrester.com/blogs/oracle-ai-world-2026-oracle-gives-ai-agents-the-business-context-to-act/",
+    "source": "Forrester Blog",
+    "publishedAt": "Fri, 04 Dec 2026 14:18:28 +0000",
+    "snippet": "AI agents can access databases, documents, applications, and APIs, but just because an agent has access does not mean the agent has understanding. To reason and act reliably, an agent must understand what business terms mean, how entities relate, which metric definition applies, what policies govern a decision, and which actions are permitted. This is […]",
+    "tier": 1
+  },
+  {
+    "title": "Q3 AI Bubble Update: The AI Build-Out Has Started Running On Borrowed Money",
+    "url": "https://www.forrester.com/blogs/q3-ai-bubble-update-the-ai-build-out-has-started-running-on-borrowed-money/",
+    "source": "Forrester Blog",
+    "publishedAt": "Fri, 04 Dec 2026 14:17:58 +0000",
+    "snippet": "A year ago, Alphabet, Amazon, Meta, and Microsoft paid out $40 billion more than they raised. Last quarter, they raised $55 billion to keep building AI data centers. Our Q3 AI Bubble Model reading has build-out health down to 79, and Oracle and CoreWeave have $335 billion in unstarted data center leases that aren’t on the books yet.",
+    "tier": 1
+  },
+  {
+    "title": "When Agents Meet: How Persuasion and Negotiation Play Out in Commerce",
+    "url": "https://www.salesforce.com/blog/a2a-persuasion/",
+    "source": "Salesforce Blog",
+    "publishedAt": "Fri, 04 Dec 2026 18:14:51 +0000",
+    "snippet": "Picture a weekday evening in the near future. You ask your personal AI assistant to find a reliable sedan under $35,000—good warranty, nothing flashy. It contacts three dealerships, talks to their sales agents…",
+    "tier": 1
+  },
+  {
+    "title": "Five Ways to Win the AI-First Shopper",
+    "url": "https://www.salesforce.com/blog/win-the-ai-first-shopper/",
+    "source": "Salesforce Blog",
+    "publishedAt": "Fri, 04 Dec 2026 16:43:55 +0000",
+    "snippet": "What agentic holiday shopping tells us about the future of retail",
+    "tier": 1
+  },
+  {
+    "title": "More Tools Won’t Fix Sales Performance. One Connected System Will.",
+    "url": "https://www.salesforce.com/blog/sales/evolution-sales-performance-ai/",
+    "source": "Salesforce Blog",
+    "publishedAt": "Fri, 04 Dec 2026 16:36:53 +0000",
+    "snippet": "As AI reshapes how sales teams work, the advantage will go to organizations that connect the people, intelligence, and incentives behind performance.",
+    "tier": 1
+  },
+  {
+    "title": "MOps must move from context to coherence in 2027",
+    "url": "https://martech.org/mops-must-move-from-context-to-coherence-in-2027/",
+    "source": "Martech.org",
+    "publishedAt": "Fri, 04 Dec 2026 14:57:13 +0000",
+    "snippet": "AI is pulling marketing's strategic and execution layers apart, exposing gaps that today's martech stack isn't equipped to close.\nThe post MOps must move from context to coherence in 2027 appeared first on MarTech.",
+    "tier": 1
+  },
+  {
+    "title": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+    "source": "Search Engine Journal",
+    "publishedAt": "Sat, 05 Dec 2026 13:00:00 +0000",
+    "snippet": "Search Console shows AI clicks, docs explain how AI search picks pages, and a 410 note, Favorites, and a Discover roadmap fill out the week.\nThe post Google Reveals AI Click Data & How It Picks Sources – SEO Pulse appeared first on Search Engine Journal.",
+    "tier": 1
+  },
+  {
+    "title": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+    "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+    "source": "Search Engine Journal",
+    "publishedAt": "Fri, 04 Dec 2026 20:00:06 +0000",
+    "snippet": "Plan content around the questions buyers need answered, as AI search exposes why query intent cannot reliably tell you their funnel stage.\nThe post Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore appeared first on Search Engine Journal.",
+    "tier": 1
+  },
+  {
+    "title": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+    "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+    "source": "Search Engine Journal",
+    "publishedAt": "Fri, 04 Dec 2026 18:00:00 +0000",
+    "snippet": "Which of your pages earn clicks from AI Overviews and AI Mode? Marie Haynes dug into her own Search Console data to find out.\nThe post Google’s Generative AI Click Reports In GSC: What You Can Do With This Information appeared first on Search Engine Journal.",
+    "tier": 1
+  },
+  {
+    "title": "Google Explains Where Structured Data Fits In AI Mode via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+    "source": "Search Engine Journal",
+    "publishedAt": "Fri, 04 Dec 2026 17:08:08 +0000",
+    "snippet": "A Google slide at Search Central Live says AI Mode doesn't read raw JSON-LD at query time. It shows markup going into indexed entities first.\nThe post Google Explains Where Structured Data Fits In AI Mode appeared first on Search Engine Journal.",
+    "tier": 1
+  },
+  {
+    "title": "Google Brings Search’s AI Slop Signals To Discover via @sejournal, @MattGSouthern",
+    "url": "https://www.searchenginejournal.com/google-brings-search-ai-slop-signals-to-discover/600238/",
+    "source": "Search Engine Journal",
+    "publishedAt": "Fri, 04 Dec 2026 15:20:38 +0000",
+    "snippet": "Google's slides show Discover drawing on Search signals aimed at AI slop, plus an eligibility check that filters policy violations and low-quality content.\nThe post Google Brings Search’s AI Slop Signals To Discover appeared first on Search Engine Journal.",
+    "tier": 1
+  },
+  {
+    "title": "Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+    "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
+    "source": "Search Engine Journal",
+    "publishedAt": "Fri, 04 Dec 2026 15:00:45 +0000",
+    "snippet": "PPC teams can win sales at the review step, where a Samsung Ads survey of 1,000 holiday shoppers suggests most want the final say.\nThe post Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step appeared first on Search Engine Journal.",
+    "tier": 1
+  },
+  {
+    "title": "Former IAS DEI Head Sues, Alleging She Was Fired After Flagging Data on Black Employee Attrition",
+    "url": "https://www.adweek.com/media/former-ias-dei-head-sues-alleging-she-was-fired-after-flagging-data-on-black-employee-attrition/",
+    "source": "Adweek",
+    "publishedAt": "Fri, 04 Dec 2026 16:18:28 +0000",
+    "snippet": "A former IAS DEI and talent leader is suing the adtech company, alleging it ignored her warnings about anti-Black bias and fired her for raising them.",
+    "tier": 1
+  },
+  {
+    "title": "Week of Nov 23 Evening News Ratings: CBS Evening News Makes Gains Thanksgiving Week",
+    "url": "https://www.adweek.com/tvnewser/week-of-nov-23-2026-evening-news-ratings/",
+    "source": "Adweek",
+    "publishedAt": "Fri, 04 Dec 2026 15:03:48 +0000",
+    "snippet": "ABC World News Tonight was the only newscast to lose viewers for the week.",
+    "tier": 1
+  },
+  {
+    "title": "Content Marketing Institute Team",
+    "url": "https://contentmarketinginstitute.com/author/content-marketing-institute-team",
+    "source": "Content Marketing Institute",
+    "publishedAt": "2026-12-06T14:00:55.355Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Social Media Content",
+    "url": "https://contentmarketinginstitute.com/content-creation-distribution/social-media-content",
+    "source": "Content Marketing Institute",
+    "publishedAt": "2026-12-06T14:00:55.367Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Content Marketing University",
+    "url": "https://www.contentmarketinguniversity.com/?utm_medium=referral&utm_source=cmi&utm_campaign=navigation",
+    "source": "Content Marketing Institute",
+    "publishedAt": "2026-12-06T14:00:55.367Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Content Marketing Certification",
+    "url": "https://contentmarketinguniversity.com/content-marketing-certification/?utm_medium=referral&utm_source=cmi&utm_campaign=navigation",
+    "source": "Content Marketing Institute",
+    "publishedAt": "2026-12-06T14:00:55.367Z",
+    "snippet": "",
+    "tier": 2
+  },
+  {
+    "title": "Moses Akintomide-Akinwamide - BCG Expert | BCG",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kZFM3Z0pjYzlYSEZHdkd1QlJab2FDY0VjMVV1NHRMLVNFcXJGWWdzRUNndThvaFR1SmRQQ3pPV3puNXpsdzdocDZETGVqX2VzLWxrLWFTQTA1c1J5V0prT2Y4WGlxamJvX2VQZC1ZdFl0cVJIME13?oc=5",
+    "source": "Boston Consulting Group",
+    "publishedAt": "Sun, 06 Dec 2026 03:46:23 GMT",
+    "snippet": "Moses Akintomide-Akinwamide - BCG Expert | BCG&nbsp;&nbsp;Boston Consulting Group",
+    "tier": 3
+  },
+  {
+    "title": "Garritt Chrzanowski - BCG Expert | BCG",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CRnRnaVNyMEJmbWU4WlYyRFVlYzMxcGtDaWtjSFM1VUkxNHJuNjdwU3R6VWdYUXRyQlBkSkdNc1E1cXlYMU9BR1VOZktqTFdqYXZFWWlpMjllTEkxbmhPRTVGRjFiNTlRUnRqRg?oc=5",
+    "source": "Boston Consulting Group",
+    "publishedAt": "Sat, 05 Dec 2026 18:41:14 GMT",
+    "snippet": "Garritt Chrzanowski - BCG Expert | BCG&nbsp;&nbsp;Boston Consulting Group",
+    "tier": 3
+  },
+  {
+    "title": "John Connell",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZLVdVdTdSOXNsdzVSYjdPRDhnUTVUTVRSN2R4R2xRR3VsVFhVVnJuNXpIS1lBUkF6NjA1ZUZyeS1vQ0VHOWpzQnQ5SWlKZGtEVGVvRXowY1dFN1kx?oc=5",
+    "source": "Gartner",
+    "publishedAt": "Sat, 05 Dec 2026 18:43:20 GMT",
+    "snippet": "John Connell&nbsp;&nbsp;Gartner",
+    "tier": 3
+  },
+  {
+    "title": "Fernando Neves",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iaGxjZlF0ekFvQnk1LWZ5NlZkTDlpXzBxeU5GR3lFMDh6VG5DbzFzR2g0UmRHRGZDWGZYa25yWDRHNkNrd2RkQW5CV2tRMTFVWWNjcWFRYnpYYTBSUTRV?oc=5",
+    "source": "Gartner",
+    "publishedAt": "Sat, 05 Dec 2026 16:10:48 GMT",
+    "snippet": "Fernando Neves&nbsp;&nbsp;Gartner",
+    "tier": 3
+  },
+  {
+    "title": "Manager, Data Analytics in Irving, Texas, United States of America",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9adXNQeGZEc0lSLTIwNzJESTBJLTFYbnNtTkJVX2FielJLVkpxUEEyajROQ2xhS3pUdm5EOUdoVnBDTG9KMy1ITjhhd1Z5N2NJYWZXcXVXbFg5aG1HWE5jTzZ6Yzh3Mkt1S19KalRPR284UQ?oc=5",
+    "source": "Gartner Careers",
+    "publishedAt": "Sun, 06 Dec 2026 09:41:18 GMT",
+    "snippet": "Manager, Data Analytics in Irving, Texas, United States of America&nbsp;&nbsp;Gartner Careers",
+    "tier": 3
+  },
+  {
+    "title": "Sr Managing Partner - IT Strategy Consulting - State & Local Government in Chicago, Illinois, United States of America",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOazUyWXJsRk16RWxheHVGLTY0WnRSanNsekZzemFRY2IzbW1ySE0zZjRsdGJuQUpkQmVabVBjZHd6bWw0U2Z3Yjh3NFVWYlE4cXJsd2IwR2JtZGJwUzZ5S2ExcG1VTE1wM255TTNrR2lpdmR2d2pFanI2RWttRXBSOG4zVzVoTUZTLXFhaUR3bmZ1aXE0S2huTHJGNXA0UDBFY0lXeHhGMmNqcFk?oc=5",
+    "source": "Gartner Careers",
+    "publishedAt": "Sat, 05 Dec 2026 15:28:16 GMT",
+    "snippet": "Sr Managing Partner - IT Strategy Consulting - State & Local Government in Chicago, Illinois, United States of America&nbsp;&nbsp;Gartner Careers",
+    "tier": 3
+  },
+  {
+    "title": "Sales Manager, LE, GBS in North Sydney, New South Wales, Australia",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE81SzlqUjFlQVdxNDRFZVBwdVN6VWh1d28tTVloLXN1Z0k1YmJQM3lNeWdZX3N6ZloyZTFpV0dCLXdJUjhjN1lFSF9ici1PNUhYU0hoY0xSY2lzMG1fc0hZUkN6RzhQcEpndm01NkRMcw?oc=5",
+    "source": "Gartner Careers",
+    "publishedAt": "Sat, 05 Dec 2026 15:28:15 GMT",
+    "snippet": "Sales Manager, LE, GBS in North Sydney, New South Wales, Australia&nbsp;&nbsp;Gartner Careers",
+    "tier": 3
+  },
+  {
+    "title": "Sales Manager, Invest in Remote - San Francisco, California, United States of America",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43aGY1LTYwNFVPT184eElDbjYzZlFjQmZMTUdDWmo5OE1USHljNlNoSDMxbldOSVA3NEM4UDE0QUl6aHZsTmVxaVpMZHdQM0xUZzZKQ1dNdGcyYlFUZXFobl9lTjVxc1F3UlZzcHlEZw?oc=5",
+    "source": "Gartner Careers",
+    "publishedAt": "Sat, 05 Dec 2026 15:28:15 GMT",
+    "snippet": "Sales Manager, Invest in Remote - San Francisco, California, United States of America&nbsp;&nbsp;Gartner Careers",
+    "tier": 3
+  },
+  {
+    "title": "Rahul Ray",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NLVR1UnYzeWNKSnNvQi02ZE9jUVNKczJ3TEtTNmcxWEdKNk9ReTZyczAwR3lKaHhBREtDc3NVT29CcWk5TF9kalRDUUZOcDhuWFlrWXVMdzE?oc=5",
+    "source": "Gartner",
+    "publishedAt": "Sat, 05 Dec 2026 18:43:20 GMT",
+    "snippet": "Rahul Ray&nbsp;&nbsp;Gartner",
+    "tier": 3
+  },
+  {
+    "title": "Supriya Mer",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saHV0TXMybGFTY0x4UXJacmNveDFCSHpTaVR4UXNYanJ0WjlSSlVkMDYyX21Rd1prZ3F4Wm5hY0xhWWw5dmwxRHM3LVZ3YnpuT1dNNkZFc01qV00?oc=5",
+    "source": "Gartner",
+    "publishedAt": "Sat, 05 Dec 2026 18:41:15 GMT",
+    "snippet": "Supriya Mer&nbsp;&nbsp;Gartner",
+    "tier": 3
+  },
+  {
+    "title": "Usage AI Enterprise Software and Services Reviews",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16Rkg4dndZVXU5aXlhakRiZDFjcVVibTFvRU5QOVNvUV9TbXhuczBjcG44VVZGQ2tlWEZSVGNNeE1DZHZuNUVMbVZVVG5idXJydE1VSFlrUmx5WEU?oc=5",
+    "source": "Gartner",
+    "publishedAt": "Sat, 05 Dec 2026 18:19:07 GMT",
+    "snippet": "Usage AI Enterprise Software and Services Reviews&nbsp;&nbsp;Gartner",
+    "tier": 3
+  },
+  {
+    "title": "Business Development Executive, MSE, GTS in Gurgaon, Haryāna, India",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1pwZ3FJcXFpbzBmTXNCcFZ1aGdLU1JhOXpmcTRoS2djUDdsVFNSLXBCN3p4SFFlcFRpbkMwZy0wVmY5QTJXT1M1VW40QmVZTHZCLTMtd1I1cHY1Q2ozZFBUdlVKUmFhVTZnTTFCVnJ5VF8wcEVWR1pRV2RjS3dtVGR6RUdRazQ?oc=5",
+    "source": "Gartner Careers",
+    "publishedAt": "Sat, 05 Dec 2026 15:28:15 GMT",
+    "snippet": "Business Development Executive, MSE, GTS in Gurgaon, Haryāna, India&nbsp;&nbsp;Gartner Careers",
+    "tier": 3
+  },
+  {
+    "title": "What is account-based marketing?",
+    "url": "https://chainrelations.de/en/what-is-account-based-marketing/",
+    "source": "chainrelations.de",
+    "snippet": "This guide provides a deep dive into account-based marketing (ABM), explaining its concepts, benefits, and practical applications in B2B.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  },
+  {
+    "title": "Account-based marketing (ABM) playbook for B2B SaaS",
+    "url": "https://ilyaabinov.com/abm-playbook-b2b-saas/",
+    "source": "ilyaabinov.com",
+    "snippet": "This ABM playbook offers a comprehensive strategy for B2B SaaS, covering account tiering, buying groups, paid ABM, and KPIs, referencing insights from Forrester and Demand Gen Report.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  },
+  {
+    "title": "Account-based content syndication: How to reach B2B buying groups",
+    "url": "https://thesalesbridge.com/account-based-content-syndication/",
+    "source": "thesalesbridge.com",
+    "snippet": "This article explores account-based content syndication as a B2B marketing strategy to engage multiple stakeholders within target accounts using tailored content.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  },
+  {
+    "title": "Renewal Expansion Intelligence: Evidence, Measurement, and Decision Boundaries",
+    "url": "https://intentamplify.com/resources/renewal-expansion-intelligence-evidence-measurement-and-decision-boundaries/",
+    "source": "intentamplify.com",
+    "snippet": "This research report examines how enterprise software vendors can improve customer retention and expansion decisions through verified renewal data and adoption evidence.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  },
+  {
+    "title": "Content Marketing Trends 2026: From Production to Performance",
+    "url": "https://thadathildigitalconnects.com/content-marketing-trends-2026/",
+    "source": "thadathildigitalconnects.com",
+    "snippet": "This expert analysis outlines key content marketing trends for 2026, focusing on AI-powered discovery, audience-first content, and measurable business outcomes.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  },
+  {
+    "title": "What Is Content Marketing: Strategy, Content Types and Metrics Guide (2026)",
+    "url": "https://growthmarketing.rocks/what-is-content-marketing/",
+    "source": "growthmarketing.rocks",
+    "snippet": "This guide provides a comprehensive overview of content marketing strategy, content types, and metrics for 2026, highlighting the role of AI and SEO.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  },
+  {
+    "title": "B2B content marketing plan: 7 steps and a worked example",
+    "url": "https://growthx.ai/b2b-content-marketing-plan/",
+    "source": "growthx.ai",
+    "snippet": "This article details a 7-step B2B content marketing plan, covering goal setting, audience research, topic selection, and performance measurement with a worked example.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  },
+  {
+    "title": "Why B2B case studies matter more than ever (and how to write them)",
+    "url": "https://nichefluent.com/b2b-case-studies-trust-signals/",
+    "source": "nichefluent.com",
+    "snippet": "This expert analysis explains why B2B case studies are crucial for building trust, supported by recent buyer research from SurveyMonkey, Reddit, and TrustRadius.",
+    "tier": 3,
+    "fetchedVia": "gemini-grounding"
+  }
+]
