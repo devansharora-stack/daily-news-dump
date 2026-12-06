@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-06",
+  "type": "recap-week",
+  "topicA": "AI-Era Attribution and Marketing Measurement",
+  "topicB": "B2B SEO and Search Visibility",
+  "recap": {
+    "intro": "Hello everyone! What a fantastic week we've had diving deep into two critical areas of B2B marketing: understanding how AI influences customer journeys and making sure your business is visible online.",
+    "bullets": [
+      "We learned that AI has a big, often hidden, impact on customer interest, with many AI-influenced visits being miscounted as regular search.",
+      "Many businesses are now using special AI tools to help their information show up in AI-powered search results, but they must also figure out how to measure if these tools are actually working.",
+      "Google constantly changes how it ranks websites, so your business's online visibility can shift frequently.",
+      "Even with AI helping to create content, good editing is still essential to make sure it truly stands out and is ethically produced."
+    ],
+    "closing": "This week you learned that adapting to AI's growing role in both customer journeys and search visibility is key for B2B marketing success."
+  },
+  "resources": [
+    {
+      "headline": "Paid Search Has An AI Blind Spot – IAB Blueprint Says A Claim Is Not Credit via @sejournal, @gregjarboe",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
+      "topic": "AI-Era Attribution and Marketing Measurement"
+    },
+    {
+      "headline": "LinkedIn says Trustpilot's lead form completions rose 229% in nine markets",
+      "source": "PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaS1scS1IS3V2STdBd29uS1lZQ3NrM1BXLVhfSmdNNllUZXRSSy1maTNqaTN4U1EzYkVnNTFrbEVzSC1pRHpmTnhTSENETUtnMG5ZWFZQeDNudmtEbUlLVHYyT0g5NVBSMVdIeERDcVVUTFpuSzBGOF8ya1E2d254RDVCZkh2NUNUYWc2dDRzVXlFMEFC?oc=5",
+      "topic": "AI-Era Attribution and Marketing Measurement"
+    },
+    {
+      "headline": "Know What To Fix Before Scaling AI Agents For AEO In 2027 via @sejournal, @hethr_campbell",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/",
+      "topic": "AI-Era Attribution and Marketing Measurement"
+    },
+    {
+      "headline": "One Core Update Ends, Another’s Due & A ‘Goodbye SEO’ Post – SEO Pulse via @sejournal, @MattGSouthern",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
+      "topic": "B2B SEO and Search Visibility"
+    },
+    {
+      "headline": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note via @sejournal, @MattGSouthern",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
+      "topic": "B2B SEO and Search Visibility"
+    },
+    {
+      "headline": "AI Content Creation & Tools",
+      "source": "Content Marketing Institute",
+      "url": "https://contentmarketinginstitute.com/content-creation-distribution/ai-content-creation-tools",
+      "topic": "B2B SEO and Search Visibility"
+    }
+  ]
+}
