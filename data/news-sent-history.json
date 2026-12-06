@@ -1,114 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://www.cnbc.com/2026/11/20/anthropic-ipo-greenshoe.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/jensen-huang-nvidia-senate-testimony.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/trump-data-centers-ai-companies-tax.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/treasury-secretary-scott-bessent.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/baaja-bill-senate-passes-permitting-reform.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/lagarde-eu-data-center-funding.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/cursor-chinese-ai-models-geopolitical-risk.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/zscaler-crowdstrike-deal.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://hbr.org/topic/subject/strategy",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://hbr.org/topic/subject/technology-and-analytics",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/tracking-ais-real-time-footprint-on-the-labor-market",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/ai-coding-tools-software-engineers.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/who-is-responsible-when-ai-causes-harm",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/11/20/tech-download-anthropic-compute-access.html",
-      "date": "2026-11-22"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing",
-      "date": "2026-11-22"
-    },
-    {
       "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZlcwRzJaaUdqUEpSSWNPa2U5N3VLRS1EQXhtRGxGWU1CMFFsLXhiX2xzcXlUWnNKTkVINVVSVkN1aHFwcUstbTZsckFLSmFYVHJwVlgzdXM5UFhZbFhEa09fVWNEZXc0cEJrT1B3c0hLSVBINEx3Sk9tOW9od2V3WjFLRmN4Mm1jSFBZNWNXelVHSU12dEkzTV84V1lrT0pydUJUUGpZYlQ3Vk05bXRzTkhn",
       "date": "2026-11-23"
     },
@@ -1455,6 +1347,106 @@
     {
       "key": "https://arxiv.org/abs/2612.05484",
       "date": "2026-12-05"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://an.dywa.ng/ecc.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDd0aTRROHBmdlZZMEdNa0pLYnlYeENNZEtwYnVhejFObkVYSzlFeXpqZjFpMERjTHJNUUl4M0NzQmNFUGFKSzFhMjZEUkREWnJXRG1BR1FvVEF6aVgwWF9hLWFncUlaYmo4cjR2cWdFc2EtTE54SWpJRmFvOENUa3VBYXRhVWZTM1FlaGk3X2theHVwd0ZpdTV0M18",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVhDTzBnUWF6ZWtJOVE4Sk9zTmZXMVpFeHFmbnFYbFd3cFZCQURKTlhRRW4xcmdrWXZqQS1FckoxUFV4Z0oxMlV4NmNMa0lGWmtqWVRSbFYxR1dSbk1Iemd1WkF6NllOQkxFcFVGVnA2T3pieS1IWS10Z2lWX1pmWVBUUVZXaXZLaXI1Z2U3VUIzMFo5aXJDd0xvb1F2Nnc1Rk1UdlhTYUYwNGYwa19vWFcyNHF0U29XTVQ0WlFjWUNRX29Fa2c5cC1XTThaSDJJUVM0",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0lCM2JubHdOU2J0WkJDNk5nUEQ2YmlkLWNjbU4wd3ZwVFV6YXM4RXZEVC0xRFlsN0dlWUlqUFdHSGlFeEJ1MEI5aVNOdWhDc1h3Z3ZXRGFDTU1jc0ptSFkwbUhDWTJQRDhFVkpGN09OTzducjBXa2dCX3FyOEhvc0MtZy0teWxkZVFWd1J6ZHJyZ1JTN1ZQbHU3U1RvQkJJUmNj",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+      "date": "2026-12-06"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ",
+      "date": "2026-12-06"
     }
   ]
 }

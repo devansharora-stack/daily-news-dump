@@ -1,0 +1,205 @@
+[
+  {
+    "headline": "OpenAI and Anthropic Found 'Weaknesses' in Internet Cryptography",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+    "theme": "AI Risk",
+    "summary": "OpenAI and Anthropic issued a joint statement confirming they separately identified fundamental weaknesses in cryptographic systems underpinning internet security, and were the 'frontier SI companies' referenced in a Dec. 2 NSA announcement urging accelerated post-quantum cryptography adoption. This discovery has triggered market panic across crypto assets and raises urgent questions about the security of every encrypted system in enterprise IT."
+  },
+  {
+    "headline": "Bitcoin Trades Below $41,000, Cut in Half in One Month From AI Encryption Fears",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+    "theme": "AI Risk",
+    "summary": "Bitcoin has lost roughly 50% of its value in a single month, falling below $41,000 as markets price in the existential risk that AI systems could crack the cryptocurrency's encryption. Any company holding Bitcoin on its balance sheet or accepting crypto payments faces immediate treasury and strategic risk from this ongoing crisis."
+  },
+  {
+    "headline": "Did AI Rediscover a Cryptographic Attack NSA Had Known Since 2015?",
+    "source": "Hacker News",
+    "url": "https://an.dywa.ng/ecc.html",
+    "theme": "AI Risk",
+    "summary": "A widely discussed analysis (984 points, 672 comments) suggests AI models independently rediscovered a cryptographic vulnerability in elliptic curve cryptography that the NSA may have known about for over a decade. This raises profound questions about AI's ability to find zero-day vulnerabilities at scale and the adequacy of current encryption standards used across all enterprise systems."
+  },
+  {
+    "headline": "AI Cyberattack on the Government of Canada Has Left Defence Vulnerable",
+    "source": "CTV News",
+    "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+    "theme": "AI Risk",
+    "summary": "An AI-powered cyberattack on the Canadian government has exposed defence contractors and left national security infrastructure vulnerable. This represents a real-world case of AI being weaponized against government systems, with direct implications for defence-sector companies and critical infrastructure operators worldwide."
+  },
+  {
+    "headline": "Google Sent Me to Collections: GCP's 20-Min AI Alert Fired 10 Hours Late ($76K Bill)",
+    "source": "Reddit / Hacker News",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "theme": "AI Risk",
+    "summary": "A developer reports a $76,000 Google Cloud bill after a Vertex AI budget alert that was set for 20 minutes fired 10 hours late, with Google subsequently sending the account to collections. With 613 upvotes and 349 comments, this viral case highlights the 'Token Anxiety' problem — the runaway cost risk of AI cloud services and inadequate guardrails that could bankrupt small businesses or blow enterprise budgets."
+  },
+  {
+    "headline": "AI-Driven Scam Economy: Persuasion Knowledge and Consumer Vulnerability",
+    "source": "Journal of Consumer Research / Hacker News",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "theme": "AI Risk",
+    "summary": "Peer-reviewed research documents the rise of an AI-driven scam economy that exploits consumer vulnerabilities at unprecedented scale. For businesses, this means growing fraud risk, increased customer protection costs, and potential regulatory liability for platforms enabling AI-powered deception."
+  },
+  {
+    "headline": "Nvidia CEO Jensen Huang Said 'I Do Not Recall' Nearly 140 Times in Congressional Testimony",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+    "theme": "Regulatory",
+    "summary": "Transcripts from Nvidia CEO Jensen Huang's closed-door congressional hearing reveal he said 'I do not recall' 138 times and 'I don't know' 122 times when questioned about Megaspeed, a customer linked to a suspected Chinese spy. This evasive testimony intensifies regulatory and reputational risk for the most important company in the AI supply chain."
+  },
+  {
+    "headline": "Nvidia Delays 10-Q Report, Investigates Ex-Sales Chief Over Customer Relationship",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+    "theme": "Regulatory",
+    "summary": "Nvidia disclosed it cannot file its quarterly earnings on time with the SEC as it investigates a former sales executive's relationship with a customer. Combined with the Huang testimony revelations, this delay adds material uncertainty to the financial picture of the company powering most enterprise AI infrastructure."
+  },
+  {
+    "headline": "Jensen Huang Had High-Level Security Clearance Until November",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+    "theme": "Regulatory",
+    "summary": "Rep. Meeks revealed that Nvidia CEO Jensen Huang held high-level security clearance until it was revoked in November, raising questions about how a CEO with classified access could have been connected to a suspected foreign intelligence operative. This deepens the national security dimension of the scandal engulfing AI's most critical hardware supplier."
+  },
+  {
+    "headline": "Sen. Kevin Cramer Says Nvidia CEO Jensen Huang Is 'Too Cozy' With China",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+    "theme": "Regulatory",
+    "summary": "Senator Cramer publicly accused Nvidia's CEO of downplaying risks of doing business with China as lawmakers scrutinize U.S. chip export controls. For any company dependent on Nvidia GPUs, the potential for stricter export controls or supply chain disruption from this political fallout is a material business risk."
+  },
+  {
+    "headline": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+    "source": "Latin American Post / Hacker News",
+    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+    "theme": "Regulatory",
+    "summary": "Brazil is holding Google financially liable for AI-generated fake medical content on YouTube, establishing a significant precedent for platform liability for AI-generated misinformation. This signals a global trend where regulators hold tech platforms accountable for harms caused by AI content, with direct revenue implications for ad-supported platforms."
+  },
+  {
+    "headline": "Experts Urge Congress to Hold AI Agent Operators Liable",
+    "source": "BankInfoSecurity",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDd0aTRROHBmdlZZMEdNa0pLYnlYeENNZEtwYnVhejFObkVYSzlFeXpqZjFpMERjTHJNUUl4M0NzQmNFUGFKSzFhMjZEUkREWnJXRG1BR1FvVEF6aVgwWF9hLWFncUlaYmo4cjR2cWdFc2EtTE54SWpJRmFvOENUa3VBYXRhVWZTM1FlaGk3X2theHVwd0ZpdTV0M18?oc=5",
+    "theme": "Agentic AI",
+    "summary": "Security experts are pushing Congress to establish clear liability frameworks for operators of AI agents, arguing that as autonomous AI systems take actions with real-world consequences, existing legal frameworks are inadequate. This could reshape how enterprises deploy agentic AI by imposing direct legal liability on companies running autonomous systems."
+  },
+  {
+    "headline": "Who Is Accountable for the Acts of AI Systems?",
+    "source": "Harvard Magazine",
+    "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+    "theme": "AI Ethics & Trust",
+    "summary": "Harvard legal scholars examine the growing accountability gap for AI systems, a question that becomes more urgent as enterprises deploy AI for decision-making in hiring, lending, and healthcare. The article explores how existing legal frameworks fail to assign responsibility when AI causes harm, creating significant liability exposure for deploying organizations."
+  },
+  {
+    "headline": "AI Notetakers Are Spreading at Work — The Legal Risks Are Growing",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+    "theme": "AI Ethics & Trust",
+    "summary": "AI meeting tools from Otter, Zoom, and Granola are proliferating across workplaces, but consent, privacy, biometric data, and employment-law risks are being significantly underestimated. This is a textbook 'Shadow AI' story — employees adopting tools faster than legal and compliance teams can assess the risks, creating exposure across multiple regulatory domains."
+  },
+  {
+    "headline": "YouTube Cuts Off 'Fully AI' Tracks From Subscription Payouts",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+    "theme": "AI Ethics & Trust",
+    "summary": "YouTube will stop paying subscription revenue to creators who upload fully AI-generated music, though it stopped short of removing or fully demonetizing such content. This sets a significant precedent for how major platforms will differentiate between human and AI-generated content in revenue-sharing models, with implications for the entire creator economy."
+  },
+  {
+    "headline": "OpenAI Falls Behind Fourth-Quarter Revenue Targets, Weighing on Potential IPO",
+    "source": "CNBC / WSJ",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "theme": "Funding & M&A",
+    "summary": "The Wall Street Journal reports OpenAI is falling behind internal Q4 revenue targets, dragging down neocloud and chip stocks and potentially complicating a 2027 IPO. This is a critical signal for the AI industry — if the leading consumer AI company can't hit growth targets, it raises questions about the entire sector's revenue trajectory and the sustainability of massive AI infrastructure investments."
+  },
+  {
+    "headline": "OpenAI Tells Employees It Must 'Lean Into the Pressures' of Being a Public Company",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+    "theme": "Funding & M&A",
+    "summary": "OpenAI co-founder Greg Brockman sent an internal memo preparing employees for the operational discipline required by a public company, as OpenAI prepares for a potentially massive IPO expected in 2027. The cultural shift from research lab to publicly traded company will test whether OpenAI can maintain its innovation pace under Wall Street scrutiny."
+  },
+  {
+    "headline": "Is the Anthropic IPO Worth Subscribing To? 5 Key Risks Investors Must Watch",
+    "source": "TradingKey",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVhDTzBnUWF6ZWtJOVE4Sk9zTmZXMVpFeHFmbnFYbFd3cFZCQURKTlhRRW4xcmdrWXZqQS1FckoxUFV4Z0oxMlV4NmNMa0lGWmtqWVRSbFYxR1dSbk1Iemd1WkF6NllOQkxFcFVGVnA2T3pieS1IWS10Z2lWX1pmWVBUUVZXaXZLaXI1Z2U3VUIzMFo5aXJDd0xvb1F2Nnc1Rk1UdlhTYUYwNGYwa19vWFcyNHF0U29XTVQ0WlFjWUNRX29Fa2c5cC1XTThaSDJJUVM0?oc=5",
+    "theme": "Funding & M&A",
+    "summary": "With Anthropic heading toward an IPO, analysts identify five key risks including the cryptography disclosure's impact on trust, competition from open-source models, and the company's massive capital requirements. Both leading frontier AI companies are now eyeing public markets, marking a potential inflection point for AI industry financing."
+  },
+  {
+    "headline": "TSMC Adds $100 Billion to Arizona Chipmaking Buildout, Bringing Total to $265 Billion",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+    "theme": "Funding & M&A",
+    "summary": "TSMC increased its Arizona investment to $265 billion with a $100 billion expansion announced at a groundbreaking event attended by President Trump. This massive commitment reshapes the global semiconductor supply chain and reduces dependency on Taiwan-based fabrication for the AI chips powering enterprise AI infrastructure."
+  },
+  {
+    "headline": "OECD Warns AI Sell-Off Could Hamper Global Growth as 'Buffers Wear Thin'",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "theme": "AI Strategy",
+    "summary": "The OECD explicitly flagged the AI sector sell-off as a potential risk to global economic growth, warning that financial market disruptions from declining AI valuations could test already thin economic buffers. This is the first time a major economic body has identified AI market correction as a systemic risk to the broader economy."
+  },
+  {
+    "headline": "Gen AI Is Giving Superstar Companies an Even Bigger Edge",
+    "source": "Harvard Business Review",
+    "url": "https://hbr.org/topic/subject/strategy",
+    "theme": "AI Strategy",
+    "summary": "New HBR research shows that large firms with AI-ready workforces, data expertise, and operational know-how are pulling further ahead of competitors through generative AI adoption. This directly validates the 'AI Value Gap' phenomenon — the widening chasm between AI winners and everyone else is accelerating rather than closing."
+  },
+  {
+    "headline": "Research: How Companies Are Organizing Work Around AI Agents",
+    "source": "Harvard Business Review",
+    "url": "https://hbr.org/topic/subject/technology-and-analytics",
+    "theme": "Agentic AI",
+    "summary": "HBR examines how Cisco, Virgin Atlantic, and Chatham Financial are restructuring work processes around AI agents, offering concrete organizational models for agentic AI deployment. These case studies provide rare real-world evidence of how leading companies are moving beyond pilot programs to operationalize AI agents at scale."
+  },
+  {
+    "headline": "AWS Is Rebuilding Enterprise Computing for AI Agents — Supply Chain Software Is Next",
+    "source": "Logistics Viewpoints",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r?oc=5",
+    "theme": "Agentic AI",
+    "summary": "AWS is positioning its cloud infrastructure specifically for AI agent workloads, with supply chain software identified as the next major vertical for agent-based automation. This signals that the hyperscaler battle is shifting from general AI compute to purpose-built infrastructure for autonomous AI systems."
+  },
+  {
+    "headline": "Why IBM Earnings Tanked: AI Computing Hardware Is Squeezing Enterprise Software Budgets",
+    "source": "TradingKey",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0lCM2JubHdOU2J0WkJDNk5nUEQ2YmlkLWNjbU4wd3ZwVFV6YXM4RXZEVC0xRFlsN0dlWUlqUFdHSGlFeEJ1MEI5aVNOdWhDc1h3Z3ZXRGFDTU1jc0ptSFkwbUhDWTJQRDhFVkpGN09OTzducjBXa2dCX3FyOEhvc0MtZy0teWxkZVFWd1J6ZHJyZ1JTN1ZQbHU3U1RvQkJJUmNj?oc=5",
+    "theme": "Enterprise ROI",
+    "summary": "IBM's earnings decline is attributed to enterprises redirecting budgets from traditional software to AI computing hardware, illustrating a zero-sum dynamic in IT spending. CIOs are cannibalizing existing software budgets to fund AI infrastructure, raising questions about whether AI investments are additive or merely displacing existing technology spend."
+  },
+  {
+    "headline": "Intellectual Debt After Generative AI",
+    "source": "Noema Magazine / Hacker News",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "theme": "AI Strategy",
+    "summary": "With 693 upvotes and 468 comments, this widely discussed essay explores the growing 'intellectual debt' created when organizations deploy AI systems they don't fully understand — accepting solutions that work without knowing why. This directly applies to boardroom decisions about AI adoption: speed-to-deployment may create hidden fragility and institutional knowledge loss."
+  },
+  {
+    "headline": "The Jagged Edge of the AI Boom: Stanford AI Index Reveals Uneven Labor Market Outcomes",
+    "source": "Stanford HAI",
+    "url": "https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom",
+    "theme": "AI Workforce Impact",
+    "summary": "New findings from the Stanford AI Index reveal that AI investment has surpassed $1 trillion but public sentiment and labor market outcomes are far more uneven than headline numbers suggest. The data shows an increasingly polarized workforce impact, with certain roles and demographics disproportionately affected."
+  },
+  {
+    "headline": "Business Leaders Warn AI Boom Could Be Leaving Black Americans Behind",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
+    "theme": "AI Workforce Impact",
+    "summary": "Business leaders raised alarms that AI-driven workforce transformation is disproportionately affecting minority communities, with Black Americans at particular risk of displacement. For enterprises pursuing responsible AI strategies, this carries both ethical implications and potential regulatory and reputational risk."
+  },
+  {
+    "headline": "Bill Gates Publishes Open Letter to Congress About AI",
+    "source": "Gates Notes",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+    "theme": "Regulatory",
+    "summary": "Bill Gates published an open letter to Congress on AI policy, adding one of tech's most influential voices to the debate over AI regulation at a pivotal moment when lawmakers are grappling with the Nvidia scandal, cryptography vulnerabilities, and workforce displacement simultaneously."
+  },
+  {
+    "headline": "AI Might Be Flooding State Court Houses, but Proving It Is Another Matter",
+    "source": "Stanford HAI",
+    "url": "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
+    "theme": "AI Risk",
+    "summary": "Stanford researchers built a novel benchmark from documented AI hallucination cases to track generative AI's rise across four U.S. state courts. The research suggests AI-generated legal filings are increasing but are difficult to detect, posing a 'Hallucination Tax' on the legal system that could affect any company involved in litigation."
+  }
+]
