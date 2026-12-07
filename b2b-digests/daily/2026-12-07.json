@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "type": "resource",
+  "topic": "B2B SEO in the Age of AI Search",
+  "dayLabel": "Day 1 of 3",
+  "headline": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+  "keyNotes": [
+    "It turns out that the common idea that a search query (what someone types into a search engine) directly tells you where they are in their buying process (often called a \"funnel stage\") was never really accurate, and new AI search tools highlight this problem even more.",
+    "Back in 2002, the original research that helped categorize different types of searches (like looking for information or wanting to buy something) actually warned that you can't be certain about someone's overall buying intention just from their search words.",
+    "AI search allows people to ask very detailed questions all at once, like asking for a specific type of software that meets several criteria, which means a single search can cover many parts of a buying decision simultaneously, making old \"funnel stage\" labels less useful.",
+    "People are now making more of their buying decisions directly within the search engine, often before even visiting a website; one study showed that when AI summaries were present, people clicked on traditional search results only 8% of the time, compared to 15% without summaries.",
+    "If your website content is too vague or focuses only on selling without providing specific details like prices, limitations, or honest comparisons, AI systems might not use it to answer complex user questions, instead pulling information from other sources like forums or competitors."
+  ],
+  "question": "Given that AI search can answer complex questions and help people make decisions *before* they ever visit your website, how might you need to change the kind of information you provide online so that AI *chooses* your content as the best source, rather than a competitor or forum?"
+}
