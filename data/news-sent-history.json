@@ -1,110 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://openai.com/index/introducing-shirudo",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.wired.com/story/goodbye-world-the-end-of-programmers",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/23/1149548/the-download-ai-judgment-problem-carbon-removal-crop-threat",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.wired.com/story/nvidia-is-powering-brain-computer-interfaces-now",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.26968",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.26663",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.27260",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.27046",
-      "date": "2026-11-24"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.27424",
-      "date": "2026-11-24"
-    },
-    {
       "key": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
       "date": "2026-11-25"
     },
@@ -1443,6 +1339,106 @@
     {
       "key": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report",
       "date": "2026-12-07"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.07614",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06883",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06991",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06945",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06496",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06667",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.07500",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06555",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06816",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.07271",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.07771",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.07331",
+      "date": "2026-12-08"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.06867",
+      "date": "2026-12-08"
     }
   ]
 }

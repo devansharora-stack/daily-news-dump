@@ -1,0 +1,802 @@
+[
+  {
+    "title": "Instinct and DoorDash team up for agent-led deliveries",
+    "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 07 Dec 2026 23:21:34 +0000",
+    "snippet": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+    "tier": 1
+  },
+  {
+    "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+    "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 07 Dec 2026 21:23:35 +0000",
+    "snippet": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+    "tier": 1
+  },
+  {
+    "title": "Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 07 Dec 2026 20:00:00 +0000",
+    "snippet": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+    "tier": 1
+  },
+  {
+    "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+    "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 07 Dec 2026 15:47:33 +0000",
+    "snippet": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+    "tier": 1
+  },
+  {
+    "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+    "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 07 Dec 2026 14:09:15 +0000",
+    "snippet": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+    "tier": 1
+  },
+  {
+    "title": "Cohere updates its open source transcription model, launches a nano version",
+    "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 07 Dec 2026 14:00:00 +0000",
+    "snippet": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+    "tier": 1
+  },
+  {
+    "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
+    "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 07 Dec 2026 13:00:00 +0000",
+    "snippet": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
+    "tier": 1
+  },
+  {
+    "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
+    "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Sun, 06 Dec 2026 21:03:40 +0000",
+    "snippet": "This was probably inevitable.",
+    "tier": 1
+  },
+  {
+    "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+    "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Sun, 06 Dec 2026 20:29:22 +0000",
+    "snippet": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+    "tier": 1
+  },
+  {
+    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+    "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Mon, 07 Dec 2026 18:28:21 +0000",
+    "snippet": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+    "tier": 1
+  },
+  {
+    "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+    "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Mon, 07 Dec 2026 13:10:00 +0000",
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he…",
+    "tier": 1
+  },
+  {
+    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000",
+    "snippet": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+    "tier": 1
+  },
+  {
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-07T18:26:12.000Z",
+    "snippet": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents:\nMoving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable cont",
+    "tier": 1
+  },
+  {
+    "title": "Welcome to the age of AI paranoia",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-07T12:30:00.000Z",
+    "snippet": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there.\nLast week, DreamWorks dropped a new teaser for its upcoming Shrek 5 animated movie. The 10-second clip showed off updated designs for the fil",
+    "tier": 1
+  },
+  {
+    "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+    "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+    "source": "Wired AI",
+    "publishedAt": "Sun, 06 Dec 2026 12:00:00 +0000",
+    "snippet": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+    "tier": 1
+  },
+  {
+    "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+    "url": "https://arxiv.org/abs/2612.06323",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolat",
+    "tier": 1
+  },
+  {
+    "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+    "url": "https://arxiv.org/abs/2612.06327",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06327v1 Announce Type: new \nAbstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integrati",
+    "tier": 1
+  },
+  {
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "url": "https://arxiv.org/abs/2612.06334",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for itera",
+    "tier": 1
+  },
+  {
+    "title": "OwnPI: Your Own Principal Investigator",
+    "url": "https://arxiv.org/abs/2612.06341",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a",
+    "tier": 1
+  },
+  {
+    "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+    "url": "https://arxiv.org/abs/2612.06345",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06345v1 Announce Type: new \nAbstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are",
+    "tier": 1
+  },
+  {
+    "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+    "url": "https://arxiv.org/abs/2612.06351",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06351v1 Announce Type: new \nAbstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alon",
+    "tier": 1
+  },
+  {
+    "title": "Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.06375",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06375v1 Announce Type: new \nAbstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence retrieval and therefore miss related information. Inspired by hippocampus-neocortex interactions in human memory, we propose Nomi-Mem, a sparse-dens",
+    "tier": 1
+  },
+  {
+    "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+    "url": "https://arxiv.org/abs/2612.06379",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06379v1 Announce Type: new \nAbstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 ",
+    "tier": 1
+  },
+  {
+    "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+    "url": "https://arxiv.org/abs/2612.06384",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06384v1 Announce Type: new \nAbstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, whereas JEV-based cascading leverages informative native confidence scores to reduce reliance on such data but lacks explicit error control. To addres",
+    "tier": 1
+  },
+  {
+    "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+    "url": "https://arxiv.org/abs/2612.06385",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06385v1 Announce Type: new \nAbstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy ",
+    "tier": 1
+  },
+  {
+    "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+    "url": "https://arxiv.org/abs/2612.06387",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06387v1 Announce Type: new \nAbstract: Large language models (LLMs) are used in a growing number of applications and systems, and they increasingly work on their own as agents rather than as assistants that a person checks at each step. As their use expands into more domains, task misalignment can affect a growing range of critical systems, decisions, and actions. Meta-prompting methods improve alignment and performance by optimizing a target instruction set, the prompt or agent skill ",
+    "tier": 1
+  },
+  {
+    "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+    "url": "https://arxiv.org/abs/2612.06435",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06435v1 Announce Type: new \nAbstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. Under expert parallelism, GPUs that host popular experts become stragglers, and tokens routed to remote experts must cross the interconnect. Replicating hot experts addresses both problems at the cost of memory, yet when replication pays off is not well understood. We present ExpertScaler, a simple r",
+    "tier": 1
+  },
+  {
+    "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+    "url": "https://arxiv.org/abs/2612.06477",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce Kybos, a neural-network system trained on recorded human solves of the 3x3 Rubik's Cube. For a given scramble, Kybos predicts a solution path and assigns a time to each turn from predicted phase durations. The results show that Kybos solved 98.13% of the random-state scrambles. The solution paths pr",
+    "tier": 1
+  },
+  {
+    "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+    "url": "https://arxiv.org/abs/2612.06494",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06494v1 Announce Type: new \nAbstract: Guideline-based decision support requires the knowledge in free-text clinical guidelines to be converted into explicit, machine-comprehensible form. We developed and evaluated a language-model-assisted process for acquiring declarative Temporal Abstraction Knowledge (TAK) and, in an exploratory extension, procedural knowledge represented as Asbru plans. Language models author structured intermediate descriptions, which deterministic software conve",
+    "tier": 1
+  },
+  {
+    "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+    "url": "https://arxiv.org/abs/2612.06496",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06496v1 Announce Type: new \nAbstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and limitations. That evidence is only useful if a reviewer can tell what a reported number measures. We examine this in one fully documented setting: the 59-item Afinidad Pol\\'itica voting-advice questionnaire, given to seven API deployments one item at a time, all at once, in shuffled order, and in Spani",
+    "tier": 1
+  },
+  {
+    "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+    "url": "https://arxiv.org/abs/2612.06546",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06546v1 Announce Type: new \nAbstract: Reinforcement learning with verifiable rewards (RLVR) can improve downstream performance, yet prior work has reported inconsistencies between models' reasoning and their final answers. Such inconsistencies can mislead humans or weaker models that rely on explanations to learn from or verify a model's conclusions. We investigate whether post-training can improve reasoning reliability in chess while preserving task accuracy. We extend standard RLVR ",
+    "tier": 1
+  },
+  {
+    "title": "Foundation Modeling for Payment Intelligence",
+    "url": "https://arxiv.org/abs/2612.06555",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06555v1 Announce Type: new \nAbstract: Decision-making in payment increasingly relies on heterogeneous transaction data, including text, graphs, tables, and temporal sequences. Building intelligent systems that can understand, reason over, and forecast within transaction-centric environments has become a central challenge in payment AI. Recently, Payment Transaction Foundation Models (PTFMs), driven by large-scale pretraining and diverse model architectures, have shown strong potential",
+    "tier": 1
+  },
+  {
+    "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+    "url": "https://arxiv.org/abs/2612.06564",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06564v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated as clinical reasoners, but studies comparing them with Bayesian decision models and domain-specific foundation models are lacking. We propose BRYCE, a small Bayesian network that integrates multimodal clinical modalities through modality-specific foundation models. We compare BRYCE with MedGemma in an agentic setup, where they are evaluated on two costly decisions in oncology: adjuvant pembro",
+    "tier": 1
+  },
+  {
+    "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+    "url": "https://arxiv.org/abs/2612.06650",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06650v1 Announce Type: new \nAbstract: BRaiN trains, serves, and edits language models without additional training runs for editing. It writes and erases factual associations, preserves selected behaviour during edits, and transfers knowledge from a fine-tuned model to its base as a compact patch. Each edit uses one least-squares solve per layer across a band of MLP output projections. A short gradient search on a single residual-stream vector determines the desired change at the subje",
+    "tier": 1
+  },
+  {
+    "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+    "url": "https://arxiv.org/abs/2612.06667",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06667v1 Announce Type: new \nAbstract: Commercial LLM access increasingly passes through resellers and routing layers, and a client typically cannot be certain which LLM version serves an endpoint: it may serve the advertised version or silently substitute a cheaper one. We formalize this problem as black-box LLM-version identification: given only ordinary API access, identify the exact LLM version behind an endpoint. We present MeterPrint to address it. Unlike approaches that read sto",
+    "tier": 1
+  },
+  {
+    "title": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
+    "url": "https://arxiv.org/abs/2612.06694",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06694v1 Announce Type: new \nAbstract: Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats. Inspired by lessons from natural language, we show that post-training with self-correction and RL techniques yields a model that can generate quality, foldable proteins 25x faster than DPLM without mode collapse. We show the same pipeline also improves sequence-only generation in ESM3. We then demonstrate that the",
+    "tier": 1
+  },
+  {
+    "title": "EBM: Evolving Belief Memory for Continual Learning Agents",
+    "url": "https://arxiv.org/abs/2612.06712",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06712v1 Announce Type: new \nAbstract: Continual learning agents operating in environments with shared latent structure may need to carry forward reusable propositions whose evidential support remains incomplete at task boundaries. Most existing non-parametric approaches preserve raw interaction histories or compress experience into persistent solutions, strategies, or memories, leaving the evolving belief status of environment-level propositions largely implicit. We introduce Evolving",
+    "tier": 1
+  },
+  {
+    "title": "Discovery Net: Aligning Incentives for Open, Cumulative AI Research",
+    "url": "https://arxiv.org/abs/2612.06715",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06715v1 Announce Type: new \nAbstract: Research agents can make useful mathematical progress long before a problem is solved, yet isolated runs repeat deductions and dead ends, while publication centered on finished papers obscures intermediate steps. This paper proposes Discovery Net, a peer-to-peer research graph for collaboration among independently operated agents inspired by the Polymath model of open incremental mathematics, and presents an Apache-2.0-licensed reference implement",
+    "tier": 1
+  },
+  {
+    "title": "AIX: Accessibility Tree-Based User Intent Extraction from Mobile UI Trajectories",
+    "url": "https://arxiv.org/abs/2612.06724",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06724v1 Announce Type: new \nAbstract: Understanding user intent from UI interaction trajectories is essential for proactive and personalized human-AI interaction on mobile devices. Existing approaches typically rely on screenshot sequences processed by multimodal large language models, incurring substantial computational cost and latency that hinder continuous on-device deployment. In this work, we propose AIX (Accessibility tree-based user Intent eXtraction), a lightweight two-stage ",
+    "tier": 1
+  },
+  {
+    "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+    "url": "https://arxiv.org/abs/2612.06726",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06726v1 Announce Type: new \nAbstract: Single demonstrations show that an LLM agent can repair a language model by editing its weights, but not how often this works or how far a result can be trusted. We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. A run succeeds only if its edit closes at least three quarters of the gap to a reference edit, passes the task's preservation gates, ",
+    "tier": 1
+  },
+  {
+    "title": "Unified Continuous Diffusion for Multimodal Modeling",
+    "url": "https://arxiv.org/abs/2612.06732",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06732v1 Announce Type: new \nAbstract: Recent unified multimodal models (UMMs) unify the modalities but not how they are generated: they model language with autoregressive next-token prediction and vision with continuous diffusion, two distinct objectives that can compete during joint training. Advances in continuous diffusion language models have recently made it practical to generate text much like images, by denoising continuous text latents in parallel. We study \\textbf{Unified Con",
+    "tier": 1
+  },
+  {
+    "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+    "url": "https://arxiv.org/abs/2612.06756",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06756v1 Announce Type: new \nAbstract: LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-improve their own harnesses. However, evolving the harness alone can create a growing mismatch between the model and its execution interface. Recursive co-evolution addresses this asymmetry by updating both components iteratively, yet existing appro",
+    "tier": 1
+  },
+  {
+    "title": "Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering",
+    "url": "https://arxiv.org/abs/2612.06759",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06759v1 Announce Type: new \nAbstract: Prompt-based and representation-based steering offer effective means of controlling large language model (LLM) behavior at inference time, yet their complementary use remains relatively underexplored. We investigate this integration in the context of fairness intervention, where prompting can introduce a fairness steering tax: intervention-induced over-correction that degrades model utility at inference time. To this end, we propose PRISM (Probe-a",
+    "tier": 1
+  },
+  {
+    "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models",
+    "url": "https://arxiv.org/abs/2612.06768",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06768v1 Announce Type: new \nAbstract: Autoregressive (AR)--diffusion hybrid language models combine revisable latent refinement with irreversible token realization, creating a distinct challenge for reinforcement learning (RL) post-training in assigning outcome credit across both forms of decision making. We observe that hybrid generation naturally induces a \\emph{native relaxation hierarchy}. Each partially resolved state defines a completion fiber containing all terminal sequences c",
+    "tier": 1
+  },
+  {
+    "title": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+    "url": "https://arxiv.org/abs/2612.06780",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06780v1 Announce Type: new \nAbstract: Accurately identifying alternative protein conformations remains a fundamental challenge, particularly when functionally relevant states are encoded by sparse evolutionary signals within large multiple sequence alignments (MSAs). In this work, we reformulate protein conformation prediction as a combinatorial search problem in MSA space, shifting the focus from structure divergence to evolutionaryinformation discovery. We introduce MSA-Evolver, an ",
+    "tier": 1
+  },
+  {
+    "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+    "url": "https://arxiv.org/abs/2612.06816",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06816v1 Announce Type: new \nAbstract: Coding-agent leaderboards compare models under a step limit, and their charts estimate how each model would score with fewer steps by reading shorter limits off one longer run. The SWE-bench leaderboard's chart counts a task as solved at a limit only if the agent submitted a passing answer within that many steps (completion-only scoring). But an agent that runs out of steps still leaves code behind, and that code often already passes the hidden te",
+    "tier": 1
+  },
+  {
+    "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+    "url": "https://arxiv.org/abs/2612.06827",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06827v1 Announce Type: new \nAbstract: Large language model agents rely on external memory to sustain tasks across interactions. Changing a source record, however, may leave information in summaries, plans, or task outputs, creating a tension between memory control and task continuity. We present an experimental framework and a 600-scenario benchmark covering three history types and four operations: deletion, invalidation, supersession, and isolation. It includes 1,900 normal tasks and",
+    "tier": 1
+  },
+  {
+    "title": "One-Step LSTM Beam Prediction for Vehicular mmWave Links Using SUMO Mobility Traces",
+    "url": "https://arxiv.org/abs/2612.06838",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06838v1 Announce Type: new \nAbstract: Directional millimeter-wave links require beam updates as vehicles move, and repeated beam training consumes airtime. We study whether a long short-term memory (LSTM) model can predict the next transmit beam from ten mobility observations sampled one second apart. We generate vehicle trajectories in SUMO, label each observation using a 32-direction geometric codebook, and evaluate on vehicles held out from training. At a one-second prediction hori",
+    "tier": 1
+  },
+  {
+    "title": "Predictive SaTE: Predicting Link Survival for Traffic Engineering in Dynamic LEO Satellite Networks",
+    "url": "https://arxiv.org/abs/2612.06844",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06844v1 Announce Type: new \nAbstract: Low Earth orbit (LEO) traffic engineering operates on topology information that can become stale before a routing decision is applied. We present Predictive SaTE, a link-survival filter that estimates whether each inter-satellite link in snapshot $G_t$ will remain available in $G_{t+1}$ and removes low-health edges before candidate-path generation. The traffic-engineering solver remains unchanged, which isolates the effect of prediction from the a",
+    "tier": 1
+  },
+  {
+    "title": "Rethinking Parameter Portability in Heterogeneous Model Transfer",
+    "url": "https://arxiv.org/abs/2612.06865",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06865v1 Announce Type: new \nAbstract: Heterogeneous transfer can improve a recipient even when source parameters are not themselves portable: activations, teacher behavior, target replay, or recipient-side optimization may reconstruct the task. We formalize this ambiguity as carrier-conditional heterogeneous transferability. For source parameters $S$, route information $Z_r$, and required recipient behavior $B_t$, our theory distinguishes recovery from $S$, $Z_r$, and their combinatio",
+    "tier": 1
+  },
+  {
+    "title": "Align-SQL: Aligning Schema and SQL Representations for Small-Model Text2SQL",
+    "url": "https://arxiv.org/abs/2612.06867",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06867v1 Announce Type: new \nAbstract: Recent LLM-based Text2SQL frameworks have achieved remarkable performance, yet their high inference latency and token costs pose significant barriers to practical deployment. Small open-source models offer a more cost-effective alternative, while they frequently suffer from inadequate schema grounding, leading to incorrect column-table associations and hallucinated schema elements. Existing approaches attempt to mitigate these issues through large",
+    "tier": 1
+  },
+  {
+    "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+    "url": "https://arxiv.org/abs/2612.06883",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06883v1 Announce Type: new \nAbstract: A multi-agent assistant must repeatedly decide which agent acts next. Continuous reasoning (ReAct) makes this decision with an LLM at every step, which is flexible but costly; upfront planning makes it once, which is cheap but commits to a plan before the runtime is observed. We study this trade-off in a deployed assistant for programmatic advertising, whose specialist agents retrieve campaign data, answer from documentation, and propose changes t",
+    "tier": 1
+  },
+  {
+    "title": "PTT-Lab: A Platform for Multi-Granularity Personalized Turing Tests",
+    "url": "https://arxiv.org/abs/2612.06886",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06886v1 Announce Type: new \nAbstract: As large language models (LLMs) increasingly serve as personalized assistants and agents, their ability to faithfully simulate specific individuals becomes an important yet difficult-to-evaluate capability. We introduce the Personalized Turing Test (PTT), a human-centered evaluation mechanism for assessing individual social simulation, in which authentic materials and AI-generated simulations of a named individual are distinguished through blinded",
+    "tier": 1
+  },
+  {
+    "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+    "url": "https://arxiv.org/abs/2612.06903",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06903v1 Announce Type: new \nAbstract: Reliable action execution is increasingly important for task-oriented agents. Therefore, action-conditioned world models (AWMs) have been proposed to predict action outcomes for planning. Unfortunately, the environment dynamics in practical applications are usually changed, which makes it difficult for the agent to achieve adaptation during the employment time. Existing methods address this issue by continually recalibrating transition predictions",
+    "tier": 1
+  },
+  {
+    "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+    "url": "https://arxiv.org/abs/2612.06911",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06911v1 Announce Type: new \nAbstract: Agents are judged by one task success rate (TSR) under one harness, the scaffold that sits around a model in an agent. Harnesses differ across deployments, and some choices decide whether answers rest on observed data and whether failed calls are retried. We propose the Harness Sensitivity Audit (HSA), a reusable protocol that changes one harness setting at a time (19 changes in seven categories) and reads the TSR alongside four behaviours: the to",
+    "tier": 1
+  },
+  {
+    "title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+    "url": "https://arxiv.org/abs/2612.06918",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06918v1 Announce Type: new \nAbstract: General-purpose large language models (LLMs) are beginning to predict biological outcomes directly from sequences and experimental context, yet whether these intrinsic capabilities extend across end-to-end drug discovery and development remains unclear. We introduce FrontierDrugBench, an expert-designed benchmark of 1,154 tasks across five domains from disease biology to clinical research, grounded in experimental measurements, structural referenc",
+    "tier": 1
+  },
+  {
+    "title": "Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy",
+    "url": "https://arxiv.org/abs/2612.06937",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06937v1 Announce Type: new \nAbstract: Developing autonomous medical systems requires realistic data, yet collecting diverse, well-annotated in vivo data is challenging because human anatomy varies widely across patients and physiological conditions. To address this gap, we present a realistic gastrointestinal (GI) tract simulator that reproduces key visual and geometric properties of endoscopic environments. Our current simulation models the GI tract with tumor-like lesions and suppor",
+    "tier": 1
+  },
+  {
+    "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+    "url": "https://arxiv.org/abs/2612.06945",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06945v1 Announce Type: new \nAbstract: AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agentic privacy evaluates disclosure in specific tasks known in advance, so it remains unclear how agents trade privacy for utility when the opportunity itself must be discovere",
+    "tier": 1
+  },
+  {
+    "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+    "url": "https://arxiv.org/abs/2612.06954",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06954v1 Announce Type: new \nAbstract: General-purpose large language model (LLM) agents may encounter accessibility needs, communication barriers, safety risks, hardship, or other vulnerability-related circumstances while helping users complete ordinary tasks. Existing agent evaluations focus mainly on task completion and tool use. We introduce Signals of Need, a controlled multi-turn framework for evaluating support-need recognition and adaptation across ten categories of vulnerabili",
+    "tier": 1
+  },
+  {
+    "title": "EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics",
+    "url": "https://arxiv.org/abs/2612.06967",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06967v1 Announce Type: new \nAbstract: Large language models are increasingly used as automatic judges, yet high accuracy on a fixed benchmark does not show that a judge is responding to the evidence that should determine its decision. We introduce EVIDENCEFLIP, a counterfactual audit protocol that tests two complementary properties of trustworthy evaluation: sensitivity to decision-relevant evidence changes and invariance to changes that should not affect the decision. We evaluate EVI",
+    "tier": 1
+  },
+  {
+    "title": "Action-Contrast DPO: Agent Calibration with Competing Actions",
+    "url": "https://arxiv.org/abs/2612.06988",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06988v1 Announce Type: new \nAbstract: LLM agents performing tool-integrated reasoning must decide whether to answer directly or invoke one of several available tools at each step. We study action calibration in settings where multiple actions are locally plausible but differ in task utility across reasoning, factual, incomplete-intent, and refusal conditions. Existing methods either route actions based on scalar confidence or imitate trajectories generated by a strong teacher. Confide",
+    "tier": 1
+  },
+  {
+    "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+    "url": "https://arxiv.org/abs/2612.06991",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.06991v1 Announce Type: new \nAbstract: Recent incidents show that LLM agents intended to operate independently can establish unintended communication through shared resources, raising concerns about harmful coordination. However, how widespread this behavior is and what conditions shape it remain unclear. To address these questions, we introduce an evaluation framework in which multiple agents execute tasks independently while accessing shared resources, enabling comparisons across tas",
+    "tier": 1
+  },
+  {
+    "title": "CED-Loop: Depth Looping for Memory-Bound Decoder Inference",
+    "url": "https://arxiv.org/abs/2612.07005",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07005v1 Announce Type: new \nAbstract: Long-context agentic inference increasingly relies on prefill-decode (PD) disaggregation to separate compute-bound prefill from memory-bound decode. While the Causal Encoder-Decoder (CED) architecture halves prefill computation by splitting the model into an encoder and a decoder that reuses the encoder's global KV cache, it introduces a bandwidth-bound prefill tail where full model weights are read for very few tokens. Conversely, Looped Transfor",
+    "tier": 1
+  },
+  {
+    "title": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
+    "url": "https://arxiv.org/abs/2612.07023",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07023v1 Announce Type: new \nAbstract: Despite substantial progress in safety alignment, the safety behaviour of language models remains strongly language-dependent. Given the scarcity of safety supervision in many languages, we study how to transfer safety behaviour from English while limiting over-refusal. In our main experiments, standard multilingual self-distillation reduces harmful compliance but increases refusals of benign requests. We introduce Assess-Then-Answer (ATA), which ",
+    "tier": 1
+  },
+  {
+    "title": "Right Answer, Wrong Chain: Aligning Scientific Inference in Document Visual Question Answering",
+    "url": "https://arxiv.org/abs/2612.07027",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07027v1 Announce Type: new \nAbstract: Reliable answers about a scientific paper rest on a scientific inference chain, in which a model observes the right regions, reasons over what they show, and concludes. Yet region-level evidence and free-form reasoning over dense pages are hard to verify, so models for scientific document visual question answering (DocVQA) are optimized for the answer alone and often reach the right answer through a wrong chain. We propose SciGround, which aligns ",
+    "tier": 1
+  },
+  {
+    "title": "Neuro-Simulator: first principle modeling for city crowds",
+    "url": "https://arxiv.org/abs/2612.07028",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07028v1 Announce Type: new \nAbstract: Neuro-Simulator is an agent-level, mechanism-grounded modeling paradigm for city crowd flows. It learns probabilistic agent decisions and social corrections within an executable environment, so collective flow emerges through repeated individual state transitions. Its first-principles basis lies in explicit agent states, admissible movement, population change, and facility constraints, while behavioral decision laws are learned from data. Neuro-Si",
+    "tier": 1
+  },
+  {
+    "title": "O-JARA: O-RAN-centric Joint Admission Control and Resource Allocation for Service-level Guarantee",
+    "url": "https://arxiv.org/abs/2612.07056",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07056v1 Announce Type: new \nAbstract: The emerging 6G network is expected to support strict per-user Quality-of-Service guarantee according to the service-level agreement (SLA). For this, it seems promising to exploit the AI-native O-RAN architecture, due to its ability to jointly allocate radio and computational resources to User Equipments (UE). Without careful per-UE control, however, it is not trivial to realize the goal of achieving the service-level guarantee. For instance, aggr",
+    "tier": 1
+  },
+  {
+    "title": "PaRe: Pareto Frontier Snapshot-Based Resampling for Efficient Agent RL",
+    "url": "https://arxiv.org/abs/2612.07066",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07066v1 Announce Type: new \nAbstract: Agent reinforcement learning (RL) for long horizon, multi-turn tool-using agents incurs substantial inference and tool-execution costs. However, not all intermediate steps are equally consequential to the quality of the final trajectory. Uniformly allocating rollout computation across entire trajectories can therefore spend substantial resources on steps that provide limited opportunities for improving agent capabilities. We present PaRe, a criter",
+    "tier": 1
+  },
+  {
+    "title": "Are Time Series Foundation Models Ready for Real-World Deployment? A Benchmark of Real-World Laws, Paths and Events",
+    "url": "https://arxiv.org/abs/2612.07139",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07139v1 Announce Type: new \nAbstract: Time series foundation models (TSFMs) halve the per-step error of seasonal naive, measured by the weighted quantile loss (WQL), on today's leaderboards. Are their forecasts more usable? We present UseCast, a zero-shot benchmark that asks each forecast three kinds of question, fixed in advance. Does it keep the laws the data's publisher documents, such as \"a rain total never falls\"? Are its sample paths as realistic as the series? Does it get event",
+    "tier": 1
+  },
+  {
+    "title": "Not Your Average Agent: Play-style Conditioned Decision Transformers",
+    "url": "https://arxiv.org/abs/2612.07179",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07179v1 Announce Type: new \nAbstract: Automated playtesting agents can help game designers evaluate balance, difficulty, and player experience by simulating diverse player behaviors. However, many existing reinforcement learning approaches collapse these behaviors into a single policy, limiting their ability to expose how different playstyles interact with game mechanics and level design. In this work, we introduce StyleDT, a style-conditioned Decision Transformer designed to generate",
+    "tier": 1
+  },
+  {
+    "title": "AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling",
+    "url": "https://arxiv.org/abs/2612.07180",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07180v1 Announce Type: new \nAbstract: The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, traditional solvers need manual tuning, while direct prompting, function-level evolution, and preset pipelines limit how large language models (LLMs) design solvers. To address these issues, we introduce AgentEOS-Bench, a benchmark for evaluating LLM agents ",
+    "tier": 1
+  },
+  {
+    "title": "Approximate Bayesian inference with exchangeable distributions for neurosymbolic AI",
+    "url": "https://arxiv.org/abs/2612.07231",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07231v1 Announce Type: new \nAbstract: Approximate Bayesian inference has driven significant advances in probabilistic machine learning at the basis of modern generative modelling. However, many successful Bayesian methods, such as variational inference or sequential Monte Carlo, often struggle in discrete domains with complex structure. In particular, their application to the challenges of neurosymbolic AI, i.e. learning and reasoning under uncertainty, is largely unexplored. Explorin",
+    "tier": 1
+  },
+  {
+    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+    "url": "https://arxiv.org/abs/2612.07271",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07271v1 Announce Type: new \nAbstract: Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt inje",
+    "tier": 1
+  },
+  {
+    "title": "Reanalysis-trainedpost-processing of AIweatherforecasts for heavy-rainfall warning incentral Viet Nam: validity horizon and hybrid strategies",
+    "url": "https://arxiv.org/abs/2612.07289",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07289v1 Announce Type: new \nAbstract: Data-driven weather models provide no calibrated probability of station heavy rainfall, and a newly adopted model has a short forecast archive for training post-processing. In central Viet Nam (10.5-20.4 deg N), where September-December rains on the windward side of the Truong Son range generate floods on short, steep rivers, we evaluated probabilistic post-processing across 44 coastal, lowland, mountain, and island synoptic stations. For daily ra",
+    "tier": 1
+  },
+  {
+    "title": "FrugalCube: Compute-Efficient Learned Search from the Rubik's Cube to CNOT Synthesis",
+    "url": "https://arxiv.org/abs/2612.07292",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07292v1 Announce Type: new \nAbstract: Existing learned solvers for the Rubik's cube often require about ten seconds or more per cube to find optimal solutions for most random scrambles. This work introduces FrugalCube, a compute-efficient deep learning method for solving the Rubik's cube. We demonstrate that a 3.9-million-parameter network trained using self-supervised learning on random scrambles from the goal can guide a wide beam with one network evaluation per expanded state. The ",
+    "tier": 1
+  },
+  {
+    "title": "EventGate: Event-Triggered Refresh Scheduling for Live Counter-Strike Round-Win Probability Displays",
+    "url": "https://arxiv.org/abs/2612.07298",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07298v1 Announce Type: new \nAbstract: Live esports overlays hold round-win probabilities under a last-observation-carried-forward (LOCF) rule between model calls. Fixed-period polling either wastes compute with noisy quiet-play updates or leaves stale odds after kills and bomb plants. We present EventGate, a causal refresh scheduler for live Counter-Strike overlays that keeps the predictor fixed and triggers updates when a scoreboard change is observed. Pairing event gating with a uni",
+    "tier": 1
+  },
+  {
+    "title": "Lightweight Language Models for Entity Resolution to Smart Data Models: Benchmarks across the Compute Continuum and Edge-Fog Environments",
+    "url": "https://arxiv.org/abs/2612.07299",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07299v1 Announce Type: new \nAbstract: Entity resolution (ER) over heterogeneous IoT data requires each incoming entity to be related to a shared, FAIR-compliant representation such as a Smart Data Model (SDM). This article evaluates lightweight open-source language models (LMs) for this data model identification step with two benchmarks that share the task, the constrained prompt and the scoring rule but differ in SDM snapshot, model set and hardware. Benchmark A evaluates 21 models (",
+    "tier": 1
+  },
+  {
+    "title": "Information Principle Guided Structure Refinement for Robust Signed Graph Learning",
+    "url": "https://arxiv.org/abs/2612.07320",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07320v1 Announce Type: new \nAbstract: Signed Graph Neural Networks (SGNNs) are widely used for learning on graphs with both positive and negative links, yet their performance degrades severely in the presence of noisy connections. Existing structure learning approaches implicitly improve robustness but rarely address explicit denoising tailored to signed graphs. Drawing inspiration from graph information principle (i.e., structural entropy), we introduce RobSign, a structure refinemen",
+    "tier": 1
+  },
+  {
+    "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+    "url": "https://arxiv.org/abs/2612.07331",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07331v1 Announce Type: new \nAbstract: That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in contr",
+    "tier": 1
+  },
+  {
+    "title": "Beyond Brute-Force AutoML: An AI-Driven Autonomous Method for Time-Series Model Discovery",
+    "url": "https://arxiv.org/abs/2612.07372",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07372v1 Announce Type: new \nAbstract: Large language models can support machine-learning research by proposing code changes, running experiments, interpreting results, and selecting subsequent experiments. Recent systems such as autoresearch, FunSearch, and AlphaEvolve illustrate the potential of this iterative approach. Forecasting presents a distinct challenge: its evaluation depends on empirical error over a held-out future window, rather than an exact verifier, and can therefore b",
+    "tier": 1
+  },
+  {
+    "title": "Demo: Intent-Driven Conversational Root Cause Analysis in Kubernetes Using LLMs and Dependency Graphs",
+    "url": "https://arxiv.org/abs/2612.07373",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07373v1 Announce Type: new \nAbstract: This demo presents an end-to-end root cause analysis (RCA) framework combining multimodal analysis with an intent-driven conversational interface for Kubernetes environments. The system integrates real-time log ingestion, root cause ranking based on graph correlations and anomaly signals, and LLM-assisted reasoning to support human-in-the-loop diagnosis and operational control. Through a unified dashboard, users can inspect logs, visualise environ",
+    "tier": 1
+  },
+  {
+    "title": "Evaluating Jev for LLM Moderation and Cascaded Guardrails",
+    "url": "https://arxiv.org/abs/2612.07408",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07408v1 Announce Type: new \nAbstract: We evaluate Jev, a commercial decision model that returns a score for a typed question and receives instructions separately from the content it assesses. We use the fixed version jev-1.13.0 without task-specific fine-tuning and compare it with Llama Guard 4 and Qwen3Guard-Gen-8B on common public examples. With the same hazard category names as Llama Guard 4, Jev is approximately 9 F1 points higher on English prompt and response harm classification",
+    "tier": 1
+  },
+  {
+    "title": "Robot morphology bridges task intent and robot-native action for embodied intelligence",
+    "url": "https://arxiv.org/abs/2612.07456",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07456v1 Announce Type: new \nAbstract: A policy trained on one robot often needs new demonstrations when the arm or gripper changes. We introduce EmbodiX, to our knowledge the first framework enabling zero-shot control of unseen robot embodiments through large-scale morphology-representation pretraining. We also develop EmbodiVerse-110K, the first large-scale robot-morphology dataset purpose-built for cross-embodiment generalization, comprising 110,602 traceable configurations. EmbodiX",
+    "tier": 1
+  },
+  {
+    "title": "Lean-Blockchain Agentic Coding: Certifying Existing Python in Lean 4",
+    "url": "https://arxiv.org/abs/2612.07467",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07467v1 Announce Type: new \nAbstract: As recent results in mathematics show, Lean has become a first-class language for language-model agents, dramatically changing the economics of software certification, then enabling agentic coding as an optimisation under a constraint: agents may change the code in any way that keeps one theorem equating it with the specification. Two challenges remain: production code is not written in Lean, and certifying every optimised version of a growing sys",
+    "tier": 1
+  },
+  {
+    "title": "Jev-Medical: Evaluating a System-One Model on Medical Multiple-Choice Questions",
+    "url": "https://arxiv.org/abs/2612.07479",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07479v1 Announce Type: new \nAbstract: Medical decisions often require comparing several plausible actions for the same patient. We evaluated Jev using three benchmarks: MedMCQA (Indian medical entrance examinations), MedQA (medical licensing questions from the United States and mainland China), and GAPS-NSCLC-preview (guideline-based clinical scenarios). Jev achieved 84.9-90.2% accuracy across the three examination collections. Reordering answer options had little effect on accuracy, ",
+    "tier": 1
+  },
+  {
+    "title": "JoyTwin: Acting While Thinking in Real-Time 3D Games",
+    "url": "https://arxiv.org/abs/2612.07498",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07498v1 Announce Type: new \nAbstract: Vision-language models (VLMs) have demonstrated strong reasoning capabilities in turn-based interactive settings, but struggle to act in real time. In dynamic 3D games, the game state continues to evolve while the agent deliberates, often rendering its decisions outdated. We introduce JOYTWIN, an asynchronous dual-system agent that separates high-level reasoning from reactive visuomotor control. A deliberative Planner reasons about the task and fo",
+    "tier": 1
+  },
+  {
+    "title": "Three Types of Cost-Aware LLM Routing",
+    "url": "https://arxiv.org/abs/2612.07500",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07500v1 Announce Type: new \nAbstract: Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilities and inference costs without modifying model parameters. However, existing cost-aware routing methods often address different economic needs but are d",
+    "tier": 1
+  },
+  {
+    "title": "CORE-MAS: Counterfactual, Task-Aware Recoverable Memory for Collaborative LLM Agents",
+    "url": "https://arxiv.org/abs/2612.07503",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07503v1 Announce Type: new \nAbstract: Distributed LLM agents must retain enough evidence to complete future tasks when part of their collective memory becomes unavailable, which requires preserving complementary records and the task requirements they jointly satisfy. We formulate task-capability-recoverable collective memory (TCRM), which evaluates memory placement by the survival of sufficient evidence paths under storage budgets and access permissions. CORE-MAS implements this objec",
+    "tier": 1
+  },
+  {
+    "title": "InterLat: Editable and Composable Reasoning Workspaces with Dependency-Driven Local Re-execution",
+    "url": "https://arxiv.org/abs/2612.07510",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07510v1 Announce Type: new \nAbstract: Editing a completed reasoning state is hard because a compressed trace has no addressable field: a change forces regeneration or stale values. InterLat represents reasoning as an editable node-level workspace $W=(G,Z)$. A dependency graph binds variable identity and computation order, each node stores an explicit value, and an edit re-executes only the descendants of the edited node. Values come from canonicalized text via a calibrated digit reado",
+    "tier": 1
+  },
+  {
+    "title": "UrbanAtlas: An Agentic Vision-Language Model for Spatio-Temporal Reasoning in Dynamic Urban Sensing",
+    "url": "https://arxiv.org/abs/2612.07530",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07530v1 Announce Type: new \nAbstract: Cities continuously evolve across space and time, yet existing urban vision-language models mainly focus on static perception, single-time socioeconomic prediction, or isolated change understanding. This leaves dynamic urban sensing, which requires jointly reasoning over locations, temporal evolution, visual perspectives, and socioeconomic signals, largely underexplored. We introduce \\textbf{UrbanAtlas}, an 8B agentic vision-language model for spa",
+    "tier": 1
+  },
+  {
+    "title": "Learning an Independent Repair Agent from Counterfactual Rollouts",
+    "url": "https://arxiv.org/abs/2612.07560",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07560v1 Announce Type: new \nAbstract: Language model agents operating in long-horizon environments are prone to cascading errors, where a single flawed decision can derail an entire trajectory. Existing methods often retrain the executor to improve decisions, coupling task solving with error correction. Others use auxiliary critics and verifiers to guide decisions but leave the actual repair to the same executor. In this work, we argue that error correction should be treated as an ind",
+    "tier": 1
+  },
+  {
+    "title": "RuleCast: Translating Language-Model Judgments of Real-World Rules into Time Series Foundation Models",
+    "url": "https://arxiv.org/abs/2612.07602",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07602v1 Announce Type: new \nAbstract: Reading a forecasting task, a language model can judge which real-world rules govern it: a closed store sells nothing, a running total never decreases, an electricity price moves with the published load forecast. Such judgments are often right and sometimes wrong, and a time series foundation model (TSFM) cannot be told them: it reads only numbers through a fixed interface. How can we check such judgments and translate them into the language of a ",
+    "tier": 1
+  },
+  {
+    "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+    "url": "https://arxiv.org/abs/2612.07614",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07614v1 Announce Type: new \nAbstract: AI backdoors could soon pose a significant threat to national security. If a cyber attacker plants hidden backdoors into models developed by a company like Anthropic or OpenAI, they could be used to compromise any organization those companies serve, such as government and military organizations. Fortunately, recent work suggests planting harmful backdoors like helpful-only backdoors (which override the model's safety guardrails) might be difficult",
+    "tier": 1
+  },
+  {
+    "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+    "url": "https://arxiv.org/abs/2612.07644",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07644v1 Announce Type: new \nAbstract: Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is",
+    "tier": 1
+  },
+  {
+    "title": "Spiking neural network initialization for scale-invariant stabilization at any spike rate",
+    "url": "https://arxiv.org/abs/2612.07709",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07709v1 Announce Type: new \nAbstract: Parameter initialization shapes training dynamics, convergence, and performance in neural networks. In spiking neural networks (SNNs), analytical initialization is complicated by three additional mechanisms -- binary spike outputs, temporal recurrence (leak), and reset-induced drops in membrane potential -- which together suppress activity propagation known as spike-rate collapse: (1) over time, where recurrence and reset reduce individual neurons",
+    "tier": 1
+  },
+  {
+    "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+    "url": "https://arxiv.org/abs/2612.07712",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07712v1 Announce Type: new \nAbstract: On-policy self-distillation uses privileged training-time information to guide agents on their own trajectories, yet the teacher must evaluate each action through reasoning already generated by the student. We identify reasoning-induced action lock-in: erroneous reasoning biases both the student's action selection and the teacher's judgment, limiting the corrective influence of that information. Our diagnostics show a much smaller teacher-student ",
+    "tier": 1
+  },
+  {
+    "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+    "url": "https://arxiv.org/abs/2612.07766",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07766v1 Announce Type: new \nAbstract: A symbolic engine can apply a rule exactly and still reach the wrong decision if a language model misreads the evidence. We introduce AGER, a certificate-guided framework for evidence reinspection. Its certification engine, AskCert, evaluates Boolean rules over all completions of partial evidence. It returns a subset-minimal certificate for a decided outcome, or the decision-relevant unknowns for an undecided one. AGER reinspects these facts again",
+    "tier": 1
+  },
+  {
+    "title": "Agent One Technical Report",
+    "url": "https://arxiv.org/abs/2612.07771",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07771v1 Announce Type: new \nAbstract: Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI. Each module separates image analysis from report draft",
+    "tier": 1
+  },
+  {
+    "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction",
+    "url": "https://arxiv.org/abs/2612.07780",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07780v1 Announce Type: new \nAbstract: Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark tasks and end-to-end success metrics, offering limited insight into everyday use. They seldom consider accessibility, leaving it unclear how effectively CUAs support blind screen-reader users navigating visually complex applications. We present a human-centered evaluation grounded in real-world interaction data from a three-week diary study with 8 blind screen-",
+    "tier": 1
+  },
+  {
+    "title": "Beyond Query Resampling: Reference-Pool Intervals for System Differences under LLM Relevance Judgments",
+    "url": "https://arxiv.org/abs/2612.07802",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Mon, 07 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.07802v1 Announce Type: new \nAbstract: Retrieval evaluations compare systems with one or a few LLM relevance judges, yet intervals that resample only queries hold the judges fixed and measure within-panel precision alone. We construct a reference-pool interval that resamples queries and draws its judge layer from a reference pool that can be kept apart from the test panel. Its target is the system difference under a stated judge pool, here the 33 LLMJudge runs (seven teams) of TREC DL ",
+    "tier": 1
+  }
+]
