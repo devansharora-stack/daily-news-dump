@@ -1,110 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.wired.com/story/jensen-huang-nvidia-us-national-security-risks",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.28341",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.28610",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.29133",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/24/jensen-huang-still-thinks-a-succession-plan-creates-unnecessary-hierarchy",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.wired.com/story/ai-solved-maths-most-famous-problem",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/ifood",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.28660",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.28748",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://www.wired.com/story/dont-bring-up-ai-if-you-want-to-enjoy-your-thanksgiving",
-      "date": "2026-11-25"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers",
-      "date": "2026-11-25"
-    },
-    {
       "key": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
       "date": "2026-11-26"
     },
@@ -1439,6 +1335,106 @@
     {
       "key": "https://arxiv.org/abs/2612.06867",
       "date": "2026-12-08"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.08225",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.08683",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://ai-circular-economy.com",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://openai.com/index/millennium-expands-openai-access",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://openrouter.ai/state-of-ai/2026",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.08470",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.08483",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.08648",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.08464",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.08332",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-09"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world",
+      "date": "2026-12-09"
     }
   ]
 }
