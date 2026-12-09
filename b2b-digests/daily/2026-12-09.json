@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "type": "resource",
+  "topic": "B2B SEO in the Age of AI Search",
+  "dayLabel": "Day 3 of 3",
+  "headline": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+  "keyNotes": [
+    "Google now shows how often people click on AI-generated answers (called \"AI Overviews\" or \"AI Mode\"), and they found that 50% of websites actually get more clicks from these AI features than from regular search results.",
+    "Google's AI, which creates summaries and answers, doesn't just make things up; it starts by looking at the best regular search results and might even do more searches to find good information to cite.",
+    "If you want your website's content to be used correctly by Google's AI, it's really important to keep your information accurate and up-to-date.",
+    "If you have to remove many pages from your website, like old product listings, telling Google they are \"Gone\" (a \"410 status code\") might make Google's robots check those pages less often than if you just say they are \"Not found\" (a \"404 status code\").",
+    "Google is combining how users pick their favorite websites into one new \"Favorites\" feature, meaning if someone likes your site, that preference will now apply to AI answers and other Google features."
+  ],
+  "question": "The article mentions that Google's AI starts by looking at regular search results and then might do more searches to find supporting information. If your business relies on being a trusted source, how might this process change the way you think about creating content, knowing that AI could be \"re-searching\" to validate or expand on what you've already published?"
+}
