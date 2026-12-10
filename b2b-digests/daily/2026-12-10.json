@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-10",
+  "type": "recap-and-resource",
+  "recapTopic": "B2B SEO in the Age of AI Search",
+  "recap": {
+    "intro": "Hey everyone! This week, we dove into how AI is totally changing the game for B2B SEO, and what that means for getting your content seen.",
+    "bullets": [
+      "First, we saw that the old way of thinking that a search query (what someone types in) tells you exactly where they are in their buying process (like, are they just looking, or ready to buy?) was never quite right, and AI search really highlights this. Now, people can ask super detailed questions all at once, covering many parts of their decision, and they're often making choices right in the search engine. In fact, one study showed that when AI summaries are around, people click on regular search results only 8% of the time, compared to 15% without them!",
+      "Building on that, we learned that even though AI answers might seem to keep people on Google, it's actually creating new opportunities for clicks! One author saw nearly 20% (19.8%) of their clicks come from Google's AI features, and the 'CTR' (that's the percentage of people who click your link) was actually higher from AI (0.89%) than from regular search (0.68%). Especially on phones, AI clicks were almost three times higher! This tells us that while AI might use your general info to answer questions, detailed guides, strong opinions, and original research are what really make people click through to *your* website.",
+      "Finally, the big picture is that Google is really leaning into AI, and they even shared that 50% of websites are seeing *more* clicks from these AI features than from regular search! This means it's super important for us to keep our content accurate and up-to-date because Google's AI uses the best regular search results to build its answers. And get this: if people love your site, Google is now combining those 'favorites' into one big feature, meaning that preference will help your content show up in AI answers and other Google spots too. So, making your content awesome and trustworthy is more important than ever!"
+    ]
+  },
+  "recapResources": [
+    {
+      "headline": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/"
+    },
+    {
+      "headline": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/"
+    },
+    {
+      "headline": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/"
+    }
+  ],
+  "topic": "Account-Based Marketing and Content Strategy",
+  "dayLabel": "Day 1 of 3 — Intro",
+  "headline": "What Is Content Marketing: Strategy, Content Types and Metrics Guide (2026)",
+  "source": "growthmarketing.rocks",
+  "url": "https://growthmarketing.rocks/what-is-content-marketing/",
+  "keyNotes": [
+    "Surprisingly, Google explicitly says its ranking systems are designed to favor helpful, reliable information made for people, not content created just to manipulate search rankings. This means focusing on genuinely helping your audience is more important than trying to trick the system.",
+    "When creating content, quality beats quantity; the article suggests that two good pieces published each month for a year are more effective than twenty mediocre ones in a single month. This emphasizes that thoughtful, well-made content is better than a lot of rushed content.",
+    "To truly stand out, you need to include your own unique data, real-life examples, and even mistakes you've made, because these first-hand experiences are what a generic AI cannot invent and what Google values. This personal touch makes your content more trustworthy and original.",
+    "Publishing an article is only half the job; you should take one good piece of content and turn it into many different formats, like a social media post, a short video, or an email, to get the most out of your effort. This strategy helps your valuable information reach a wider audience in various ways."
+  ],
+  "question": "The article highlights that Google values content with 'first-hand experiences' and 'original analysis' that a generic AI can't invent. Thinking about your own work or industry, what unique insights, data, or personal experiences do you have that you could share to make your information truly stand out and be genuinely helpful to others?"
+}
