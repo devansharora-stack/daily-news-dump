@@ -1,106 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/25/1149808/the-download-ai-open-records-permafrost-fires",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33201",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33322",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33639",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.24990",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33394",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33402",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34327",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34215",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33160",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33192",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33193",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34068",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34147",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34112",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33184",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33195",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33791",
-      "date": "2026-11-27"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33197",
-      "date": "2026-11-27"
-    },
-    {
       "key": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
       "date": "2026-11-28"
     },
@@ -1443,6 +1343,110 @@
     {
       "key": "https://arxiv.org/abs/2612.12320",
       "date": "2026-12-10"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://openai.com/index/investing-in-san-francisco-housing",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.wired.com/story/flora-ai-ivy-agent",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.14811",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.14846",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.14658",
+      "date": "2026-12-11"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
+      "date": "2026-12-11"
     }
   ]
 }
