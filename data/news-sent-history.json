@@ -1,98 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33254",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33385",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33486",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34762",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33398",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33470",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34563",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34576",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33664",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34400",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33242",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33822",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33879",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33555",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33452",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34247",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34250",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33513",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33497",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.33243",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34635",
-      "date": "2026-11-28"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.34698",
-      "date": "2026-11-28"
-    },
-    {
       "key": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
       "date": "2026-11-29"
     },
@@ -1447,6 +1355,110 @@
     {
       "key": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
       "date": "2026-12-11"
+    },
+    {
+      "key": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://twitter.com/superalesha/status/2130956967006908910",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://www.anthropic.com/news/risk-report-updates",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.16607",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.16786",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.15908",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://whyileftgoogle.ai",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://institute.anthropic.com/your-thoughts-on-ai",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.15599",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://openface.co",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.15820",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://github.com/BaaRai/ARTEX",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.15861",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.16477",
+      "date": "2026-12-12"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping",
+      "date": "2026-12-12"
     }
   ]
 }
