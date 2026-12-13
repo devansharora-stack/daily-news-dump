@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-13",
+  "type": "recap-week",
+  "topicA": "B2B SEO in the Age of AI Search",
+  "topicB": "Account-Based Marketing and Content Strategy",
+  "recap": {
+    "intro": "Hello everyone! What a fantastic week we've had diving deep into the world of B2B marketing. This week you explored two areas of B2B marketing that are crucial for success today: B2B SEO in the Age of AI Search and Account-Based Marketing with a focus on Content Strategy.",
+    "bullets": [
+      "AI search is changing how people find information, making old ideas about where someone is in their buying process less useful.",
+      "High-quality content that includes your unique data and real-life examples stands out because AI cannot invent these personal touches.",
+      "B2B purchases involve many people, so marketing needs to reach multiple contacts within a company with tailored information.",
+      "Surprisingly, Google's AI features can actually increase clicks to your website, especially for detailed guides and original research."
+    ],
+    "closing": "This week you learned that adapting your content strategy for both AI search and multi-person buying teams is essential for B2B success."
+  },
+  "resources": [
+    {
+      "headline": "Query Intent Was Never Funnel Stage – AI Search Makes It Hard To Ignore via @sejournal, @bngsrc",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/query-intent-was-never-funnel-stage-ai-search-makes-it-hard-to-ignore/596720/",
+      "topic": "B2B SEO in the Age of AI Search"
+    },
+    {
+      "headline": "Google’s Generative AI Click Reports In GSC: What You Can Do With This Information via @sejournal, @marie_haynes",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+      "topic": "B2B SEO in the Age of AI Search"
+    },
+    {
+      "headline": "Google Reveals AI Click Data & How It Picks Sources – SEO Pulse via @sejournal, @MattGSouthern",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/seo-pulse-google-ai-click-data-how-it-picks-sources/600184/",
+      "topic": "B2B SEO in the Age of AI Search"
+    },
+    {
+      "headline": "What Is Content Marketing: Strategy, Content Types and Metrics Guide (2026)",
+      "source": "growthmarketing.rocks",
+      "url": "https://growthmarketing.rocks/what-is-content-marketing/",
+      "topic": "Account-Based Marketing and Content Strategy"
+    },
+    {
+      "headline": "Account-based content syndication: How to reach B2B buying groups",
+      "source": "thesalesbridge.com",
+      "url": "https://thesalesbridge.com/account-based-content-syndication/",
+      "topic": "Account-Based Marketing and Content Strategy"
+    },
+    {
+      "headline": "Only 13% Would Let AI Buy Unchecked – Where PPC Wins The Review Step via @sejournal, @gregjarboe",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/shoppers-let-ai-shop-but-want-the-final-say-data-shows/599943/",
+      "topic": "Account-Based Marketing and Content Strategy"
+    }
+  ]
+}
