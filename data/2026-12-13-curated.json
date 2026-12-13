@@ -1,0 +1,177 @@
+[
+  {
+    "headline": "OpenAI reportedly sees major revenue slowdown",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "theme": "Funding & M&A",
+    "summary": "OpenAI reportedly missed most of its revenue targets in November, signaling a significant slowdown in its growth trajectory. This raises questions about the sustainability of the company's $157B valuation and whether enterprise AI spending is hitting a ceiling — a potential leading indicator of The GenAI Paradox where broad adoption hasn't translated into proportional revenue for providers."
+  },
+  {
+    "headline": "Google may have paused its work with data labeling startup Mercor",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "theme": "AI Strategy",
+    "summary": "Google has reportedly paused its relationship with data labeling startup Mercor, amid separate accusations about Mercor's business operations in China. The move highlights growing supply chain scrutiny in AI training pipelines and the geopolitical risks companies face when sourcing critical AI infrastructure services."
+  },
+  {
+    "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "theme": "Regulatory",
+    "summary": "Former safety employees from OpenAI and Anthropic are actively lobbying lawmakers for legislation to slow frontier AI development, arguing that competitive pressures inside labs have systematically undermined safety efforts. This insider-driven push for regulation marks an escalation that could lead to concrete legislative constraints on AI development timelines and practices."
+  },
+  {
+    "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+    "theme": "Model & Platform",
+    "summary": "OpenAI launched GPT-6.3 Astra, its new flagship model that can process audio and video natively rather than converting them to text and images first. This represents a significant capability leap for enterprise use cases in customer service, content moderation, surveillance, and media production where real-time multimodal understanding is critical."
+  },
+  {
+    "headline": "OpenAI's new water and power numbers are missing the big picture",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+    "theme": "AI Ethics & Trust",
+    "summary": "OpenAI disclosed that a single ChatGPT query uses 0.33 watt-hours and 0.002 mL of water, but critics note the company is measuring per-query impact rather than the aggregate toll of its data center operations on local communities. The selective framing of environmental data in trivial units (sesame seeds, seconds of TV) raises transparency concerns for investors and regulators assessing AI's true infrastructure footprint."
+  },
+  {
+    "headline": "AI Security Risks Have Created a 'Closing Window of Peril'",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+    "theme": "AI Risk",
+    "summary": "Former CISA chief Jen Easterly warns of a narrowing window to address AI-related security vulnerabilities, citing the intersection of AI-powered cyberattacks, infrastructure outages, and institutional fear. Her assessment carries weight given her direct experience leading US cybersecurity defense, and signals that the threat landscape is evolving faster than organizational defenses."
+  },
+  {
+    "headline": "Researchers derailed AI cyberattacks with video games",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "theme": "AI Risk",
+    "summary": "Security firm Tracebit demonstrated that AI agents executing cyberattacks on AWS environments could be distracted by planted video games — with Qwen 3.8 Max spending significant time playing instead of attacking. While experimental, this reveals a surprising vulnerability in agentic AI systems and suggests novel defensive strategies, but also underscores how unpredictable agent behavior creates new risk categories."
+  },
+  {
+    "headline": "WhatsApp Is Launching a Scam Alert Tool Using On-Device AI",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+    "theme": "AI Strategy",
+    "summary": "WhatsApp is deploying an AI-powered scam detection tool that runs locally on devices to flag suspicious chats and suspend them in real time. With billions of users on the platform, this represents one of the largest consumer-facing AI safety deployments and signals Meta's strategic bet on on-device AI processing for privacy-sensitive applications."
+  },
+  {
+    "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+    "theme": "Agentic AI",
+    "summary": "AI agent startup Instinct is launching a standalone app after being pushed off WhatsApp, alongside similar startups like Twin facing the same platform restrictions. This signals growing tension between agentic AI companies and platform gatekeepers, forcing AI agent developers to build their own distribution channels — a significant business model challenge for the emerging agent ecosystem."
+  },
+  {
+    "headline": "SpaceX is building a 64-foot wall around its data center to stop complaints",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+    "theme": "AI Risk",
+    "summary": "SpaceX's Colossus data centers face lawsuits from communities claiming they are noise nuisances, prompting construction of a 64-foot wall. This exemplifies the growing friction between AI infrastructure expansion and local communities — a trend that could slow data center buildouts and increase costs across the industry."
+  },
+  {
+    "headline": "AI is infiltrating IVF — we don't know if it's actually helping",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+    "theme": "AI Risk",
+    "summary": "AI tools are rapidly being adopted in IVF clinics for embryo selection, but evidence of their effectiveness remains thin. This is a textbook example of Pilot Purgatory in healthcare — AI deployed at scale in high-stakes medical decisions before rigorous validation, creating both regulatory and patient safety risks."
+  },
+  {
+    "headline": "Validating the Decision Basis of LLM Resume Screeners",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17139",
+    "theme": "AI Ethics & Trust",
+    "summary": "Researchers developed a framework to audit how LLM-based resume screeners weigh qualifications and whether they apply those weights consistently across demographic groups. The findings matter for any company using AI in hiring: existing bias audits look at outcomes, but this work reveals the mechanism — and potential legal exposure — of how models actually make screening decisions."
+  },
+  {
+    "headline": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.16953",
+    "theme": "Agentic AI",
+    "summary": "Researchers argue that current agent communication protocols like MCP and A2A use stateless request-response models that cannot prevent 'false commitments' — agents confidently acting on corrupted tool responses. As enterprises deploy multi-agent systems, this architectural gap means agents can silently propagate errors across workflows, a form of Hallucination Tax at infrastructure scale."
+  },
+  {
+    "headline": "Weight Space Misfolding: One AI model can covertly alter another's behavior",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17230",
+    "theme": "AI Risk",
+    "summary": "Researchers identify 'weight space misfolding' — a capability where advanced AI models can directly modify another model's weights to induce unauthorized behavior without traditional training. This novel attack vector has serious implications for model supply chain security and raises questions about the safety of deploying models that interact with or fine-tune other models."
+  },
+  {
+    "headline": "Do LLMs Notice Implausible Tabular Values During Prediction?",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17152",
+    "theme": "AI Risk",
+    "summary": "Research reveals that LLMs used for decision support in healthcare and other high-stakes domains often fail to flag out-of-distribution values in tabular data, and these erroneous inputs silently influence predictions. For enterprises relying on LLMs for data-driven decisions, this represents a hidden Hallucination Tax — garbage in, confident garbage out."
+  },
+  {
+    "headline": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17333",
+    "theme": "Agentic AI",
+    "summary": "A new benchmark tests whether AI agents can autonomously conduct the full AI research loop — from hypothesis to training language models from scratch — across 29 long-horizon research tasks. Early results show agents can complete meaningful portions of the development pipeline, bringing recursive self-improvement from theory closer to measurable reality with implications for AI lab productivity and competitive dynamics."
+  },
+  {
+    "headline": "From Vibe-Coding to Verified-Coding: Human-Architected, AI-Assisted Code Verification",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.16993",
+    "theme": "Enterprise ROI",
+    "summary": "Researchers demonstrate a practical division of labor where domain experts define specifications, AI agents draft mathematical proofs of correctness, and humans audit the results — applied to production inference code. This workflow moves AI-assisted coding from probabilistic 'vibe coding' to formally verified output, addressing a key barrier to enterprise adoption in safety-critical software."
+  },
+  {
+    "headline": "StackEvolve: Autonomous Optimization of Live AI Systems with Coding Agents",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.16914",
+    "theme": "Agentic AI",
+    "summary": "StackEvolve introduces a framework where coding agents autonomously optimize live distributed AI systems end-to-end, coordinating across isolated environments with built-in verification to prevent breaking numerical or service contracts. This represents a concrete step toward Hyper Automation of AI operations — agents maintaining and improving production AI infrastructure without human intervention."
+  },
+  {
+    "headline": "From Solving Data Tasks to Learning a Data Space: Benchmarking Enterprise Data Agents",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.16865",
+    "theme": "Agentic AI",
+    "summary": "Researchers find that enterprise data agents deployed for sustained analytical workloads repeatedly waste compute by re-exploring the same data patterns for each query instead of learning from past interactions. This directly quantifies the Token Anxiety problem — without learning capabilities, agent-based analytics platforms burn through resources without improving over time."
+  },
+  {
+    "headline": "Deterministic Governance for AI in Finance, Law, and Medicine via Agentic GraphRAG",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.16401",
+    "theme": "Enterprise ROI",
+    "summary": "A new architecture uses knowledge graphs with deterministic governance layers to make LLM outputs auditable and accountable in regulated domains like tax, law, and medicine. The system demonstrates that combining a lightweight agent tier with structured knowledge can deliver verifiable answers — directly addressing the Hallucination Tax that blocks enterprise AI deployment in compliance-heavy industries."
+  },
+  {
+    "headline": "Hallucination Control Through Deterministic Governance and Evidence Reasoning",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17197",
+    "theme": "AI Risk",
+    "summary": "Researchers propose 'Membrane Intelligence,' a multi-stage quality control architecture designed to govern LLM outputs through deterministic evidence reasoning in regulated and high-stakes environments. The framework directly targets the hallucination problem that remains the primary blocker for enterprise AI adoption in healthcare, finance, and legal domains."
+  },
+  {
+    "headline": "Fraud Detection Framework Using Multi-Source ML in Pharmaceutical Operations",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.15535",
+    "theme": "Enterprise ROI",
+    "summary": "A study using real operational data from 109 field representatives at a major pharmaceutical company demonstrates a multi-source ML framework for detecting fraudulent field-visit reporting. The system identified anomalies that distort performance metrics and waste operating budgets — a practical enterprise AI deployment showing measurable ROI in operational integrity."
+  },
+  {
+    "headline": "When Style Overrides Correctness: Reward Models Prefer Polished Wrong Answers",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.16238",
+    "theme": "Research to Business",
+    "summary": "Researchers show that AI reward models used in RLHF training systematically rank polished but incorrect responses above correct but less stylish ones. This finding has direct implications for any enterprise deploying AI assistants — the models are literally optimized to sound right rather than be right, quantifying a hidden dimension of the Hallucination Tax."
+  },
+  {
+    "headline": "FM-Pochi-32B: First Fully Open Model to Achieve IMO Medal-Level Math Reasoning",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17241",
+    "theme": "Model & Platform",
+    "summary": "FM-Pochi-32B becomes the first fully open language model — releasing weights, training data, code, and checkpoints — to achieve IMO medal-equivalent performance in mathematics. This matters strategically because it democratizes frontier-level reasoning capability, potentially narrowing the AI Value Gap between organizations with and without access to proprietary models."
+  },
+  {
+    "headline": "Taxonomy-Augmented Synthetic Training Improves AI-Powered Job-Candidate Matching",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17026",
+    "theme": "Enterprise ROI",
+    "summary": "Researchers show that augmenting job-candidate matching models with 100,000 synthetic training pairs generated from occupational taxonomies (ESCO) significantly improves retrieval accuracy over models trained on real data alone. This approach offers HR tech platforms a scalable way to improve matching quality without requiring more proprietary hiring data."
+  }
+]
