@@ -1,0 +1,177 @@
+[
+  {
+    "headline": "Oracle says it's 'fully funded' through 2030 for its AI build out, but revenue gap persists",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+    "theme": "AI Strategy",
+    "summary": "Oracle announced it is fully funded through 2030 for its AI infrastructure build-out, pushing back against skeptics questioning hyperscaler capital spending. However, the gap between Oracle's remaining performance obligations and actual revenue highlights the persistent challenge of converting massive AI capex into returns — a tension every enterprise board is watching closely."
+  },
+  {
+    "headline": "Perplexity raises at $35B valuation with participation from Nvidia",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "theme": "Funding & M&A",
+    "summary": "Perplexity closed a new funding round at a $35B valuation with Nvidia participating, reflecting growing investor confidence in its enterprise AI pivot. The valuation marks a dramatic rise for the AI search company and signals that enterprise AI search and research tools are seen as a durable business category, not just a consumer novelty."
+  },
+  {
+    "headline": "OpenAI's Skydive lets ChatGPT control your Mac at 17x human speed",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+    "theme": "Agentic AI",
+    "summary": "OpenAI launched Skydive, a major upgrade to ChatGPT's desktop app that can control a Mac — clicking through apps, editing files, and browsing — at 17 times the speed of its previous computer-use capabilities. Built on the new GPT-6.1 Terra model, it represents a significant leap in agentic AI, following similar moves by Anthropic, Google, and Microsoft. This accelerates the question of which knowledge-worker tasks can be fully delegated to AI agents."
+  },
+  {
+    "headline": "Google's new Gemini agent takes on Meta's Muse, marking the end of the chatbot era",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+    "theme": "Agentic AI",
+    "summary": "Google launched a free Gemini agent that lives in a continuous thread and proactively surfaces relevant information — positioning it directly against Meta's Muse. The shift from reactive chatbot to persistent, proactive agent represents a fundamental change in how consumers and enterprises will interact with AI, with major implications for platform competition and user lock-in."
+  },
+  {
+    "headline": "The Jensen Huang scandal: how Nvidia and the Trump administration built China's illicit chip pipeline",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+    "theme": "Regulatory",
+    "summary": "A detailed investigation traces how Nvidia and the Trump administration allegedly facilitated an illicit chip pipeline to China, undermining export controls. The scandal has major implications for AI chip supply chain governance, US-China tech relations, and corporate liability in regulated technology exports — all issues that directly affect semiconductor investment and enterprise AI procurement strategies."
+  },
+  {
+    "headline": "Publishers say Meta planned 'Project Vellum' book-scanning operation to train AI on millions of titles",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+    "theme": "AI Ethics & Trust",
+    "summary": "Internal documents from copyright lawsuits reveal Meta's 'Project Vellum,' a plan to purchase and scan up to 20 million physical books to train AI models while trying to sidestep piracy concerns. The revelations intensify the legal and reputational risks facing companies that use copyrighted material for AI training, with significant implications for content licensing costs across the industry."
+  },
+  {
+    "headline": "Apple CEO John Ternus defends 'deliberate' AI strategy amid criticism of slow rollout",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+    "theme": "AI Strategy",
+    "summary": "New Apple CEO John Ternus acknowledged using AI 'many times a day' — including non-Apple tools — while defending the company's cautious approach to shipping AI features. With Apple continuing to lag Google, Microsoft, and OpenAI in AI capabilities, Ternus framed the strategy as quality-first rather than passive, but the market continues to question whether Apple's deliberate pace is costing it competitive ground in the AI platform race."
+  },
+  {
+    "headline": "Apple delays Siri Recap and Live Rewind, its always-listening features",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+    "theme": "AI Strategy",
+    "summary": "Apple indefinitely delayed Siri Recap and Live Rewind, features that would have turned Apple Watch into an always-listening device, citing the need to 'refine and address feedback.' The delay signals that even Apple recognizes the privacy and trust risks of ambient AI listening, and reinforces the pattern of Apple struggling to ship AI features on schedule."
+  },
+  {
+    "headline": "Doctors are getting paid $500/hour to create AI clones of themselves for pharma market research",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+    "theme": "Enterprise ROI",
+    "summary": "A wave of startups is paying doctors $500/hour to create AI clones that pharmaceutical companies can interview instead of the real physicians, potentially disrupting the billions spent annually on medical market research. This represents a concrete example of AI creating synthetic replicas of human expertise for commercial use — raising both cost-efficiency opportunities and ethical questions about consent and representation accuracy."
+  },
+  {
+    "headline": "The AI clone economy: how synthetic replicas of professionals are reshaping industries",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+    "theme": "AI Workforce Impact",
+    "summary": "MIT Technology Review examines the emerging 'AI clone economy' where professionals' expertise is being captured and replicated as AI agents that can be queried at scale. The trend threatens to fundamentally alter knowledge-worker economics by decoupling expertise from the individual, with implications for consulting, healthcare, legal, and other professional services."
+  },
+  {
+    "headline": "Stack Overflow's CEO insists it isn't dying as AI coding agents reshape developer workflows",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+    "theme": "AI Workforce Impact",
+    "summary": "Stack Overflow CEO Prashanth Chandrasekar acknowledged that AI agents now write 'an enormous amount of code,' fundamentally changing the platform's role from Q&A community to data provider for AI systems. The interview highlights how AI coding agents are reshaping developer productivity tools and the businesses built around them — a bellwether for how AI disrupts established knowledge platforms."
+  },
+  {
+    "headline": "OpenAI outlines plan to preserve human understanding, pledges not to pursue full recursive self-improvement",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "theme": "AI Risk",
+    "summary": "OpenAI published a policy statement committing to keep AI research under human direction and explicitly ruling out full recursive self-improvement. This is a significant governance signal as frontier models approach superintelligence capabilities, setting a precedent that competitors and regulators will scrutinize closely."
+  },
+  {
+    "headline": "OpenAI explores whether insurance could price the risk of losing control of frontier AI agents",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "theme": "AI Risk",
+    "summary": "OpenAI published research exploring whether insurers could use independent assessments to price the risk of losing control of frontier AI agents in research labs. The concept of AI liability insurance represents a potentially transformative approach to AI risk management that could create market-based incentives for safety, directly relevant to boards weighing AI deployment risk."
+  },
+  {
+    "headline": "Ollive AI builds insurance layer for AI liability using OpenAI's Decisions API",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "theme": "AI Risk",
+    "summary": "Startup Ollive AI is building an insurance layer for AI liability using OpenAI's Decisions API to flag potential violations and Codex to test fixes. This represents an emerging category of AI governance infrastructure — companies building the compliance and risk-management tools that enterprises need before deploying AI agents at scale."
+  },
+  {
+    "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+    "theme": "Funding & M&A",
+    "summary": "Kara raised $8.2M to develop lab-grown diamond thermal solutions for AI chips, addressing one of the industry's most expensive bottlenecks. As AI data center power consumption and cooling costs escalate, novel thermal management technologies are becoming critical infrastructure investments — this is a small bet on a potentially large problem."
+  },
+  {
+    "headline": "Is your AI employee struggling? Research shows AI agents respond to words of affirmation",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+    "theme": "Research to Business",
+    "summary": "Research shows that AI agents in workplace settings respond measurably better to encouraging prompts, suggesting that prompt engineering for enterprise AI deployment has an unexpected emotional dimension. For companies deploying AI agents at scale, this finding has practical implications for how agents are managed and the hidden complexity of maintaining consistent AI performance."
+  },
+  {
+    "headline": "The Agreement Trap in Human-AI Decision-Making",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17588",
+    "theme": "AI Risk",
+    "summary": "New research identifies a fundamental flaw in AI screening systems: training algorithms to agree with human experts and evaluating them on agreement rates creates a circular trap where the AI reinforces existing biases rather than improving decisions. For companies using AI in hiring, lending, or underwriting, this finding challenges the assumption that high human-AI agreement equals good performance."
+  },
+  {
+    "headline": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17804",
+    "theme": "Agentic AI",
+    "summary": "Researchers created a taxonomy bridging the gap between idealized AI architecture blueprints and real-world enterprise adoption data, mapping specific deployment patterns to the organizational conditions needed to operate them safely. The paper directly addresses the challenge facing CTOs: understanding which AI architecture patterns fit their organization's maturity level, a key factor in avoiding pilot purgatory."
+  },
+  {
+    "headline": "How humans could tame AI agents: contract-based, verifiable governance of LLM agents",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.18321",
+    "theme": "Agentic AI",
+    "summary": "Researchers propose governing AI agents the way societies govern powerful actors — through explicit contracts in shared vocabularies, enforced by authorities the agent cannot override. As AI agents increasingly call APIs, move money, and modify code, the gap between what alignment 'tends' agents to do and what they 'can' do creates real enterprise risk. This framework offers a practical governance model for agentic AI deployment."
+  },
+  {
+    "headline": "LLMs as automated trading strategy generators: an agentic framework for executable artifacts",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17405",
+    "theme": "Agentic AI",
+    "summary": "Researchers developed an agentic framework where LLMs synthesize inspectable, executable trading strategies from historical data — moving beyond brittle prompting to grounded, explainable financial artifacts. For financial services executives, this represents both an opportunity to automate strategy development and a risk as AI-generated trading strategies become more prevalent and potentially correlated across firms."
+  },
+  {
+    "headline": "MIXI uses OpenAI's Codex across teams — employee with no coding experience builds working prototype in a week",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "theme": "Enterprise ROI",
+    "summary": "Japanese gaming company MIXI reported that an employee with no prior coding experience used OpenAI's Codex to connect a robot to a sensor for a trial in approximately one week. This is a concrete example of AI coding tools democratizing development capability across non-technical employees, with implications for workforce planning and internal talent development."
+  },
+  {
+    "headline": "AI-powered churn prediction for agricultural chatbots serving 830,000+ farmers",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.18038",
+    "theme": "Enterprise ROI",
+    "summary": "Research with Digital Green's FarmerChat, serving over 830,000 smallholder farmers, developed a hybrid AI framework for predicting user churn in AI chatbot deployments. The study highlights a broader enterprise challenge: even successful AI deployments face severe user retention problems, and understanding why users disengage is critical for demonstrating ongoing ROI."
+  },
+  {
+    "headline": "Multi-agent EHR systems fail on duplicate-medication safety checks when policy and evidence are split across agents",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17996",
+    "theme": "AI Risk",
+    "summary": "Research testing multi-agent AI systems in electronic health records found that splitting chart reading, ordering, and review among different AI agents creates dangerous information gaps — the agent applying a safety policy often lacks the evidence needed to enforce it. This has direct implications for healthcare organizations deploying multi-agent AI and illustrates the broader 'hallucination tax' of complex agentic systems."
+  },
+  {
+    "headline": "Online auditing framework detects and localizes errors in multi-agent systems during execution",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17924",
+    "theme": "Agentic AI",
+    "summary": "Researchers introduced FABLoc, a framework for detecting errors in multi-agent AI systems during execution rather than after failure. As enterprises deploy fleets of AI agents, the inability to catch cascading errors in real-time represents a significant operational risk — this research addresses the growing need for runtime governance of agent sprawl."
+  },
+  {
+    "headline": "AI forecasting agents benchmarked on 506 election races show accuracy and oversight tradeoffs",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.17741",
+    "theme": "Research to Business",
+    "summary": "SwingState benchmark tested seven language models predicting 506 U.S. midterm election races against prediction market prices over five weeks. The study evaluates both forecast accuracy and human oversight capability, providing evidence on how AI forecasting agents perform in high-stakes decision environments — directly relevant to financial services, insurance, and political risk firms."
+  }
+]

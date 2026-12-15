@@ -1,114 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.35273",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.35492",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.35727",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.35773",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.35150",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://arxiv.org/abs/2611.35494",
-      "date": "2026-12-01"
-    },
-    {
-      "key": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "date": "2026-12-01"
-    },
-    {
       "key": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations",
       "date": "2026-12-02"
     },
@@ -1451,6 +1343,106 @@
     {
       "key": "https://hai.stanford.edu/news/who-is-responsible-when-ai-causes-harm",
       "date": "2026-12-14"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://openai.com/index/is-insurance-the-answer",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.17588",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.17804",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.18321",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.17405",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/mixi-codex",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.18038",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.17996",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.17924",
+      "date": "2026-12-15"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.17741",
+      "date": "2026-12-15"
     }
   ]
 }
