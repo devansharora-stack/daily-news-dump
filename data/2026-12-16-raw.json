@@ -1,0 +1,802 @@
+[
+  {
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 23:48:41 +0000",
+    "snippet": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+    "tier": 1
+  },
+  {
+    "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+    "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 23:35:00 +0000",
+    "snippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+    "tier": 1
+  },
+  {
+    "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 21:34:10 +0000",
+    "snippet": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+    "tier": 1
+  },
+  {
+    "title": "A new kind of cyberattack is targeting coding agents",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 20:49:47 +0000",
+    "snippet": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+    "tier": 1
+  },
+  {
+    "title": "Will a cuter robot get physical AI into homes faster?",
+    "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 20:28:45 +0000",
+    "snippet": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+    "tier": 1
+  },
+  {
+    "title": "AI agents are running into a busywork problem",
+    "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 19:48:51 +0000",
+    "snippet": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+    "tier": 1
+  },
+  {
+    "title": "Nvidia reportedly pauses AI chip shipments to China",
+    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 15:11:14 +0000",
+    "snippet": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+    "tier": 1
+  },
+  {
+    "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+    "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 14:00:00 +0000",
+    "snippet": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+    "tier": 1
+  },
+  {
+    "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+    "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 12:41:58 +0000",
+    "snippet": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+    "tier": 1
+  },
+  {
+    "title": "Claude now lets you create widgets on iOS and Android",
+    "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 12:24:20 +0000",
+    "snippet": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+    "tier": 1
+  },
+  {
+    "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+    "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Tue, 15 Dec 2026 12:00:00 +0000",
+    "snippet": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+    "tier": 1
+  },
+  {
+    "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 14 Dec 2026 19:38:11 +0000",
+    "snippet": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+    "tier": 1
+  },
+  {
+    "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 14 Dec 2026 19:32:28 +0000",
+    "snippet": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+    "tier": 1
+  },
+  {
+    "title": "Google’s new Gemini agent takes on Muse and Instinct",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+    "source": "TechCrunch AI",
+    "publishedAt": "Mon, 14 Dec 2026 17:00:00 +0000",
+    "snippet": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+    "tier": 1
+  },
+  {
+    "title": "The Download: Teaching robots to move and the AI clone economy",
+    "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Tue, 15 Dec 2026 13:10:00 +0000",
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
+    "tier": 1
+  },
+  {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Tue, 15 Dec 2026 08:24:23 +0000",
+    "snippet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+    "tier": 1
+  },
+  {
+    "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+    "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+    "source": "MIT Technology Review",
+    "publishedAt": "Mon, 14 Dec 2026 13:10:00 +0000",
+    "snippet": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is…",
+    "tier": 1
+  },
+  {
+    "title": "Gemini’s computer use is now free on Mac",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T21:45:14.000Z",
+    "snippet": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms and compare shipping quotes, batch-editing portraits in your photo editor, or checking prices and staging draft resale listings from a folder of photos.\"\nThe feature initially launched last month for A",
+    "tier": 1
+  },
+  {
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T21:09:49.000Z",
+    "snippet": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nThis marks the second AI licensing agreement for the NYT, which reached an AI content and training deal with Amazon last year. It's also still involved in copyright lawsuits against OpenAI, Microsoft, Perplexity",
+    "tier": 1
+  },
+  {
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T19:00:00.000Z",
+    "snippet": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.\nThe organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety moni",
+    "tier": 1
+  },
+  {
+    "title": "Muse AI now has a Windows app",
+    "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T18:46:25.000Z",
+    "snippet": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. (That Mac launch arrived a little over a week after it released Muse itself.)\nThis new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central repo",
+    "tier": 1
+  },
+  {
+    "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T18:12:17.000Z",
+    "snippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song.\nThe expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google ",
+    "tier": 1
+  },
+  {
+    "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T16:46:04.000Z",
+    "snippet": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs.\nIncreases in traffic from AI bots and scrapers are making the situation even worse:\n\"At the same time, costly bot and scraper traffic is straining our infrastru",
+    "tier": 1
+  },
+  {
+    "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T16:30:00.000Z",
+    "snippet": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about.\nJoe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford Univers",
+    "tier": 1
+  },
+  {
+    "title": "Public’s new trading platform is built around AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T16:03:16.000Z",
+    "snippet": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.\nIn an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully ",
+    "tier": 1
+  },
+  {
+    "title": "In 2026, AI entertainment was still too sloppy for its own good",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T12:00:00.000Z",
+    "snippet": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how terrible generative \"art\" tends to be, there were a select few that demonstrated how the technology can be used to make things besides uninspired slop. While no",
+    "tier": 1
+  },
+  {
+    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+    "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+    "source": "The Verge AI",
+    "publishedAt": "2026-12-15T11:30:59.000Z",
+    "snippet": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device or void its warranty.\n\"It has come to our attention that, on certain websites, social media platforms, online bulletin boards, and other inter",
+    "tier": 1
+  },
+  {
+    "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+    "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+    "source": "Wired AI",
+    "publishedAt": "Tue, 15 Dec 2026 10:00:00 +0000",
+    "snippet": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+    "tier": 1
+  },
+  {
+    "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
+    "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+    "source": "Wired AI",
+    "publishedAt": "Mon, 14 Dec 2026 12:00:00 +0000",
+    "snippet": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
+    "tier": 1
+  },
+  {
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI Blog",
+    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "snippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+    "tier": 1
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI Blog",
+    "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
+    "snippet": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "tier": 1
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "OpenAI Blog",
+    "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT",
+    "snippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "tier": 1
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "OpenAI Blog",
+    "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
+    "snippet": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+    "tier": 1
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI Blog",
+    "publishedAt": "Mon, 14 Dec 2026 20:00:00 GMT",
+    "snippet": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "tier": 1
+  },
+  {
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI Blog",
+    "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "snippet": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "tier": 1
+  },
+  {
+    "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+    "url": "https://arxiv.org/abs/2612.19048",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19048v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often mo",
+    "tier": 1
+  },
+  {
+    "title": "The Last Mile of Model Safety: Targeted Model Repair",
+    "url": "https://arxiv.org/abs/2612.19057",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19057v1 Announce Type: new \nAbstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what mus",
+    "tier": 1
+  },
+  {
+    "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+    "url": "https://arxiv.org/abs/2612.19067",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19067v1 Announce Type: new \nAbstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We presen",
+    "tier": 1
+  },
+  {
+    "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+    "url": "https://arxiv.org/abs/2612.19157",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19157v1 Announce Type: new \nAbstract: Existing diffusion-based approaches for physical modeling often produce overly smooth turbulent flow fields with degraded fine-scale structures. A resolved turbulent flow can admit many plausible fine-scale realizations, making their generation particularly challenging. To address this, we propose ProSGS, a physics-guided diffusion framework that reformulates subgrid-scale (SGS) closure as a physics-aligned generative process. ProSGS uses hierarch",
+    "tier": 1
+  },
+  {
+    "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+    "url": "https://arxiv.org/abs/2612.19200",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19200v1 Announce Type: new \nAbstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abst",
+    "tier": 1
+  },
+  {
+    "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+    "url": "https://arxiv.org/abs/2612.19215",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19215v1 Announce Type: new \nAbstract: We developed EXAMCHECKER, a large language model (LLM)-based review support system for mathematics entrance examination problems. It divides review into stages, controls the information available to each stage, and records inputs, outputs, and execution conditions for traceability and verification. We conducted ten runs per model in Standard mode using locally deployed Qwen3.8:27B and cloud-based GPT-6 Luna, comparing M0 without and M1 with an AI-",
+    "tier": 1
+  },
+  {
+    "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+    "url": "https://arxiv.org/abs/2612.19228",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19228v1 Announce Type: new \nAbstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinf",
+    "tier": 1
+  },
+  {
+    "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+    "url": "https://arxiv.org/abs/2612.19234",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19234v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexpl",
+    "tier": 1
+  },
+  {
+    "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+    "url": "https://arxiv.org/abs/2612.19275",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19275v1 Announce Type: new \nAbstract: Large platforms use LLM judges and sampled human review to monitor rare events, but limited review budgets can make prevalence estimates hard to interpret. We study a common workflow that scores traffic and reviews samples of flagged and unflagged items, quantifying how sampling, annotation discrepancies, and judge performance affect weekly estimates and comparisons over time. In an illustrative base case, uncertainty about missed events accounts ",
+    "tier": 1
+  },
+  {
+    "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+    "url": "https://arxiv.org/abs/2612.19276",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19276v1 Announce Type: new \nAbstract: Predicting T-cell receptor (TCR) recognition of peptide-major histocompatibility complex (pMHC) targets facilitates antigen discovery, vaccine design and immunotherapy. Progress comes from advances in computational modeling and wet-lab experiments, yet the two communities remain poorly connected, leaving predictors slow to incorporate new experimental data and predictions struggling to reach wet-lab researchers. To bridge this divide, we present A",
+    "tier": 1
+  },
+  {
+    "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+    "url": "https://arxiv.org/abs/2612.19277",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19277v1 Announce Type: new \nAbstract: As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack. We propose restorative swarming, in which a coordinated swarm of benevolent agents pressures a rogue with cooperati",
+    "tier": 1
+  },
+  {
+    "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+    "url": "https://arxiv.org/abs/2612.19294",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19294v1 Announce Type: new \nAbstract: Large language models are increasingly used to rewrite code inside compilers, where flawed rewrites still compile while silently altering program behavior. Pairing the model with a formal checker is meant to prevent this, yet we find that checker approval does not guarantee correctness. Examining LLM-VeriOpt, an LLVM optimizer that uses Alive2 both in its training reward and as its output gate, we show that on loops, approval and correctness quiet",
+    "tier": 1
+  },
+  {
+    "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+    "url": "https://arxiv.org/abs/2612.19310",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19310v1 Announce Type: new \nAbstract: An analytics agent answering questions over business metrics can fail in two ways that matter operationally: it returns a confidently wrong number, and it drifts silently out of correctness as the definitions underneath it change. We treat both as reliability problems and address them in the agent's knowledge substrate, not its prompt. We present a metric-centered knowledge graph in which every question lands on one typed Metric node; the agent re",
+    "tier": 1
+  },
+  {
+    "title": "Automating Auditing Games of Sandbagging",
+    "url": "https://arxiv.org/abs/2612.19345",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19345v1 Announce Type: new \nAbstract: LLM agents are increasingly proposed as a way to scale alignment research, yet there is little evidence about which research tasks they can perform reliably. We study this question with an automated red-blue auditing game for evaluation sandbagging in which every role is played by an agent: red team agents train model organisms (Qwen3-8B) that underperform when an evaluation cue is present, and blue team agents then audit these models with black-b",
+    "tier": 1
+  },
+  {
+    "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+    "url": "https://arxiv.org/abs/2612.19368",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19368v1 Announce Type: new \nAbstract: Uniform weight-only quantization below 4 bits remains challenging due to the mismatch between pretrained weights and coarse quantization grids, compounded by quantization errors that accumulate across transformer blocks. We introduce ReCast, a block-wise preprocessing method that adapts weights to an existing quantizer while compensating for upstream quantization errors. Its core component, weight shaping, optimizes each block's floating-point wei",
+    "tier": 1
+  },
+  {
+    "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+    "url": "https://arxiv.org/abs/2612.19399",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19399v1 Announce Type: new \nAbstract: Patients increasingly rely on AI for health management, yet generic systems may lack clinical accountability and risk eroding patient-provider trust. We introduce AI expert proxies, clinician-authored agents that reflect an individual clinician's practice philosophies, communication styles, and professional values. Through a survey (N=48) and interviews (N=6) with dietitians, we derived design requirements for proxy authoring and auditing and embo",
+    "tier": 1
+  },
+  {
+    "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+    "url": "https://arxiv.org/abs/2612.19407",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19407v1 Announce Type: new \nAbstract: Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream performance. We formalize two complementary diagnostics, motivated by separate unpublished pilot analyses. The residualization score removes the component of an embedding linearly predictable from a classical descriptor, then tests whether the residual improves downstream prediction. The",
+    "tier": 1
+  },
+  {
+    "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+    "url": "https://arxiv.org/abs/2612.19411",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19411v1 Announce Type: new \nAbstract: Reward curves over training updates hide the systems cost of reinforcement learning (RL) post-training. This cost depends on the algorithm, rollout schedule, and token work the evolving policy generates. We measure this cost in 243 Qwen3 runs at 0.6B, 1.7B, and 4B parameters. We cross PPO, GRPO, and DAPO with synchronous, tail batching, and SortedRL style on-policy schedules, using three seeds for default comparisons and six workload sweeps per pa",
+    "tier": 1
+  },
+  {
+    "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+    "url": "https://arxiv.org/abs/2612.19412",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19412v1 Announce Type: new \nAbstract: In speculative decoding (SD), draft model accuracy has been a primary determinant of end-to-end autoregressive LLM generation performance. However, training a centralized, general-purpose drafter may not be feasible for inference providers due to service-level agreement constraints and data privacy concerns. Consequently, individual entities train and provide specialized drafters tailored to their respective workload domains. The coexistence of mu",
+    "tier": 1
+  },
+  {
+    "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+    "url": "https://arxiv.org/abs/2612.19414",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19414v1 Announce Type: new \nAbstract: Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate, verification, and repair difficult to test. We introduce AJuG, a three-component blocks-world planning pipeline: Adda (multi-persona debate), Guru (solver-grounded verification), and Juggad (LLM-proposed, solver-verified constraint repair). We evaluate it on a hardened nine-task bench",
+    "tier": 1
+  },
+  {
+    "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+    "url": "https://arxiv.org/abs/2612.19424",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19424v1 Announce Type: new \nAbstract: LLM agents in generate-check-revise loops accept or revise their outputs based on reports from imperfect automated verifiers, yet how those reports are shown to the agent is usually an ad hoc choice. We show that this choice changes an agent's accept/rewrite decisions and the final outcome of the loop when the evidence is identical. Holding first attempts and verifier scores fixed, we vary only the presentation (no verifier output, raw scores and ",
+    "tier": 1
+  },
+  {
+    "title": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+    "url": "https://arxiv.org/abs/2612.19432",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19432v1 Announce Type: new \nAbstract: Corruption in public procurement is mostly detected ex-post after a contract has been awarded. Yet the manipulation often takes place earlier, when eligibility requirements are tailored to the bribing firm. This may lead to single bidding, a widely used red flag for corruption risk. We test whether such manipulation can be detected ex-ante before firms apply. We use data on 4,718 Estonian open procurement procedures and combine structured metadata",
+    "tier": 1
+  },
+  {
+    "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+    "url": "https://arxiv.org/abs/2612.19445",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19445v1 Announce Type: new \nAbstract: AI systems now produce proofs of celebrated conjectures, yet such results come from the strongest systems, some unreleased, on prominent problems. They do not show how often publicly available agents improve a field's open problems, which ones will yield, or why the rest resist. We address this gap with a prospective audit in which two publicly available frontier coding agents, Claude Code with Opus 5.5 and Codex with GPT-6.1 Sol, tried to improve",
+    "tier": 1
+  },
+  {
+    "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+    "url": "https://arxiv.org/abs/2612.19471",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19471v1 Announce Type: new \nAbstract: Roadside and edge GPUs can serve large language model (LLM) queries for vehicles and IoT devices, with a cloud GPU for overflow. A digital twin of the edge can decide which requests the edge admits. An admitted request holds the edge GPU for its whole decode, so when another job slows the GPU, rebuilding the twin repairs only later decisions. The requests already committed to the edge form what this paper calls the commitment tail. This paper (1) ",
+    "tier": 1
+  },
+  {
+    "title": "A Workforce Agent for Labor Market Question and Answering",
+    "url": "https://arxiv.org/abs/2612.19497",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19497v1 Announce Type: new \nAbstract: The global labor market is in constant flux, driven by technological advancement, demographic change, and evolving skill dynamics. These shifts intensify the complexity of workforce analysis, as organizations seek to answer nuanced, multi-step questions concerning hiring bottlenecks, competitive signals, emerging skill needs, and organizational redesign. Yet today's analytics remain dominated by fixed dashboards and coarse supply-demand views; the",
+    "tier": 1
+  },
+  {
+    "title": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
+    "url": "https://arxiv.org/abs/2612.19499",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19499v1 Announce Type: new \nAbstract: Multi-turn LLM agents rely on context management for concise prompts and prefix caching for KV-cache reuse. However, editing historical prompts breaks prefix matching and triggers recomputation, forcing prefix-aware heuristics that retain irrelevant context---hurting quality and inflating memory.\n  We present \\portal, a serving protocol and prefix-caching system built around a stateless, token-level \\textit{visibility control} primitive: the harne",
+    "tier": 1
+  },
+  {
+    "title": "Understanding Complementarity Among Process Reward Models",
+    "url": "https://arxiv.org/abs/2612.19505",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19505v1 Announce Type: new \nAbstract: Process reward models (PRMs) score intermediate steps of LLM reasoning, yet different designs are usually studied separately, leaving their relationships and potential gains from fusion unclear. We present a unified study of PRM complementarity and fusion: we organize the design space along four dimensions, instantiate nine representative PRMs on one frozen policy, and evaluate them on shared candidate pools for medical multiple-choice reasoning. ",
+    "tier": 1
+  },
+  {
+    "title": "Auditable vision language model consensus for citywide property condition monitoring",
+    "url": "https://arxiv.org/abs/2612.19513",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19513v1 Announce Type: new \nAbstract: Property-condition surveys guide urban inspection and investment but are costly to repeat. With the City of Des Moines, we develop an auditable workflow in which three vision-language models independently apply the municipal rubric to street-level images. Each model returns a score, visible evidence and a rationale, which staff can audit against the image. We accept consensus assessments for monitoring and route disagreements to human review. In o",
+    "tier": 1
+  },
+  {
+    "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+    "url": "https://arxiv.org/abs/2612.19545",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19545v1 Announce Type: new \nAbstract: Analog circuit design is a reasoning-intensive process that requires designers to analyze circuit behavior. Large language models (LLMs) have advanced analog design automation, but existing methods face a fundamental trade-off: simulation-driven approaches can be applied across topologies but lack analytical reasoning, whereas knowledge-retrieval approaches support analytical reasoning but rely on manually constructed rules or previously documente",
+    "tier": 1
+  },
+  {
+    "title": "Physics-Informed Learning for Quadrotor Dynamics",
+    "url": "https://arxiv.org/abs/2612.19549",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19549v1 Announce Type: new \nAbstract: A data-driven learned quadrotor dynamic model can predict force and torque based on features such as motor speeds and velocity, but the error in the prediction may accumulate over a long trajectory. We examine several physical constraints to see if they can reduce the error which is accumulated under long trajectories on the NeuroBEM flight dataset. Two models with comparable numbers of parameters, a temporal Kolmogorov--Arnold network (HybridKAN)",
+    "tier": 1
+  },
+  {
+    "title": "A Multi-Agent Prover-Verifier Framework for Root Cause Analysis in Semiconductor Manufacturing",
+    "url": "https://arxiv.org/abs/2612.19555",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19555v1 Announce Type: new \nAbstract: Root Cause Analysis (RCA) in semiconductor manufacturing is a time-critical process: engineers must trace a downstream yield or metrology excursion back to the upstream tool and sensor that caused it, across many process steps and large volumes of equipment telemetry. Single-pass Large Language Models (LLMs) can reason over such data, but they are prone to logical hallucinations during multi-step reasoning, degrade when long telemetry fills their ",
+    "tier": 1
+  },
+  {
+    "title": "AIMS-Matter: An AI Agent for First-Principles Calculations in Materials Science",
+    "url": "https://arxiv.org/abs/2612.19557",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19557v1 Announce Type: new \nAbstract: We present AIMS-Matter, an AI agent that lets researchers use natural language to set up and run first-principles calculations. A large language model interprets user requests and plans workflows. AIMS-Matter then calls specialized tools to build atomic structures, prepare and check input files, manage cluster jobs, and analyze results. Researchers can use these tools individually or combine them in an end-to-end workflow. Currently, AIMS-Matter s",
+    "tier": 1
+  },
+  {
+    "title": "Evidence-Gated Lifecycle Decision Framework for LoRA Adapter Ecosystems",
+    "url": "https://arxiv.org/abs/2612.19570",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19570v1 Announce Type: new \nAbstract: Enterprise deployments of large language models accumulate LoRA adapters across domains, tasks, and clients. Without lifecycle management, these ecosystems become redundant, costly to serve and evaluate, and mismatched to changing workloads. We propose an Evidence-Gated Lifecycle Decision Framework that recommends CREATE, MERGE, RETIRE, SPLIT, or KEEP. Usage, capability overlap, and drift nominate actions; changes are authorized only if the counte",
+    "tier": 1
+  },
+  {
+    "title": "A Constraint-Aware Decision Framework for Resource-Efficient SLM Fine-Tuning",
+    "url": "https://arxiv.org/abs/2612.19580",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19580v1 Announce Type: new \nAbstract: Organisations increasingly specialise small language models (SLMs) for domain tasks, but before any training they must decide whether to fine-tune at all, which adaptation method to use, which base model to adapt and which hyperparameters to train with. Existing work answers these questions separately, often needs to train or evaluate every candidate, and checks GPU memory only after the choices are made, so infeasible recommendations surface as o",
+    "tier": 1
+  },
+  {
+    "title": "When the Reviewer Goes Silent, Who Answers the Rebuttal?",
+    "url": "https://arxiv.org/abs/2612.19583",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19583v1 Announce Type: new \nAbstract: Peer review for computer science conference papers often depends not only on the initial reviews but also on how reviewers re-engage after authors submit a rebuttal. When a reviewer remains silent, it becomes unclear which concerns were resolved, which still stand, and whether the reviewer's assessment would have changed. The missing response introduces noise into the peer-review process and potentially excludes valuable work from publication. We ",
+    "tier": 1
+  },
+  {
+    "title": "Measuring Contextual Privacy in Post-Trained LLM Agents: From Probabilistic Decisions to Tool Actions",
+    "url": "https://arxiv.org/abs/2612.19624",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19624v1 Announce Type: new \nAbstract: As large language model (LLM) agents increasingly access and transmit information through external tools, ensuring that their actions comply with context-specific privacy norms has become a critical challenge. Given a task, an agent retrieves task-relevant information and determines whether requested information transmission is permitted. It then either invokes an external tool or rejects the request. This work examines three components of this po",
+    "tier": 1
+  },
+  {
+    "title": "Debate, Distill, Deploy: LLM-Generated Product Titles in Web-Scale E-Commerce Advertising",
+    "url": "https://arxiv.org/abs/2612.19625",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19625v1 Announce Type: new \nAbstract: Large language models (LLMs) can tailor Product Listing Ad (PLA) titles to surface catalog attributes relevant to a shopper's query, yet running an LLM inside a live ad auction violates strict latency and compute budgets. We present AI Retail Ads (AIRA), a deployed system that generates candidate titles offline, validates factual and brand integrity, indexes compact query-cohort shortlists via PLA Asset-Centric Storage and Selection (PASS), and se",
+    "tier": 1
+  },
+  {
+    "title": "Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation",
+    "url": "https://arxiv.org/abs/2612.19667",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19667v1 Announce Type: new \nAbstract: Proactive recommendation aims to guide users beyond their existing preferences and cultivate interest in target items. Existing approaches typically achieve this goal through sequences of intermediate item recommendations that progressively bridge users' current preferences to target items. However, such item-centric guidance requires repeated interactions and offers limited flexibility in shaping personalized guidance. We therefore introduce a ne",
+    "tier": 1
+  },
+  {
+    "title": "Context Bounded Plans for Hierarchical Task Networks",
+    "url": "https://arxiv.org/abs/2612.19684",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19684v1 Announce Type: new \nAbstract: Hierarchical Task Network Planning (HTN Planning) is a well-studied framework for planning that allows to express complex constraints on the solutions of the underlying domain. Because of its expressive power, the plan existence problem for HTN planning is known to be undecidable. To overcome this undecidability barrier, various restrictions and relaxations have been studied for the problem. In this paper, we propose a new infinite family of under",
+    "tier": 1
+  },
+  {
+    "title": "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation",
+    "url": "https://arxiv.org/abs/2612.19718",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19718v1 Announce Type: new \nAbstract: We introduce SARA (Stepwise Advisory Agent with Counterfactual Repair Augmentation), a dual-agent framework where an advisory agent repairs a failed trajectory from the base agent. Given a failed trajectory, unlike existing work identifying a failed action, SARA identifies a failed hypothesis and experiments with a repaired hypothesis. Experiment with a counterfactual rollout is successful if task succeeds, and successful experiments are stored in",
+    "tier": 1
+  },
+  {
+    "title": "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+    "url": "https://arxiv.org/abs/2612.19722",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19722v1 Announce Type: new \nAbstract: Large language models (LLMs) have made substantial progress in code generation, yet functionally correct programs may still incur considerable runtime and memory overhead. Existing studies primarily examine inefficiencies arising from algorithmic and data-structure choices, leaving API selection underexplored as a distinct performance factor. Moreover, the relative efficiency of functionally equivalent APIs may vary with input characteristics, req",
+    "tier": 1
+  },
+  {
+    "title": "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits",
+    "url": "https://arxiv.org/abs/2612.19725",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19725v1 Announce Type: new \nAbstract: Dynamic model placement enables capacity-constrained edge large language model (LLM) services to reuse GPUs across models with asynchronous demand peaks, potentially reducing hardware requirements and cloud offloading costs. However, loading new model instances consumes network bandwidth, temporarily reduces inference capacity, and incurs costs that may outweigh the benefits of adaptation. We characterize the economic value of dynamic placement an",
+    "tier": 1
+  },
+  {
+    "title": "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research",
+    "url": "https://arxiv.org/abs/2612.19727",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19727v1 Announce Type: new \nAbstract: Large language models are rapidly entering biomedical research ahead of established evaluative standards. We show that life-science inference is stratified by epistemic value and formalize this as a three-rung Epistemological Ladder: theory-driven reasoning, interpretable machine learning, and opaque foundation models. Moving down the ladder for scale is often necessary; preserving scientific rigor requires retaining the instruments to climb back ",
+    "tier": 1
+  },
+  {
+    "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+    "url": "https://arxiv.org/abs/2612.19729",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19729v1 Announce Type: new \nAbstract: Resource-bounded adaptive AI systems must decide whether to retain or retrain deployed predictors using delayed and potentially misleading feedback. We study this decision with LightGBM in chronological replays of two synthetic fraud benchmarks: 1,000,000 Bank Account Fraud (BAF) applications and 1,754,155 Fraud Detection Handbook (FDH) transactions. A fixed-reference average precision (AP) trigger does not appear to update in the BAF replays; a R",
+    "tier": 1
+  },
+  {
+    "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+    "url": "https://arxiv.org/abs/2612.19732",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19732v1 Announce Type: new \nAbstract: Autonomous LLM agents working over hours or days in open environments remain prone to goal drift and false completion. Inspired by how humans keep complex work anchored to active goals, we introduce Yimao, a goal-centered agent framework that separates persistent goal control from local execution. Yimao pairs an external dynamic goal tree with a two-way Goal-Action loop: Action isolates noisy tool execution and returns structured environment feedb",
+    "tier": 1
+  },
+  {
+    "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+    "url": "https://arxiv.org/abs/2612.19734",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19734v1 Announce Type: new \nAbstract: R&D agents now run post-training end to end, selecting checkpoints against harm-refusal and benign-compliance release gates. We ask whether passing these gates preserves robustness to attacks the gates do not measure. DualContract-Bench pairs 455 runs over three backbones, three domains, and seven agents with seed-matched static replay (MSR) and budget-matched, gate-aware random search (RS-Gate). We find skin-deep safety: agents clear the gates an",
+    "tier": 1
+  },
+  {
+    "title": "Light the Corners: Slot-Memories Control Information Highways over Loops",
+    "url": "https://arxiv.org/abs/2612.19736",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19736v1 Announce Type: new \nAbstract: Standard Transformers process every input through a fixed-depth stack, but harder problems or complex physical dynamics may require multiple iterations to reach a solution. Looped Transformers enable this by repeatedly applying shared layers to hidden states before making a final prediction. However, plain loops lack explicit control over what information to retain or update across iterations, leading to residual-state explosion. Moreover, they la",
+    "tier": 1
+  },
+  {
+    "title": "ChemVerse: Benchmarking Scientific Discovery within Random Worlds",
+    "url": "https://arxiv.org/abs/2612.19752",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19752v1 Announce Type: new \nAbstract: Benchmarking scientific discovery is unusually difficult: discovery concerns knowledge beyond the current frontier, whereas objectively scored benchmarks require known ground truth. Replaying historical breakthroughs does not resolve this tension because the discoveries and their consequences may already be encoded in an agent's foundation model; an agent cannot reliably be placed back into a pre-discovery state. We introduce Chemverse, a benchmar",
+    "tier": 1
+  },
+  {
+    "title": "When Step-Level Gains Vanish: Serving Limits of Self-Speculative Decoding and Conditional Recurrence in a Hybrid Block-Diffusion MoE",
+    "url": "https://arxiv.org/abs/2612.19754",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19754v1 Announce Type: new \nAbstract: In overlap-scheduled, shared-cache relaxed self-speculative serving ($\\delta=0.60$), step-level microbenchmark and teacher-forced local gains fail to transfer to free-running trajectory outcomes. We study this gap using TRIDENT on Clover-35B-A3B-Preview, a hybrid block-diffusion Gated Delta Network and GQA MoE model in Official Clover SGLang. First, because the 17-token causal verifier evaluates 100% of candidate blocks, drafter-only adaptation ca",
+    "tier": 1
+  },
+  {
+    "title": "AI Agent Governance with Formal Verification",
+    "url": "https://arxiv.org/abs/2612.19882",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19882v1 Announce Type: new \nAbstract: Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out under hallucination, prompt injection, or jailbreaks. We argue that formal verification can serve as the foundation of agent governance. The model's behavior cannot be proved, but the agent harnes",
+    "tier": 1
+  },
+  {
+    "title": "FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling",
+    "url": "https://arxiv.org/abs/2612.19916",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19916v1 Announce Type: new \nAbstract: Layer pruning deletes a contiguous segment of decoder layers, shortening every token's forward path but leaving the retained layers with inputs they were never trained to consume. Existing boundary correctors -- channel alignment, per-token replacement -- are pointwise: they repair token-local mismatch but cannot, by construction, reproduce the cross-token response of the removed self-attention sublayers. Reinserting attention would restore that r",
+    "tier": 1
+  },
+  {
+    "title": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
+    "url": "https://arxiv.org/abs/2612.19943",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19943v1 Announce Type: new \nAbstract: Large language model (LLM) trading agents increasingly process breaking news and social streams, yet text-mediated pipelines conflate claim veracity, echo-amplified crowd belief, and market pricing, causing costly hype chasing or panic selling. We observe that sustainable event-driven edge arises not from raw sentiment, but from explicit gaps among grounded facts, crowd consensus, and priced-in expectations, paired with restraint under thin margin",
+    "tier": 1
+  },
+  {
+    "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+    "url": "https://arxiv.org/abs/2612.19947",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19947v1 Announce Type: new \nAbstract: A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and evaluate four pretrained vision-language-action (VLA) policies across 90 tasks. On Meta-World MT50, SmolVLA reaches the goal in 52.6% of episodes but retains it in only 26.8% at the standard horizon. On LIBERO, the gap between goal att",
+    "tier": 1
+  },
+  {
+    "title": "Autonomous Self-Optimization of a Variable-Loop Transformer",
+    "url": "https://arxiv.org/abs/2612.19950",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19950v1 Announce Type: new \nAbstract: A variable-loop transformer can run its shared middle layers more or fewer times on the same weights, trading compute for quality at inference. We ask whether such a model can use that dial on itself: spend idle compute at high depth on tasks it writes and checks itself, then fold the checked results back into its own weights, with no teacher model and no human data. We study this on the open 26B-parameter TML-d24-varloop-research model with a sma",
+    "tier": 1
+  },
+  {
+    "title": "ToolRoute: QoS-Aware Context Routing for Agent-as-a-Service Runtimes",
+    "url": "https://arxiv.org/abs/2612.19969",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19969v1 Announce Type: new \nAbstract: Agent-as-a-Service (AaaS) runtimes like OpenClaw have emerged as a new paradigm for general-purpose task solving: an LLM orchestrator selects and invokes external services in open-ended loops with high autonomy, and acts on the user's behalf. However, such autonomy often degrades the quality of service (QoS): inefficient service usage leads to excessive context growth, unnecessary interactions, and poor token efficiency. We identify three failure ",
+    "tier": 1
+  },
+  {
+    "title": "ChiVI: Plug-and-Play Chirality Injection via Signed-Volume Features for Molecular Foundation Models",
+    "url": "https://arxiv.org/abs/2612.19982",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19982v1 Announce Type: new \nAbstract: Molecular chirality plays a central role in chemical and biological systems. Capturing chirality in molecular foundation models remains challenging because many pretrained representations lack an explicit mechanism for encoding reflection-sensitive geometry. Existing chirality-aware approaches typically rely on specialized architectures, making their stereochemical mechanisms difficult to transfer across pretrained backbones. We present ChiVI, a p",
+    "tier": 1
+  },
+  {
+    "title": "Fast Agent-native Filesystem Recovery via Dependency-Guided Rollback with Lancet",
+    "url": "https://arxiv.org/abs/2612.19986",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19986v1 Announce Type: new \nAbstract: Agent-native filesystem recovery is important for long-running tasks that need to undo unexpected file and directory modifications, such as those caused by LLM hallucinations. Existing approaches roll back all effects after a checkpoint, including changes to unrelated files and directories. This wastes 54.02% to 56.98% of task progress and increases recovery time and token costs.\n  We propose Lancet, an agent-native filesystem recovery framework f",
+    "tier": 1
+  },
+  {
+    "title": "DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding",
+    "url": "https://arxiv.org/abs/2612.19987",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19987v1 Announce Type: new \nAbstract: OCR-free multi-page document question answering requires a model to both route evidence across pages and ground answers to fine-grained visual regions. Existing post-training methods for this setting often rely on question-answer supervision or teacher-distilled reasoning traces, which are costly to obtain and may transfer poorly beyond the training task. We propose DocRLVR, a self-supervised reinforcement learning framework that derives verifiabl",
+    "tier": 1
+  },
+  {
+    "title": "Which User Preferences Survive an Agent Migration? A Small Calibration Controller Between the Harness and a Frozen Foundation Model",
+    "url": "https://arxiv.org/abs/2612.19988",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19988v1 Announce Type: new \nAbstract: An analyst asks an agent to lead a presentation with recommendations. Should the next presentation use the same ordering? The answer depends on the intended audience, the duration of the change and the permissions attached to its evidence. Even a correct answer can produce the wrong file if a replacement tool gives an old parameter a new meaning. We propose an external, compact policy that decides when a preference applies. A harness holds the evi",
+    "tier": 1
+  },
+  {
+    "title": "Navigating the Tropics with a Certificate: Sustainable-Rate Shields for Max-Plus Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.19992",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.19992v1 Announce Type: new \nAbstract: Max-plus reinforcement learning trains schedulers for repetitive discrete event systems on an exact switched max-plus linear simulator, and on repetitive job shops with due dates it beats a one-round model-predictive controller (MPC) without search at decision time. Nothing in training, however, stops a policy from repeatedly choosing schedules longer than the demand period, so that the backlog grows without bound. We show that the max-plus struct",
+    "tier": 1
+  },
+  {
+    "title": "From One Lesson to Every Child: Constraint-Grounded LLM Adaptation of Special-Education Materials",
+    "url": "https://arxiv.org/abs/2612.20010",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.20010v1 Announce Type: new \nAbstract: Every child deserves an education that enables them to learn, participate, and thrive; for students with disabilities in particular, personalization is not an optional preference but a fundamental necessity. While an Individualized Education Program (IEP) records each student's needs, manually preparing compliant materials for every lesson exceeds teachers' available time and effort. Although Large Language Models (LLMs) could reduce this workload",
+    "tier": 1
+  },
+  {
+    "title": "MaTwin: A Digital Twin with Physics-Structured Discrepancy Learning and Mat\\'ern SPDE Uncertainty for Truncated CT Perfusion in Ischemic Stroke",
+    "url": "https://arxiv.org/abs/2612.20013",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.20013v1 Announce Type: new \nAbstract: Truncating CT perfusion (CTP) acquisitions to 25 to 35,s lowers radiation dose and speeds up triage, but it breaks the deconvolution used by clinical software. The hypoperfused volume, tissue whose time to maximum of the residue function ($T_{Max}$) exceeds 6,s, decides thrombectomy eligibility and is then wrong by a median of 61,ml at 25,s. We present MaTwin, a digital twin that recovers these volumes while every map remains the output of a hemod",
+    "tier": 1
+  },
+  {
+    "title": "Deterring Machines: A Preregistered Experiment on Sanction Threats and the Generality of Rule-Breaking in 44 AI Models",
+    "url": "https://arxiv.org/abs/2612.20037",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.20037v1 Announce Type: new \nAbstract: Objectives To examine whether the behavioral predictions of deterrence theory and the generality of deviance extend to artificial intelligence (AI) models. Methods In a preregistered experiment, 44 versions of six AI model families completed four dishonesty tasks with no check, a certain check with a mild sanction, or a rare (1 in 100) check with a severe sanction (5,280 episodes). We separated deliberate misreports from errors and linked misrepor",
+    "tier": 1
+  },
+  {
+    "title": "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit",
+    "url": "https://arxiv.org/abs/2612.20052",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.20052v1 Announce Type: new \nAbstract: Google's Kaggle competition google-verifiable-quantum-circuit-compilation seeks better compilations of three bottleneck subroutines in fault-tolerant quantum algorithms. Benchmark I is a kickmix circuit applying the phase exp(2 pi i / sqrt(x)) for every x in [1, 3133452] (n_p = 10), the dominant primitive in first-quantized Coulomb simulations for inertial confinement fusion. Kickmix circuits are classically verifiable by fuzz testing, so the desi",
+    "tier": 1
+  },
+  {
+    "title": "Agentic Continual Pre-training for Data Science Agents",
+    "url": "https://arxiv.org/abs/2612.20062",
+    "source": "arXiv AI (cs.AI)",
+    "publishedAt": "Tue, 15 Dec 2026 00:00:00 -0500",
+    "snippet": "arXiv:2612.20062v1 Announce Type: new \nAbstract: Large language models (LLMs) are increasingly used as data-science agents that perform tasks by analyzing complex datasets. Data-science agents connect analysis procedures to the meaning and structure of the data and revise their analyses in response to execution feedback, and are typically developed through supervised fine-tuning (SFT) and reinforcement learning (RL). In this paper, we introduce Agentic Continual Pre-training (Agentic CPT) to tra",
+    "tier": 1
+  }
+]
