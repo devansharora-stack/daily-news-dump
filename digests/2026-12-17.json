@@ -1,0 +1,184 @@
+[
+  {
+    "headline": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+    "theme": "AI Risk",
+    "summary": "Sworn statements from former OpenAI and Anthropic researchers allege that commercial pressures, employee financial incentives, and fierce competition are undermining internal AI safety practices. This raises serious questions about whether self-regulation by frontier AI companies is viable and could accelerate calls for external oversight."
+  },
+  {
+    "headline": "State AGs sue AI giants to halt 'ultrahazardous' AI development",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+    "theme": "Regulatory",
+    "summary": "Attorneys general from New Mexico, Rhode Island, and two other states are suing OpenAI, Anthropic, Google, Meta, and SpaceX under existing negligence and public nuisance laws to halt frontier AI development they deem unsafe. This signals a significant regulatory escalation—AGs are bypassing slow-moving legislatures and using existing legal frameworks, creating immediate litigation risk for major AI companies."
+  },
+  {
+    "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+    "theme": "Regulatory",
+    "summary": "Google agreed to a $1 billion FTC settlement and will now let school administrators disable AI Overviews, AI Mode, and Lens in search products. Google had previously claimed AI was too deeply integrated to be separated—the reversal sets a precedent for regulators forcing AI feature opt-outs in other sectors."
+  },
+  {
+    "headline": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+    "theme": "Regulatory",
+    "summary": "Following an $18 billion settlement, Meta will limit teens to two hours of daily usage across Instagram and Facebook and add mandatory break reminders. The massive settlement amount signals escalating financial consequences for tech platforms failing to protect minors and could set benchmarks for future enforcement actions."
+  },
+  {
+    "headline": "The unfolding Jensen Huang scandal: a timeline",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+    "theme": "AI Risk",
+    "summary": "An updated timeline covers Nvidia CEO Jensen Huang's resignation and reinstatement following allegations of an affair with an alleged Chinese spy. The scandal raises national security concerns around the most strategically important company in the AI chip supply chain and could impact Nvidia's government contracts and export license standing."
+  },
+  {
+    "headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B at $20B valuation",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+    "theme": "Funding & M&A",
+    "summary": "Cyera raised $1 billion at a $20 billion valuation for its platform that helps companies monitor and approve AI agent behavior. The massive round signals that enterprise agent security is becoming a critical infrastructure category as companies deploy autonomous AI systems that interact with sensitive data and systems."
+  },
+  {
+    "headline": "Ramp's valuation nearly doubles in 6 months with $3B raise at $78B valuation",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+    "theme": "Funding & M&A",
+    "summary": "Ramp is raising $3 billion at a $78 billion valuation—its third fundraise this year—to expand its financial operations platform and AI tools. The near-doubling in valuation in six months reflects investor conviction that AI-native fintech companies are capturing outsized market share from legacy financial software providers."
+  },
+  {
+    "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+    "theme": "Funding & M&A",
+    "summary": "Cognition, maker of the AI coding agent Devin, has made its second cybersecurity acquisition in two months, signaling a strategic push into AI-powered security. The convergence of AI coding agents and cybersecurity suggests companies building autonomous development tools see security as a natural—and lucrative—extension."
+  },
+  {
+    "headline": "'I Didn't Betray Anyone': Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+    "theme": "Funding & M&A",
+    "summary": "Former OpenAI CTO Mira Murati discusses her startup Thinking Machines, which aims to build an open-weight AI powerhouse, and her latest fundraising ambitions. The emergence of well-funded competitors led by former OpenAI insiders continues to fragment the frontier AI market and may accelerate the open-weight model ecosystem."
+  },
+  {
+    "headline": "Google launches Titanium, its first dedicated frontier cyber model",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+    "theme": "Model & Platform",
+    "summary": "Google released Titanium, a frontier AI model purpose-built for cybersecurity that was used to discover zero-day vulnerabilities in critical systems. This marks a significant moment: major AI labs are now building domain-specific frontier models for security, creating both defensive capabilities and new questions about dual-use risk."
+  },
+  {
+    "headline": "OpenAI thinks AI agents need to get simpler",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+    "theme": "Agentic AI",
+    "summary": "OpenAI's head of core products frames 2027 as the year of streamlining agentic AI, acknowledging that current agent systems are too complex for mainstream adoption. This pivot from capability to simplicity suggests the industry is hitting an adoption wall—powerful agents that are too hard to use won't deliver enterprise value."
+  },
+  {
+    "headline": "AI shopping is glitchy, messy, and maybe great for business",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+    "theme": "Agentic AI",
+    "summary": "An in-depth analysis of AI shopping agents reveals they remain error-prone but could fundamentally reshape retail economics, similar to how self-service grocery stores transformed the industry a century ago. The piece highlights real friction points—broken integrations, merchant resistance—that explain why agentic commerce adoption remains slower than hype suggests."
+  },
+  {
+    "headline": "My AI Agents Are Starting to Anticipate My Needs, and I'm Scared",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+    "theme": "Agentic AI",
+    "summary": "AI agents are becoming proactive—anticipating user needs rather than waiting for instructions—raising new questions about control, privacy, and user autonomy. For business leaders, this shift from reactive to proactive AI agents creates both customer experience opportunities and significant governance challenges."
+  },
+  {
+    "headline": "Bots have taken over the internet. The data confirms it",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "theme": "AI Risk",
+    "summary": "Cloudflare's annual review confirms that bots now outnumber humans on the internet for the first time. This has immediate implications for companies relying on web traffic data, digital advertising metrics, and online customer engagement—any business metric based on internet activity may need fundamental recalibration."
+  },
+  {
+    "headline": "Meta's Big Data Center Push Is Off to a Rocky Start",
+    "source": "Wired AI",
+    "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+    "theme": "AI Strategy",
+    "summary": "Internal documents reveal Meta will fall short of a key computing capacity target for 2026, while an influx of former Amazon executives has created internal friction. The story illustrates how even the best-funded AI companies face real infrastructure constraints that could limit their ability to train and serve next-generation models."
+  },
+  {
+    "headline": "Modernizing enterprise infrastructure for AI",
+    "source": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "theme": "AI Strategy",
+    "summary": "After 15 years of cloud-first strategy, enterprise IT leaders are reversing course and moving business-critical AI workloads closer to home. Gartner has named hybrid computing the top trend reshaping infrastructure, signaling that the AI era is ending the assumption that all new workloads belong in the public cloud."
+  },
+  {
+    "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+    "source": "TechCrunch AI",
+    "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+    "theme": "AI Ethics & Trust",
+    "summary": "Adobe is adding a toggle to completely disable generative AI in Creative Cloud, starting with Photoshop and Lightroom. The move responds to professional photographers' concerns about image authenticity and signals a broader trend: as AI becomes ubiquitous in creative tools, users and industries are demanding the right to opt out."
+  },
+  {
+    "headline": "How Deutsche Telekom turns conversation into connection with AI translation",
+    "source": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "theme": "Enterprise ROI",
+    "summary": "Deutsche Telekom is using OpenAI models and Codex to build real-time AI translation directly into phone calls, breaking language barriers for customer service. This represents a concrete enterprise deployment where AI is delivering measurable operational value rather than remaining in pilot stage."
+  },
+  {
+    "headline": "ChatGPT's Skydive is a wild vision of the AI computer future",
+    "source": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+    "theme": "Model & Platform",
+    "summary": "OpenAI's Skydive mode for ChatGPT's desktop app enables persistent voice control of a Mac by continuously listening and reading the screen, available to Pro subscribers at $100/month. This points toward a future where AI becomes the primary interface layer for computing—a potential paradigm shift for enterprise software interaction and productivity."
+  },
+  {
+    "headline": "Chain-of-Thought Reliance does not Guarantee Monitorability",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.22997",
+    "theme": "Research to Business",
+    "summary": "New research challenges the assumption that AI models are more monitorable when they rely on chain-of-thought reasoning for difficult tasks. The finding that CoT doesn't guarantee transparency has direct implications for enterprises using reasoning-based AI in regulated industries where auditability is required."
+  },
+  {
+    "headline": "Forecasting AI Adoption Across U.S. States",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.23309",
+    "theme": "Research to Business",
+    "summary": "Using U.S. Census Bureau data tracking AI adoption across businesses, researchers have developed models forecasting where and how AI adoption will spread geographically. This provides strategic planning data for companies making decisions about workforce investment, facility locations, and regional market strategies."
+  },
+  {
+    "headline": "Guarding Agentic Conversations: Safety Models and Benchmark for Agent-to-Agent Traffic",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.23324",
+    "theme": "Agentic AI",
+    "summary": "Researchers introduce a benchmark for safety in agent-to-agent communications, addressing risks that emerge when AI agents negotiate and transact across organizational boundaries. As enterprises deploy multi-agent systems, the gap between existing content safety tools and the new threat surface of autonomous agent interactions represents a material security risk."
+  },
+  {
+    "headline": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.23541",
+    "theme": "AI Ethics & Trust",
+    "summary": "As frontier AI companies use AI agents to conduct research and train new models, the volume and complexity of records is outpacing human auditors' ability to provide oversight. The paper proposes automated auditing frameworks—a development with significant implications for compliance, governance, and the viability of AI safety commitments."
+  },
+  {
+    "headline": "Certified Wrong: How Knowledge Representation Shapes Cost and Silent Failure Under Drift",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.23811",
+    "theme": "AI Risk",
+    "summary": "Research reveals that enterprise agent systems using symbolic verifiers can silently fail when organizational rules drift out of sync with the compiled verification layer, leading to 'verifier complacency' and 'alarm rubber-stamping.' This is a concrete example of the Hallucination Tax—hidden costs from AI errors that companies may not even detect."
+  },
+  {
+    "headline": "Controlling False Discoveries via Auditing Scientific Agents",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.23740",
+    "theme": "AI Risk",
+    "summary": "Testing five AI agent systems, researchers found that 18-66% of reported scientific claims were false despite the agents finding many true candidates. The finding underscores the risk of deploying autonomous AI for decision-making without independent verification—a critical concern for pharma, finance, and any sector using AI-driven analysis."
+  },
+  {
+    "headline": "From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents",
+    "source": "arXiv AI",
+    "url": "https://arxiv.org/abs/2612.23819",
+    "theme": "Agentic AI",
+    "summary": "Researchers address a key barrier to enterprise AI agent deployment: agents can't safely learn through trial-and-error on live business applications, and training on generic environments doesn't transfer. The work highlights why enterprise agentic AI is stuck in Pilot Purgatory—the environments needed to train useful agents don't exist yet."
+  }
+]
