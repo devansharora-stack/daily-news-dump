@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-17",
+  "type": "recap-and-resource",
+  "recapTopic": "B2B SEO and the Changing Search Traffic Landscape",
+  "recap": {
+    "intro": "Hey everyone! This week, we dove into some really interesting stuff about how businesses get found online and why that's changing so much lately.",
+    "bullets": [
+      "First, we saw that even if fewer people are finding your website through Google searches, it doesn't mean your overall audience is shrinking! Almost half (45%) of the websites that lost search visitors actually ended up with *more* total visitors. This is because a lot more people are just typing your website address directly or using bookmarks (we call this 'direct traffic'), which shot up by 45% for typical sites. So, relying only on search engines can be risky; sites that got visitors from many different places saw much smaller drops in search traffic (18%) compared to those who put all their eggs in the Google basket (45% drop!).",
+      "Building on that, we then learned that even when overall traffic numbers look a bit down (like UK publisher visits dropping 3% in November, though daily visits actually went up a tiny bit!), it's super important to look closer. For example, some publishers like GB News lost a bunch of visitors, but the people who *did* stick around were super dedicated, staying longer and looking at more pages. This shows that a smaller, more engaged audience can be really valuable! We also saw how Google is getting smarter, understanding what people want at different times, like how 'Which?' got a big boost during Black Friday because people were actively looking for shopping info. But on the flip side, regional news sites that tried to be everything to everyone saw big drops, reminding us that focusing on your core audience is key.",
+      "Finally, the big picture is that if you're only looking at what people are typing into Google, you're probably already behind! We discovered that trends often start online, especially on YouTube, way before they become popular search terms. Think about 'The Backrooms' internet myth – it had over 15 billion views on YouTube before it even became a movie that made $118 million! This means marketers who only look at search data are often late to the party. By the time a trend becomes a 'keyword' (what people type into a search engine) and enough people understand it (what we call 'comprehension'), it's already super expensive to advertise for because everyone else is trying to get in on it too. So, we need to be watching places like YouTube, where 73% of people say they learn about topics in depth, to catch those new interests and trends early!"
+    ]
+  },
+  "recapResources": [
+    {
+      "headline": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/"
+    },
+    {
+      "headline": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/"
+    },
+    {
+      "headline": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/"
+    }
+  ],
+  "topic": "B2B Brand Building and Demand Generation",
+  "dayLabel": "Day 1 of 3 — Intro",
+  "headline": "B2B marketers are missing opportunities to build brand preference between purchasing cycles",
+  "source": "mi-3.com.au",
+  "url": "https://www.mi-3.com.au/061226-b2b-marketers-are-missing-opportunities-to-build-brand-preference-between-purchasing-cycles",
+  "keyNotes": [
+    "A recent study shows that companies selling to other businesses (B2B marketers) often miss opportunities to make their brand more appealing to customers, even when those customers aren't actively buying anything.",
+    "This is important because buyers are always gathering information and forming opinions about different companies they might purchase from, even when they're not ready to buy right away.",
+    "The report suggests that because buyers are continuously staying informed and changing their minds about companies, there's a constant chance for businesses to influence those opinions, even outside of direct buying times.",
+    "These insights come from a detailed analysis of the 2026 APAC B2B Buyer Journey Research Report."
+  ],
+  "question": "Considering the report found that buyers are always learning and adjusting their views on companies, what are some ways your business could stay top-of-mind and positively influence potential customers even when they aren't actively looking to buy something right now?"
+}
