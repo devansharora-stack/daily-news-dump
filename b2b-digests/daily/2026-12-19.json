@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-19",
+  "type": "resource",
+  "topic": "B2B Brand Building and Demand Generation",
+  "dayLabel": "Day 3 of 3",
+  "headline": "Why dim software factories are the way forward",
+  "source": "MIT Technology Review",
+  "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+  "keyNotes": [
+    "Even though AI can write a huge amount of computer code—2,450% more—companies aren't actually releasing much more finished software, only 30% more, showing a big gap between creating and confidently delivering.",
+    "Simply having people check every line of code doesn't work anymore because AI creates so much, and studies show people tend to trust AI's suggestions 80% of the time even when they're wrong.",
+    "The best way to make software with AI is a \"dim factory\" approach, which means people are involved at key decision points, but quality is built into the system for everything else, making it scalable and accountable.",
+    "A crucial lesson from car manufacturing is that anyone should be able to \"stop the line\" when a problem is found; this is even more vital for AI-made software, as AI agents don't hesitate and will build endlessly on small errors."
+  ],
+  "question": "The article highlights how a \"dim factory\" approach, where people are involved at key stages to ensure quality and accountability, is crucial for AI-driven software. Thinking about your own work or industry, where are the critical \"stop the line\" moments where human judgment or intervention is absolutely necessary to prevent small errors from compounding, even if it means pausing an automated process?"
+}
