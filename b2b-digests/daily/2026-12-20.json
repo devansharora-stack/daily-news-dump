@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-20",
+  "type": "recap-week",
+  "topicA": "B2B SEO and the Changing Search Traffic Landscape",
+  "topicB": "B2B Brand Building and Demand Generation",
+  "recap": {
+    "intro": "This week you explored two fascinating areas of B2B marketing: understanding the changing world of B2B SEO and mastering B2B brand building and demand generation. It's been a journey of discovery!",
+    "bullets": [
+      "Surprisingly, many websites that lost visitors from search engines still grew their total traffic, often because more people visited them directly.",
+      "B2B marketers often miss chances to make their brand more appealing to customers during the periods when those customers aren't actively buying.",
+      "New trends frequently start on platforms like YouTube and can be spotted there long before they become popular search terms.",
+      "Artificial Intelligence is bringing big changes to customer service, with AI now capable of solving customer problems on its own."
+    ],
+    "closing": "This week you learned that B2B marketing success requires looking beyond traditional channels and continuously building relationships, even as technology reshapes the landscape."
+  },
+  "resources": [
+    {
+      "headline": "45% Of Sites That Lost Search Visits Still Grew Total Traffic via @sejournal, @MattGSouthern",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
+      "topic": "B2B SEO and the Changing Search Traffic Landscape"
+    },
+    {
+      "headline": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
+      "topic": "B2B SEO and the Changing Search Traffic Landscape"
+    },
+    {
+      "headline": "YouTube Says Culture Starts Online – Paid Search Teams Hear About It Last via @sejournal, @gregjarboe",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/youtube-says-culture-starts-online-paid-search-teams-hear-about-it-last/600507/",
+      "topic": "B2B SEO and the Changing Search Traffic Landscape"
+    },
+    {
+      "headline": "B2B marketers are missing opportunities to build brand preference between purchasing cycles",
+      "source": "mi-3.com.au",
+      "url": "https://www.mi-3.com.au/061226-b2b-marketers-are-missing-opportunities-to-build-brand-preference-between-purchasing-cycles",
+      "topic": "B2B Brand Building and Demand Generation"
+    },
+    {
+      "headline": "CCaaS Is At An Inflection Point: AI Is Redrawing The Competitive Landscape",
+      "source": "Forrester Blog",
+      "url": "https://www.forrester.com/blogs/ccaas-is-at-an-inflection-point-ai-is-redrawing-the-competitive-landscape/",
+      "topic": "B2B Brand Building and Demand Generation"
+    },
+    {
+      "headline": "Why dim software factories are the way forward",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "topic": "B2B Brand Building and Demand Generation"
+    }
+  ]
+}
