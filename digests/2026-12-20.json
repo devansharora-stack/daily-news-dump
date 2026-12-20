@@ -1,0 +1,184 @@
+[
+  {
+    "headline": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "theme": "AI Risk",
+    "summary": "An FAA air traffic controller has blown the whistle on the 'hasty integration' of an AI system called SMART, saying it has left controllers confused and frustrated. This is a high-stakes example of AI deployment in safety-critical infrastructure where errors can be fatal, and raises serious questions about the pace of AI rollouts in government agencies with life-or-death responsibilities."
+  },
+  {
+    "headline": "FAA officials advocate for AI to take over some air traffic control duties",
+    "source": "The Hill",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA?oc=5",
+    "theme": "AI Risk",
+    "summary": "In contrast to the whistleblower complaints about rushed AI deployment, FAA officials are simultaneously pushing for AI to handle more air traffic control duties. The tension between leadership ambition and frontline resistance illustrates a classic AI adoption gap — executives pushing automation while workers flag safety and usability concerns."
+  },
+  {
+    "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+    "theme": "Funding & M&A",
+    "summary": "Anthropic crossed the $2 trillion market cap threshold after a 12% single-day surge, following a record IPO in November. After a rocky post-Nasdaq debut, the stock rally signals growing investor confidence in the company as a credible competitor to OpenAI and Google, and cements AI as the dominant driver of public market valuations."
+  },
+  {
+    "headline": "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?",
+    "source": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "theme": "AI Strategy",
+    "summary": "Anthropic is facing scrutiny over whether its safety-driven research restrictions are genuinely principled or strategically designed to slow down competitors. As a newly public $2T company, Anthropic's ability to frame regulation and safety norms could shape the competitive landscape for the entire industry. The company acknowledged the approach would be 'unpopular.'"
+  },
+  {
+    "headline": "Nvidia is making AI cloud providers police their customers' customers, documents show",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+    "theme": "Regulatory",
+    "summary": "Internal documents reveal Nvidia is requiring cloud providers to report known or suspected export control violations by their downstream customers. This effectively makes cloud providers the enforcement arm of U.S. chip export policy, adding compliance burden and potential liability across the AI supply chain."
+  },
+  {
+    "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+    "theme": "Regulatory",
+    "summary": "The Commerce Department blacklisted Megaspeed Indonesia and dozens of other entities over the diversion of advanced Nvidia chips to China, following a contentious Senate hearing with Commerce Secretary Lutnick. The action signals intensifying U.S. enforcement of AI chip export controls and growing scrutiny of Southeast Asian intermediaries."
+  },
+  {
+    "headline": "Elizabeth Warren Sets Her Regulatory Sights on Big AI",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUN5NHlKdlFhT3RaeDFhbFp0MXpBOXo4ZEF6ZUh6NjVTYzUybkt3ZTY5aDljc085eUE0M2d1em8yUnlqWTgyYjFFSWYyQW96MHNHZlVlQ1RsUWc2cHZHcFFOeHVFbzhMTXVrcDZmNE9VZ3RZLUU0cnJ0elRTWjVEN0ZwZWd4UTdxWHhTS1RTa1RSNnlIQlZzdjl1ZXJpVHp2R0xGNUN3S2tYSW5wbTRHN2h4MUxBbjZseXZhNGlmLXJxUTB1OGhzNkFn?oc=5",
+    "theme": "Regulatory",
+    "summary": "Senator Elizabeth Warren is targeting Big AI companies with new regulatory proposals, according to WSJ. For executives, this signals that 2027 may bring more aggressive federal oversight of AI companies, potentially including antitrust actions or mandatory safety requirements that could reshape competitive dynamics."
+  },
+  {
+    "headline": "We're Finally Seeing a Desire for National AI Regulation",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5",
+    "theme": "Regulatory",
+    "summary": "WSJ reports a growing bipartisan appetite for comprehensive national AI regulation in the U.S., a shift from the previous patchwork of state-level and voluntary approaches. Business leaders should prepare for potential federal AI legislation that could impose new compliance requirements across industries."
+  },
+  {
+    "headline": "The Case Against Banning AI Chips to China",
+    "source": "The Atlantic",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA?oc=5",
+    "theme": "Regulatory",
+    "summary": "The Atlantic makes the contrarian case that banning AI chip exports to China may be counterproductive, as enforcement is proving porous (see Megaspeed) and restrictions may accelerate China's domestic chip development. The debate has direct implications for semiconductor companies, cloud providers, and global AI strategy."
+  },
+  {
+    "headline": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI",
+    "source": "Anadolu Ajansı",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWdmT3RDY2dZaFVoQ2pBSEVEVzZfeEFCUFdPczQwTFRtM214Mkl4NC1PRVY1dF8xWmRNZ294eGZMcEZOWEZfSHRPN2IwRDdHRXZmLURGQXBsVFlVb0dtSVBjZEVoaDJ0b21FMThIU0Y3ZTdaYWlTNWxGczZWZllLdnZsTy13d3dJS2dPaWlvbC1rMzBOWDUwQkRRVzRyczRrVFk4R0prMU5BYl9TVktGalFyX3gzWHdtVm5IajctZ0VaSUg1YUF6UTBrdzdURDNWMjlpdnBfVVU?oc=5",
+    "theme": "Regulatory",
+    "summary": "A senior Chinese diplomat is calling for strengthened international monitoring of AI technology risks, signaling China's positioning in global AI governance debates. For multinational companies, this indicates potential new compliance regimes and shifting geopolitical dynamics around AI regulation."
+  },
+  {
+    "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+    "theme": "Model & Platform",
+    "summary": "Google released Gemini Helium, a new AI model it claims can reduce coding task costs by up to 30%. This directly addresses the 'token anxiety' challenge — the mounting cost of running AI at enterprise scale — and intensifies Google's competition with OpenAI and Anthropic on price-performance for developer workflows."
+  },
+  {
+    "headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+    "theme": "AI Strategy",
+    "summary": "Microsoft moved up its post-quantum cryptography timeline to 2027 after the NSA flagged that AI discoveries are accelerating quantum computing threats to current encryption. This creates urgency for every enterprise to evaluate quantum-readiness, as AI-accelerated advances may shorten the timeline before existing encryption becomes vulnerable."
+  },
+  {
+    "headline": "What's next for Nvidia after Lutnick's grilling in Congress",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+    "theme": "AI Strategy",
+    "summary": "Nvidia shares surged nearly 12% — their biggest daily gain since Jensen Huang's return as CEO — following the Lutnick Congressional hearing. The rally suggests investors believe Nvidia will navigate export control pressures without significant damage to its core AI chip business."
+  },
+  {
+    "headline": "Micron beats on earnings as revenue more than quadruples, but stock still drops",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "theme": "Enterprise ROI",
+    "summary": "Micron reported revenue that more than quadrupled year-over-year, driven by AI memory demand and price hikes. Despite the blowout results, the stock dropped — a signal that the market may be pricing in peak AI infrastructure spending and questioning sustainability of the buildout."
+  },
+  {
+    "headline": "Micron offers year-end reassurance on AI buildout, but skepticism remains",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+    "theme": "Enterprise ROI",
+    "summary": "Micron predicted year-over-year revenue will nearly triple in the current quarter and insisted there's no AI spending slowdown in sight. However, persistent Wall Street skepticism despite record results highlights the AI Value Gap — a tension between massive infrastructure investment and uncertain downstream ROI."
+  },
+  {
+    "headline": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron's $100 billion AI chip bet",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+    "theme": "AI Strategy",
+    "summary": "Micron is betting $100 billion on an AI chip fabrication facility in New York's Rust Belt, positioning the region as a potential hub for the AI hardware supply chain. The investment underscores how AI infrastructure spending is reshaping U.S. industrial geography and creating new economic dependencies on AI demand sustainability."
+  },
+  {
+    "headline": "The year AI got better, and the backlash got worse",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+    "theme": "AI Strategy",
+    "summary": "The Verge's year-end AI review highlights the central paradox of 2026: AI models became significantly more capable and moved from chatbots to agents, while public backlash intensified over data centers, spending, and tech CEO influence in Washington. Anthropic went public, Nvidia's Jensen Huang returned as CEO, and the gap between AI industry optimism and public sentiment widened."
+  },
+  {
+    "headline": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+    "theme": "AI Strategy",
+    "summary": "Governments are racing to deploy small modular reactors (SMRs) to meet surging energy demand — driven significantly by AI data centers — but disagree on funding models. The energy infrastructure question remains a critical bottleneck for AI scaling, and how SMR costs are allocated will affect the economics of large-scale AI deployment."
+  },
+  {
+    "headline": "Amazon signs deal with rival Zipline to boost drone deliveries",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+    "theme": "AI Strategy",
+    "summary": "Amazon struck a deal with drone delivery competitor Zipline to handle same-day and ultrafast deliveries in select areas starting next year. The partnership signals Amazon's pragmatic shift from building everything in-house to partnering for speed in AI-enabled logistics and autonomous delivery."
+  },
+  {
+    "headline": "What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts",
+    "source": "Stanford HAI",
+    "url": "https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts",
+    "theme": "Research to Business",
+    "summary": "Stanford HAI scholars predict widespread AI adoption in 2027 will significantly impact early-career workers, reshape court proceedings, accelerate scientific discovery, and create new liability questions when AI systems fail. Business leaders should note the workforce and legal liability predictions as they plan 2027 AI strategy."
+  },
+  {
+    "headline": "Most Americans Who Use AI Chatbots Say They're Benefiting",
+    "source": "Stanford HAI",
+    "url": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+    "theme": "Research to Business",
+    "summary": "A Stanford survey finds that most Americans who use AI chatbots report personal benefits, even as broader public sentiment about AI remains conflicted. This duality suggests the AI adoption gap may be driven less by product quality and more by experience — those who use AI see value, creating an opportunity gap between adopters and non-adopters."
+  },
+  {
+    "headline": "AI and Cybersecurity: Five Questions Policymakers Must Grapple With",
+    "source": "Stanford HAI",
+    "url": "https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with",
+    "theme": "AI Risk",
+    "summary": "Stanford experts outline how AI is fundamentally changing the cybersecurity landscape and urge policymakers to establish clear accountability frameworks for when AI agents cause harm. For enterprises, the key takeaway is that liability for autonomous AI actions remains unsettled and could represent significant legal and financial risk."
+  },
+  {
+    "headline": "Meta plans enterprise version of Muse AI assistant for 2027",
+    "source": "VARIndia",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbjdRWWJzSEM1TTg5RktBZWtjTlUxX1RNXzBIRjVsOTlYdzlySXhQSV9VMEtnTllzX3M4c2VyLXJzRmc1c19ZVjJwYzAzNHRhbmkyQ3otM3o5akVBSjluNWNJM0k4TGp5c2IwTUFXUTYybFdFZG9obExJSEJpOEtTM3doX3hRd0M0cDU3YmJwdXlVNWM?oc=5",
+    "theme": "Agentic AI",
+    "summary": "Meta is planning an enterprise version of its Muse AI assistant for 2027, expanding its AI strategy beyond consumer social media into workplace productivity. This puts Meta in direct competition with Microsoft Copilot, Google Workspace AI, and Anthropic's enterprise offerings in the battle for enterprise AI spend."
+  },
+  {
+    "headline": "How managers can coach their teams as AI changes the job",
+    "source": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+    "theme": "AI Workforce Impact",
+    "summary": "Experts say managers must actively coach employees through AI adoption, dedicate time for training, and rethink productivity metrics. The piece highlights a growing organizational challenge: AI tools are being deployed faster than management practices are adapting, creating friction that slows enterprise ROI."
+  },
+  {
+    "headline": "BBAI Dips 42.9% in 3 Months as AI Growth Meets Persistent Cash Burn",
+    "source": "The Globe and Mail",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY2xveWJkVHFfSjVqd2QwZ2xGM0FFQkx2VTNBOGU5U1BFUVBjLV9PMXpfNDVrVHBKYXJETmtwdHZIUExxdU1HQ1R3SnNnbm1ZRjZBRWhGb0M4eFJmWDlPblA0eXYyZU9hU2MyLVF3R1A5SjV4OXpHaElwR0kzc09DRVg5dkRsb01nbHFpQ3JYY1ZEMFNtd1g3a2Y3UDZmWW5yU0M3LS05c3QyVUhVX29XZHdWazFsUjN0QVhYNm1PbURCaThwMzAyeGVNd055RWdFc1BCbnJVMnNOZHdHbHUyTkhmWUxBMkNL?oc=5",
+    "theme": "Funding & M&A",
+    "summary": "BigBear.ai (BBAI) stock has dropped 42.9% in three months despite revenue growth, as persistent cash burn raises questions about the viability of smaller AI pure-plays. This exemplifies the AI Value Gap: even companies with AI revenue growth can't convince markets they have a sustainable path to profitability."
+  },
+  {
+    "headline": "Tyler Cowen: The 'Big AI Policy Mistake' Is Closer Than Ever",
+    "source": "The Free Press",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFhxSDlMeS1EbVk4R0ZFMk5qb3hvUEdGNHU2X2czd09nMm05Ynk1dGhrN1JzdXZEdV9BRFBEUUNxeFNxLWN0X19rMVZ5MFdDaXBhV04tTFAxT19IUXFSeWdERzhlS0VHNzd3b2xpd3c0OXhDMFpXV2hvQTVpeC1rN1JZS0xVNTBQTjVhWWlPa1RhRHZuMGcxTm56d2ZNVXc?oc=5",
+    "theme": "Regulatory",
+    "summary": "Economist Tyler Cowen argues the U.S. is approaching a critical AI policy inflection point where overly restrictive regulation could undermine American competitiveness. The piece is relevant for executives tracking how the regulatory pendulum may swing in 2027 and its impact on AI investment and deployment decisions."
+  }
+]

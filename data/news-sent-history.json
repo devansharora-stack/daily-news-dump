@@ -1,106 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://an.dywa.ng/ecc.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUDd0aTRROHBmdlZZMEdNa0pLYnlYeENNZEtwYnVhejFObkVYSzlFeXpqZjFpMERjTHJNUUl4M0NzQmNFUGFKSzFhMjZEUkREWnJXRG1BR1FvVEF6aVgwWF9hLWFncUlaYmo4cjR2cWdFc2EtTE54SWpJRmFvOENUa3VBYXRhVWZTM1FlaGk3X2theHVwd0ZpdTV0M18",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPWVhDTzBnUWF6ZWtJOVE4Sk9zTmZXMVpFeHFmbnFYbFd3cFZCQURKTlhRRW4xcmdrWXZqQS1FckoxUFV4Z0oxMlV4NmNMa0lGWmtqWVRSbFYxR1dSbk1Iemd1WkF6NllOQkxFcFVGVnA2T3pieS1IWS10Z2lWX1pmWVBUUVZXaXZLaXI1Z2U3VUIzMFo5aXJDd0xvb1F2Nnc1Rk1UdlhTYUYwNGYwa19vWFcyNHF0U29XTVQ0WlFjWUNRX29Fa2c5cC1XTThaSDJJUVM0",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUEJqRk1ycm4zMnhfdXhWSlo3bzByZ0ZNRzBzSFpuQWFMTFRWVGJ5LUV3ZFVodExRZmlydXctVWRTVDY5QTRYNHVDRVFFQnMxdUYtUGZ0NWphYV84Z2FyVHRZZTR5N2Z5RGFrTjFYcHFnYVdQUjFySWdPN1ZiRXJiOEZQbDNBN0xfcDJqRHRqNzYzVDZKUTBjdHc3RThuQlhmbkRKSGJvR2VHRnc5TzVidGM0bVV5cmRTODFrMGRLcTZOTk5r",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX0lCM2JubHdOU2J0WkJDNk5nUEQ2YmlkLWNjbU4wd3ZwVFV6YXM4RXZEVC0xRFlsN0dlWUlqUFdHSGlFeEJ1MEI5aVNOdWhDc1h3Z3ZXRGFDTU1jc0ptSFkwbUhDWTJQRDhFVkpGN09OTzducjBXa2dCX3FyOEhvc0MtZy0teWxkZVFWd1J6ZHJyZ1JTN1ZQbHU3U1RvQkJJUmNj",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-      "date": "2026-12-06"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ",
-      "date": "2026-12-06"
-    },
-    {
       "key": "https://hbr.org/topic/subject/technology-and-analytics",
       "date": "2026-12-07"
     },
@@ -1467,6 +1367,110 @@
     {
       "key": "https://arxiv.org/abs/2612.28144",
       "date": "2026-12-19"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUnRnWkxfdHVWbGNQcF9BMVY1dEtIYVk0MkNyOWRfTG5XMjhiWDdjWGgwNXdZbHBtT2F4TWlQX3FzTVVpWGJ2ekFmcTBEZ0YteGFmcUo1SDlUaFN5d0VZZVdTWmhJS0NqNjlDVEIwbVZSckNYTnRybUxEQmloN1JMYkFR0gGHAUFVX3lxTE9vdWo4OWZDOXRVNU9acTVQeHVMUUw2ZnUtc3cyYlNibXp6amhTQ3p3MjdNeWwwTmZIOV9qamxhNFdkajRrV1REWmVvUm9YaXhxeVBuYm91MHlsYmZDSFdTWnp4aFFmNXJqeEhHVnhjdzRBYnhEM1lYQVVzU2Z6a2xZXzJDTHRDNA",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSUN5NHlKdlFhT3RaeDFhbFp0MXpBOXo4ZEF6ZUh6NjVTYzUybkt3ZTY5aDljc085eUE0M2d1em8yUnlqWTgyYjFFSWYyQW96MHNHZlVlQ1RsUWc2cHZHcFFOeHVFbzhMTXVrcDZmNE9VZ3RZLUU0cnJ0elRTWjVEN0ZwZWd4UTdxWHhTS1RTa1RSNnlIQlZzdjl1ZXJpVHp2R0xGNUN3S2tYSW5wbTRHN2h4MUxBbjZseXZhNGlmLXJxUTB1OGhzNkFn",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUk9sZXg4MlVfNGxRX0F2QWE0ZXRZMEt2QVlrd3U1eUh1NHA0X2RxNTg0M0Z6SjQ1MWhrakdlS2JMYV9qdDUzOWVSWl9hMXQ5RmxJaXR3WTAtaV9KeWtFZGh1MmpjdXM3MGxEbHVveFBZbmZGZkpZeUcwbXFnWElhZDRvMHZ5MU1xY1hRRA",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWdmT3RDY2dZaFVoQ2pBSEVEVzZfeEFCUFdPczQwTFRtM214Mkl4NC1PRVY1dF8xWmRNZ294eGZMcEZOWEZfSHRPN2IwRDdHRXZmLURGQXBsVFlVb0dtSVBjZEVoaDJ0b21FMThIU0Y3ZTdaYWlTNWxGczZWZllLdnZsTy13d3dJS2dPaWlvbC1rMzBOWDUwQkRRVzRyczRrVFk4R0prMU5BYl9TVktGalFyX3gzWHdtVm5IajctZ0VaSUg1YUF6UTBrdzdURDNWMjlpdnBfVVU",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://hai.stanford.edu/news/what-will-happen-in-ai-in-2027-eight-predictions-from-stanford-hai-experts",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://hai.stanford.edu/news/most-americans-who-use-ai-chatbots-say-theyre-benefiting",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://hai.stanford.edu/news/ai-and-cybersecurity-five-questions-policymakers-must-grapple-with",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbjdRWWJzSEM1TTg5RktBZWtjTlUxX1RNXzBIRjVsOTlYdzlySXhQSV9VMEtnTllzX3M4c2VyLXJzRmc1c19ZVjJwYzAzNHRhbmkyQ3otM3o5akVBSjluNWNJM0k4TGp5c2IwTUFXUTYybFdFZG9obExJSEJpOEtTM3doX3hRd0M0cDU3YmJwdXlVNWM",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQY2xveWJkVHFfSjVqd2QwZ2xGM0FFQkx2VTNBOGU5U1BFUVBjLV9PMXpfNDVrVHBKYXJETmtwdHZIUExxdU1HQ1R3SnNnbm1ZRjZBRWhGb0M4eFJmWDlPblA0eXYyZU9hU2MyLVF3R1A5SjV4OXpHaElwR0kzc09DRVg5dkRsb01nbHFpQ3JYY1ZEMFNtd1g3a2Y3UDZmWW5yU0M3LS05c3QyVUhVX29XZHdWazFsUjN0QVhYNm1PbURCaThwMzAyeGVNd055RWdFc1BCbnJVMnNOZHdHbHUyTkhmWUxBMkNL",
+      "date": "2026-12-20"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFhxSDlMeS1EbVk4R0ZFMk5qb3hvUEdGNHU2X2czd09nMm05Ynk1dGhrN1JzdXZEdV9BRFBEUUNxeFNxLWN0X19rMVZ5MFdDaXBhV04tTFAxT19IUXFSeWdERzhlS0VHNzd3b2xpd3c0OXhDMFpXV2hvQTVpeC1rN1JZS0xVNTBQTjVhWWlPa1RhRHZuMGcxTm56d2ZNVXc",
+      "date": "2026-12-20"
     }
   ]
 }
