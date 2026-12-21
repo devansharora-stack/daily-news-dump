@@ -1,118 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://hbr.org/topic/subject/technology-and-analytics",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://hbr.org/topic/subject/strategy",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMlpOakxUM2ExU1dGS0tqcGZ0MzcwX1E4MjN3SnJGZFhfSG9vcFMxaERlcFk3Q3o4a3FYZ1FFQnI3c3B4bjdXRXJ6aEs5NjF2N2xjZC1HMlhXNmtrQXpMSVl1YzFyYzJ0Ukc2RUpISGFPelJpbEpSX1ZRSlo2SXU2UzllaFZFQVlEWGtxX081UmdhS3ZrSF9mT05sbjdsNnFNVTNXWVJoRnZxWkxNOWhUcDNSUVFmdWtjWm5oLVZFZUFDTFZLZTc2WGZfUlQzQzVKdWoyNjBpVUUxbW5mRUcwRl9R",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVzJsVktVdmN5SDdUbEphczJ4ci0xWTVpQmZHRnl2U3hYaXRlSUppNC13WlctN09XUGpUamt5OER0Vm1TOTJ1cmRGX1JyMU1fOFYzdlJCcktQd2l0ZlRQdFE5STVybkNNNmlmblRyLUFLWTAwWUpqYW1tdzUzNXZwdDF0eTRtS3ZHMktDeg",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOai1aT3dCZjBIWVdWY1NaVGNmS3M4TXZ4VnkzMlIwLWRzdVpCVTM0dTUtYXl2bU52dnhsbUxsX295TGc5ZkVlU3Rnb3lDdVlRemI1cExZTkUtbm8",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sRmttSnNBSWxIY0hRM0ZTbG01WW8wOVpVbzNOdGE1OE9Id1ZZMzRlcTZLMWl1R0c3YWVNN0xqQXdfZG1lc3JieGhlM2V5dWFCVHBkRzdpQ0U5eWhXb1htU0RDb3YtTG9Cd2xnRmNzTFM",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkV1c1VLQlA4clZ6dkVIYmt5bkZhUWx4YUNYQXhweTNOWnRZaVpJTl9kZTE1ZHdBYzFJRl90TXdBajdPOF84MklIMXVrdW1ZLW4yb2xVRWNUN2VDbkxiSzRTdEEyWHA5U0phVHphaE51Z0g2TDJULW5pV2R1enJ1VE1VMWJRb3NvdTg2cFJDZm4",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFVVdSVU11VDJiazFSOG9rdmQ2YWdQYUxQaE0yS1NObC1rdVVsWVdQbnFrNTFQcDgwSnpKcEVrSGlmbTMyM1VDZHBSOTl0Vm9SRVpMUmc3QVFadjNMQkNTUVlYZWZlR1k",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX2xGdG5TdkZHUGRIdU5EOU15MDJrOGRXV2JnaWNXRWR6TWVraDRqMF9KWE93R3llNVZteURJM1ZGMzVJSlROZ0ZQc3VveFdTeU9DZWpTTXlGNUg5T0wzTzBvXzZ2Wi11X193LTV3NksteHRKd2xHQjFCOXhQcjRlTFJJNWphc3RsRFF5LXRoNVNRRjZYNDVkZmN6M1ZkTnJFZWFuNHdZWVY3SlNHcDRxU2o5bV9Lb2NZaGF5RExTZHdaTHQxOVRQQnoySEJUU2hZOFhHLWRaelZIcVRUeThGSg",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc0haSm5aQ2Z4eWFxemJnbm43R0ptazgybzFFdHYwUGFPWGN6dFNsQjhTNFZsalFJSTM0SjhncDZsUEtZRHViY2VYNWtKamE4ZnA4YjNwbkhSQTRVbFlpeTJ3VkVpTnlBYTI4WDlqcmZTWEJFSHNGQWprRDFUTlYyaXk1aVlWb1ZuZTh3ekV0TFVXYlNsS0w1MjVoU3pQaUpnOEZCTTZ5S1Q2VzFScGpzQkF3TFhuaGlVVWtvcXM4UTlmRFc0TVFEZDNieEdKSXliLXpjTkpOdHlBSHhqbjhrLUs1dUhFVGlNYzE5YUoyLWd4d9IB9wFBVV95cUxNeWRHbnA1dmJobFV2N0Z5aTgtMXhibTVfQlJpdjliV0ZqZjdHUmhHd3FSWEFrbDhFNmQ0b1BDQ055UmZkckE0MzFlbmhoNDYyaUJFelRkVHB5bWFHbEp4R09qWUVETzZiNnZsc3hMWENVVXJRRnFTWnFqT1JsdVZRMENvcTdXcDFHanE4ZEUtYkpFVDQ0RnhfRm9sQmV0VmRfOXd4NTRVY2JteGdENlRHT2hVVWtLd3g0WF8wT0RTS0dxX2w3MVVjYkVhTTBCSktnZkVkakJ1ZXNja05YcmktWUV1ZlNQM25IVTRwWDBYTDFpYjJucUN3",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/tracking-ais-real-time-footprint-on-the-labor-market",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQU1RsQmdCTVcxSk00QkdHRkRQWmVaWFQ1N25yM1ZLNC1YQk95VTFJZXB3cV9XdGpYZXhybDZBSGlROXJIOXZiSTlab1NOVXEyMlpJNUllVFpwTHBlYU02Y0VYNno2OU44aTlCSk1tMXpXcFlFSV9KX1dtUmZQUklCMUpFMkdjVzFiV3VXR1dOMEFqaGh0QU5tdVpIajI0dlkzajdlN0pSRGJZeW5aTG1JRFExa2hZS0k0VkZFS3Y0bl84WW5KQzVXZ2V5OFRvaGJicWlBQ29BTDZ3d2xJQU1pNzBvbWZmbVVuYm82NFgzc9IB9AFBVV95cUxPaVJobU1LMXQtY1hBRloyTlQxdTVrQXVPNlJ4amNCMnhxdXdycVhSNUY0UkpKbVRETF80d25tVzg5ZjdjU3JyOFRyX3h5bTQ3U1hCampmV2JTOVRyT3dYZjJrWDBUT2FmbW5Yam5XU1NrODE0V0djOG5PUzF6bDc1cWhoSlBVTl9jdU55N2lObzNZaHVzV1YxZHpMRExiTG5JSHltMWJ3NjNLWkRTRzBPTEhINVcyNlJVQW8tbXFYRFYxbFlvSXpNc0ZULWlnaVY2a2JKRUpqajlzTENqTWFPUEVwOVM3MzFhY2R5bXhvN1lYc0pJ",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5HQmpleV9NYk1xOHVjbmsxdkpDZkNhUXM5dzFaUlVaWGtXcVhuUHY0SmhSTmRaSk5rTWZ3ZGo3SkR6NUtGVTFNMkZpeUtDSWZMcVZDN3FQcW14dHczcXFvLUdBV2RJR3BnQm1uRm4wU3lyWFJaMnc",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/ai-might-be-flooding-state-court-houses-but-proving-it-is-another-matter",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX2hWTTkxOGpSMGhYQVctVTZ0cEg2SXV0VmJBQ1BVNkloVHhnRU1VYmdKMUE3ZVk4Y2I4MTNFUnY1NlB2RVMzeThPWTNfTU1SYnU5aFVpMVVPTWZYbEVIMlFFbzJNa1h3WVBoeC02dl9qLXdFQWZIQ2hmQVpmR2RhS0VUaGFnODFqbm9kWjZlMHFESHIxNDlqTmZZTFE1WFUya1g2aWVDYWFJbER1a2pldmFMcVZ1SWxBNVBXWThOd0FtNUlCM0JWd3ZHaXFZSHVfZTVsc1F2YUZacVk",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU2FnWHpIU0wtYlVLbUQyTUdBdzJXRktsTGZpUTktdVpjM3NISVZCTUplSGIzNUc3dng3b25XNVQwamFHelJ1dFE1aXNWS0tqdFc4RGE3b3dFQV9WTUNzLU9DcEx4ZVhsMTYxY0dzaWJIclhTZ3lMeldDQ2tGSFF3X1labzk4RXNWdGZWUXRZRnR1a25weU85QVllb3hIUlFhVmhiWjY5TXc",
-      "date": "2026-12-07"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/the-world-has-changed-insights-from-the-new-ai100-report",
-      "date": "2026-12-07"
-    },
-    {
       "key": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
       "date": "2026-12-08"
     },
@@ -1471,6 +1359,102 @@
     {
       "key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFhxSDlMeS1EbVk4R0ZFMk5qb3hvUEdGNHU2X2czd09nMm05Ynk1dGhrN1JzdXZEdV9BRFBEUUNxeFNxLWN0X19rMVZ5MFdDaXBhV04tTFAxT19IUXFSeWdERzhlS0VHNzd3b2xpd3c0OXhDMFpXV2hvQTVpeC1rN1JZS0xVNTBQTjVhWWlPa1RhRHZuMGcxTm56d2ZNVXc",
       "date": "2026-12-20"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92ZFJwM1FnckJHR3ZoX2pHVXZoMy0wWW5ySExuckt6V09OaTdlRUE1M3VTUXo3WnhyZ0ZnRjgxRU5uclhma1ZSdDhOejBWeXBsNU5yZC12RnlqYzdlUzJwa1lLSEM1akkwZXBVOTZlR285SU9D",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWJuN05GNVhCWjh4TmNPMWZaQnJqTnZseS14UlBTdFNyN1ktbU5hdDlUNGstU1lvSnlMdDVoRHlHYmludXhmUU1FRVBjVjc1cHkzd3RVaGp1YW1ScWs2SE50a1lMWmZoT1c5SmtnTUh3c1MtUmJsSm0yVURlQlY5c3Naa3JvS3J4ZzRGX3RaVFA0ZDJoWlRkaEViSXdaaW9hakxleHFUODY",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ1cyMTduM3RMLTJ6eGVTNllFeTBqQ0toc1A5T09EREZBbmVma2JTSjY2S3FyXzhEZnItTWpVaElkS1pDVFhmYUk0cEtkeGk5a0ZnSU9uV1A1UXA4N0ItTFdVTUYwRHBuZmx3dEJTV01DR3ktS3paOHdUb3NpR0JYVm9sOXpDM0lXb1JfX2pTY09IWXd6UkxkcGtQYmtqbjgtUnk1QjBiOHQyMXl3cXFtYUVPNjNycFY4dFZhUTIwTEtOUUtxMkFLMmVQV2xVUmgwX1FXRmNqWHZUUV9mcVE",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGFydURUamlub1RvYWVPMlhtdFdtSXFsRndLNWJxTF8wMHpsYWpJeE5jSHQ1VTNSZkFVZ1BZZEctdjQ0SHJBTm1LLWFrY3owcmV5VDhfVnZ1SWZ3YmR6MWxnZGI5X1pZdFFENFJWcm1vcjh0UG5sV0cyN0p0NktUbnpnSzg5WWJxbWltaHNveTI4cEg4T1RFaGs0SGdkMnh4T1pCdEVZUTNqNmpJQ29lWXdxeW8",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CWkJ2Z2ZCSkg3a3NLcmFuZHFMUmNUWEk0bXhXUXQ3VU9hcWxDZ0xZNnI3Z0hFWDF6R1p5NEVBVVc2MzhuNmtydHM2eFdtRnl3MDZYakJDUzRiSmlRa3ZoVFc3bklmaDh0ZlVKM2syTzJvRFl6NWc",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHM0bHpaMWlRcG5DcTVSZ3JUWGRoR1hXcmVXa1BxdFRRUm1tVDJVRTFKc3U2WWNGLWFXaS1WREFxTEZiOUcwdnBwRlF2UlFUaHZLaUZseDFYUHBEWlg2dHRKSHdSck9iRkJqZ2RSdkl4RHBoa0QycGtrT0ItVl9lVUdPZ3A0bUJveWpkU0hYLTZzOVR6OHAyNERsV0czX3d1dkJRRzZYQ3lpNHZzczZFR24tQm5PbkJiNGlVM1dUSW7SAccBQVVfeXFMT2duR2hzQ21tb0NUSzNvdHJvc1ByWUxjSFJFM3RKYmRhSTVMSXdQanJ1aFNxX1ZzSFlQZ3psaXYtOW9neWgxMS1MOGIzTjFSMVR3aFZpaUxJQkxjb0tDbUZfdTUyaVJTNnVKTEdXOEpaMG5xb1lXRTJHa1Bsbl9lQ2tEaHZITEU0ZmdVSTBpT2toazNnbDJOZnprN1ZDMHJCU21Ma295SEpnVlZQUFVRZVVPVDZSNWFXSDlua3czaU00OEc3RV9XWQ",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT0xBZTd3QUVMYnhyMVZkWHFhNlBRZGhnRkdKTk9QZVlqOGJmMFBIeTBYREdjMWpQSlZOemRKbWJrQlJYb0xwTGpBSFdCeVp4emxacV9Vd1pkT3FQMEpkNTVscGhWVl80UFZ1T0JVNVJNNXgxaWZRcEI1bk1XR0k2b1ZxZjBDZEJUTzV3ZkRjV19HamZ2UlNUSnp5d1pYWmZkTGdpaUR6a2dYWVEzbEdyYUFVYWtzNFZ1VDNHREJ0RV9rQmowSVNUUldtYW82UF94ak00QU9n0gHbAUFVX3lxTFA2aUpzX01CVnkxbUpHQ2RDa2x1NTZYdXYwT3p5bm15d2d0bHh2cXRDWjBxTkU0bXBxSW5Ta3daa1o0T0VnNDFTaGxMekEzYnJWVFA3UU5hME1JdlZzbVg2UVFDQ3lpMENCMTYzQmdvZW9wbHZySnhsbkpsOUhoSGR0Q1NteURIOG5MaEJoU0pwdFljcDVaOUlnOEZVNjRmQU4zVTlnbG9xQ3ZXUFVFYmFheUFSeTFlU1AxY2d6Q2paaXlsQmxIWU02RnVweDJXQjd5RjdfVDBVc2VCTQ",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUnRjUC1HNFAteHdKT3ZRcENKN1JHOHhGNG9acjh6ZDNmN184MF9Pb3pETVR6MjFVQ0tYZUJCSW56cDEwQXFoNlYxN292aE9WVFJYTUpWa1N3SHd6RkkwWlVheWNjTC1hQm5MSXRaaHhxUXlNQlBycHFUVTBrNDRieWJtM2YyZ0lvTVAxNVRjdTgxSjhkMlhvMmlEdHdGdWhJV2U3bWVlbVljOTgyU1BMR3k0Vlo2ZXlKVndzRmlld0taZU1peTNXZkdWMDlvcnM",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNODBvZ2JZYW1ONUI2NmNmUjNoZ3VvX0k0TTlfUkRBTTVNRnQwb1dteFNaYWo0dkRZUkJEV3ltd0htSkstRW5rdlNUUTRERVFQSmRBeFlrdm1RVHVyOEttenBIR3MwQl9ONTlKZVM2dFBsQTJsMUdkbGlFcHoxaUtCLVQ2UzNDdGRV",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmtTS21xS2JlWU9JSTVjc3FqNWE0c1NMdWtNN2xoLW1wYnBFNFFkVE81WUxoUTFZVVlieGw0WVRBZEtHVG96UjN4S1Uxa0FMMWVMMklFeklLWlJya2hmUk94dld1djMzLU9LaEtHOGt6Snd4Ul9VMmVmQjhGQjRQQVhYc3IxOXNpOU5UbmNYeXh4MUtQWnpwTHdfT2V3WDI4Rmc",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lSWt3c1Rsc0FNMVRXMURrVjRYRjJCTEg4Tm5kb05yX01JSDlWY3BTaTB2ZHZaa2RoNFhwZWdDUFVzNmlWOEhEOFd6MUhVaTQ1eDVtWVhtZDNjVzQ",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYW9IUE12NUtzNmFYbmpBSGZMdFRGU0M4cUt2aXFkTDRUQVdoWm05ejhVVWxkZlp0cHl6aE9tb05fZkhRSHc1cUE1Y2k2cXlFWWZnWHUyVTVsTERkTTgyeDBzUFpYWE4zX2c2Um42ZURLaHBvdzZfR0Y4VW45SHQ2dVUwU1BvSWFSVndYNG1ybXFzZw",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOW1hVXlUb0VLQXJwMGJTLTRWMzBaUXBTQl84Wk5kQ2cyUVE0R2pHNjNiRzhkLV9SRDNXVTA5WkpObVJhbDRraHNSNHZTUkViUzVoTEhkM0RZeDFwUHA3dUlxcVRLa29rWWptUVdDN2JXZGpzNzZwRVdlY0ZvRFJMMGhEbC0zMXc2MlBGNFZ4WkExaTdGQ0NXTHRsczdLMEZsUVBIUERsbGVINFI5VlRPR2U0UzljMnlvUGxBTmNJd0RrN3I1bU5DMGlB",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFBPZkE0b3VSdVRoX1lUaDVDRG9HbWd5QWVXaDFXYnBKaXQ1dWxTR2V4ZXVqTFVOOU1Bd1lUY2tkU2J0ZWo0YTYwN1B4b0l3UWc4N21BZmdwZEhjclNXeDc1eVU0b3JGZUx5aHdMX2tqQmtPTUg2UEl6NVpwcnBCOV92bkE",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://hbr.org/topic/subject/business-management",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HdmxJN0hnQzJHa2ZBYW9UZmlleHg3ck1vNndFSW9ReGpFdWlmdUJsZ0NxU3FyeV9hZlkybGdnbExtaFRJQmZzM0lqUmJSZXI3SVlHSWxUMDRRQjJHVXB6V0QwdGNCUQ",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPekZxS240d1UwZEpmQURySzM1WXZtX2xfTkw5S1NKdWptYTI0N3k1N2VwbmpXZW05SXlYSGhWX1lXcFVUalpKVHRMcllJSlFhd1phZ2NvVmUyZGtJcHNxUkw0elQ2RmctUV9hWjBZMzBSVFlUMUhLWTZmSnh1Y295ZTlsOExncUFlNTZWckRmTVdmYnhWd3o0",
+      "date": "2026-12-21"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaEtUMU1HOTh1dU52ZXptZmZDTEVnUHVkTVJFS3REWjdJVlQ5MFhrU29Od1piY3hnRFp4aDlrUVVvSVY0UThsUlRid0VwaXFGRWpHSHBCU1N1enZSN1pXNU81N25NRnR6T21BdVItNzFvazZvU3BZNWVlc1U2QzlLQVBKazRqbWthOHV6ckg5WWxWZG1BLTc4SGd2ODg3UVdNWmE4YlN0X1B1b3F2Z1ZfZTVHQkpYQUxjcE1jcDhxRkRCUE8waDVHWnlHZUg2VzlHYWo2eGpKUnBlcEJkZFRrNVVfaGFrdTJvN3hB0gHwAUFVX3lxTFBOTFNEZ2tCc25zeW9MRmdaa0tnb0p2ZDhXOGxaTzUxVzBQX3p0RFZLU1hZWkpxWEtsSkJBUG5XSDVWY1BBb3VpT1F0aTZrVC1MMHZXdFlkU2ZuUmJ4NVhCV2VsMldkQVRhTmk0OWUxeHNCc1hJUzlCbDF6VzNCOU5KTVpaMUwtR2hVa2F4eER4NkpJS3F3WngxSjRUcXZqVTBWTXh4TEFVQl9MQU1veDhvRHZiY25JMG5HczJYbEFSSUFtWDVKV2VBdXBNTnl3d3ZmS1N1SVo5STJqNGc1V3c5Y1dEVXE3RmdZWUs1bGxhWA",
+      "date": "2026-12-21"
     }
   ]
 }
