@@ -1,106 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.07614",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06883",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06991",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06945",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06496",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06667",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.07500",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06555",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06816",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.07271",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.07771",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.07331",
-      "date": "2026-12-08"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.06867",
-      "date": "2026-12-08"
-    },
-    {
       "key": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
       "date": "2026-12-09"
     },
@@ -1455,6 +1355,110 @@
     {
       "key": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaEtUMU1HOTh1dU52ZXptZmZDTEVnUHVkTVJFS3REWjdJVlQ5MFhrU29Od1piY3hnRFp4aDlrUVVvSVY0UThsUlRid0VwaXFGRWpHSHBCU1N1enZSN1pXNU81N25NRnR6T21BdVItNzFvazZvU3BZNWVlc1U2QzlLQVBKazRqbWthOHV6ckg5WWxWZG1BLTc4SGd2ODg3UVdNWmE4YlN0X1B1b3F2Z1ZfZTVHQkpYQUxjcE1jcDhxRkRCUE8waDVHWnlHZUg2VzlHYWo2eGpKUnBlcEJkZFRrNVVfaGFrdTJvN3hB0gHwAUFVX3lxTFBOTFNEZ2tCc25zeW9MRmdaa0tnb0p2ZDhXOGxaTzUxVzBQX3p0RFZLU1hZWkpxWEtsSkJBUG5XSDVWY1BBb3VpT1F0aTZrVC1MMHZXdFlkU2ZuUmJ4NVhCV2VsMldkQVRhTmk0OWUxeHNCc1hJUzlCbDF6VzNCOU5KTVpaMUwtR2hVa2F4eER4NkpJS3F3WngxSjRUcXZqVTBWTXh4TEFVQl9MQU1veDhvRHZiY25JMG5HczJYbEFSSUFtWDVKV2VBdXBNTnl3d3ZmS1N1SVo5STJqNGc1V3c5Y1dEVXE3RmdZWUs1bGxhWA",
       "date": "2026-12-21"
+    },
+    {
+      "key": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://openai.com/index/voyager",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.30628",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.29645",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.29776",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.29821",
+      "date": "2026-12-22"
+    },
+    {
+      "key": "https://openai.com/index/next-generation-game-development",
+      "date": "2026-12-22"
     }
   ]
 }
