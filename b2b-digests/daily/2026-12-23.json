@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-23",
+  "type": "resource",
+  "topic": "AI Visibility and Search Measurement",
+  "dayLabel": "Day 3 of 3",
+  "headline": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+  "source": "Search Engine Journal",
+  "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+  "keyNotes": [
+    "Even though Google Cloud suggests websites create simpler versions of their pages (called Markdown) for AI programs to read, a Google Search expert named John Mueller called this a \"stupid idea\" for most sites, and Google's own AI features don't use these special formats.",
+    "Many AI programs that look at websites have trouble understanding complex pages that use a lot of interactive code (like JavaScript), so providing a simpler version of your page (called Markdown) can help them easily find important details like tables, prices, and product specifications.",
+    "Providing these simpler Markdown pages can make it cheaper for websites to handle traffic from AI programs, because a product page that is normally 150 KB in size can shrink to just 2 KB in Markdown before it's even compressed.",
+    "Websites are also encouraged to create a special file called `llms.txt`, which acts like a map for AI programs to find content, similar to how a `sitemap.xml` file helps regular search engines find pages on a website."
+  ],
+  "question": "The article shows that even within the same big company (Google), there can be different opinions on how to prepare websites for AI programs. If you were responsible for your company's online presence, how would you decide whether to invest time and resources into new technologies like Markdown and `llms.txt` when experts disagree on their current usefulness and your main search engine (Google Search) doesn't even use them?"
+}
