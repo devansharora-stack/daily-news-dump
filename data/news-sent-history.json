@@ -1,114 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.wired.com/story/openai-power-users-water-and-energy-use",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.12108",
-      "date": "2026-12-10"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.12320",
-      "date": "2026-12-10"
-    },
-    {
       "key": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
       "date": "2026-12-11"
     },
@@ -1459,6 +1351,110 @@
     {
       "key": "https://arxiv.org/abs/2612.31967",
       "date": "2026-12-23"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.35728",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.36177",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.36344",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.35873",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.36358",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.35957",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.35713",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.35591",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.35709",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.35695",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning",
+      "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "date": "2026-12-24"
     }
   ]
 }
