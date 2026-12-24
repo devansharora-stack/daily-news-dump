@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-24",
+  "type": "recap-and-resource",
+  "recapTopic": "AI Visibility and Search Measurement",
+  "recap": {
+    "intro": "Hey everyone! This week, we dove into how people find stuff online, especially with AI getting so big, and how we measure if our content is actually being seen.",
+    "bullets": [
+      "First, we saw that even though some folks worry online search is dying because of AI, it's actually still super powerful! For example, news websites saw a huge boost in November, with daily visits from search engines jumping by 19.5%. We learned that even if your overall visibility in Google goes down, like NBC News experienced, you can still attract tons of people by creating specific, timely content, like their dedicated 'hub' for the midterms, which helped them almost double their daily visitors and gain 1,506 top search rankings. Plus, those visitors weren't just clicking and leaving; they were really engaged, spending 66% more pages per visit and staying 137% longer!",
+      "Building on that, we then learned that trying to measure how often your business shows up in AI answers is actually super confusing! It turns out that different AI tools like Google, Bing, and ChatGPT all measure this in completely different ways, so it's hard to get one clear picture of how you're doing. Plus, Google's reports only keep data for 16 months, so you have to save it yourself if you want to track your performance over a longer time. And here's the kicker: about three out of four times an AI mentions a business, it doesn't even include a link to that business's website, which means your own website's visitor reports won't show you these important mentions!",
+      "Finally, the big picture is that even though measuring AI visibility is a mess, there are things we can do to make our content more AI-friendly. We saw that many AI programs have trouble understanding complex web pages with lots of interactive code. So, Google Cloud suggests creating simpler versions of your pages, called Markdown, which can help AI easily find important details like prices or product specs – imagine a 150 KB product page shrinking to just 2 KB! They also recommend creating a special file called `llms.txt`, which acts like a map for AI programs, just like a sitemap helps regular search engines. Though, a Google Search expert, John Mueller, even called the Markdown idea 'stupid' for most sites, it shows we're still figuring out the best way to get our stuff seen by AI!"
+    ]
+  },
+  "recapResources": [
+    {
+      "headline": "US State Of Publishing (Nov. 2026) – Search Isn’t Dead Yet",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/"
+    },
+    {
+      "headline": "3 AI Visibility Reports Measure 3 Different Things – None Show What Users Asked via @sejournal, @TaylorDanRW",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/"
+    },
+    {
+      "headline": "Google Cloud Tells Sites To Publish Markdown & llms.txt For AI Bots via @sejournal, @MattGSouthern",
+      "source": "Search Engine Journal",
+      "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/"
+    }
+  ],
+  "topic": "B2B Content Marketing and Social Media Strategy",
+  "dayLabel": "Day 1 of 3 — Intro",
+  "headline": "Social Media Content",
+  "source": "Content Marketing Institute",
+  "url": "https://contentmarketinginstitute.com/content-creation-distribution/social-media-content",
+  "keyNotes": [
+    "It turns out that for businesses selling to other businesses (B2B), playing it \"safe\" on social media might actually be a bad idea, especially on platforms like TikTok and LinkedIn.",
+    "Using video is a powerful way for businesses to connect with others; for example, one person on LinkedIn taught herself video and gained over 45,000 followers.",
+    "Even employees can help create content for a brand, which means businesses can \"go inside the employee ranks\" to grow what they share online.",
+    "Social media isn't just about having a profile anymore; businesses need to do more than just be present to truly succeed.",
+    "You don't always need a huge budget to get good results in marketing; there are \"19 low-investment marketing tactics\" that can still be very effective."
+  ],
+  "question": "The article suggests that businesses selling to other businesses (B2B) shouldn't \"play safe\" on social media and that being \"less robotic\" can lead to more engagement on platforms like LinkedIn. If your own work or business relies on connecting with others, how might being more authentic or even a little \"unsafe\" in your communication change the way people perceive you or your organization?"
+}
