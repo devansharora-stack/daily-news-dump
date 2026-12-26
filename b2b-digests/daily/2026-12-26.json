@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-26",
+  "type": "resource",
+  "topic": "B2B Content Marketing and Social Media Strategy",
+  "dayLabel": "Day 3 of 3",
+  "headline": "AI Is Destroying Your Budget — Now What?",
+  "source": "Forrester Blog",
+  "url": "https://www.forrester.com/blogs/ai-is-destroying-your-budget-now-what/",
+  "keyNotes": [
+    "AI spending is quickly getting out of control because it's hard to see exactly where the money is going, and often no one person or team is clearly responsible for managing it.",
+    "The article explains there are three main ways companies spend money on AI: 'Workforce AI' (like licenses for employees), 'Embedded AI' (hidden inside software you already use), and 'Custom AI' (building your own AI tools).",
+    "Managing each type of AI spending requires a different approach; for example, 'Embedded AI' is the hardest to manage because its costs are hidden within other software licenses and usage fees.",
+    "To effectively manage AI costs, it's crucial to have clear ownership, directly link the AI spending to its actual business value, and continuously oversee it, rather than just making a one-time purchase.",
+    "A major challenge is that different teams, like engineers and business leaders, often use the same words when talking about AI but mean different things, making it difficult to have clear conversations about costs."
+  ],
+  "question": "The article highlights that 'Embedded AI' is the hardest type of AI spending to manage because its costs are hidden within existing software. How might you start to uncover and understand these 'hidden' costs in your own work or organization, even if you're not directly in charge of technology budgets?"
+}
