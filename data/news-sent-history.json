@@ -1,426 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://openai.com/index/investing-in-san-francisco-housing",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.wired.com/story/flora-ai-ivy-agent",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.14811",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.14846",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.14658",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms",
-      "date": "2026-12-11"
-    },
-    {
-      "key": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://twitter.com/superalesha/status/2130956967006908910",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://www.anthropic.com/news/risk-report-updates",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16607",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16786",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.15908",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://whyileftgoogle.ai",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://institute.anthropic.com/your-thoughts-on-ai",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.15599",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://openface.co",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.15820",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://github.com/BaaRai/ARTEX",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.15861",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16477",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping",
-      "date": "2026-12-12"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.17139",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16953",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.17230",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.17152",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.17333",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16993",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16914",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16865",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16401",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.17197",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.15535",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.16238",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.17241",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.17026",
-      "date": "2026-12-13"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVRGQ0tWR2ZSOUZXLW9sM3hIWW5HUnFKaXhYSzBKUGtMUTJxTDZxLXJ6cEl1UmhZMDFsTzd3YldtdlZDYlh4YkFaNE9yS1QyTENiRHVBYVY1Y1RZRVpwRUtDbEVVeEYyMUNBY2NEMFlKTHIzS3Q2SjUzOFhnVHlZQURGV2xGUXZxejQ4WUJEYzFKY0pO",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHVKc0NiaHJJdzhBSGNiVnB0TDZrbVJNeVBUZTlIdGNHN05qUVdidEhpNFg4T3VDcnN5VUQ3a2FDdnVUc3ZPbmE5WmFaSjhTdTJ6ZnFEOHZSMHJXbUk0R0RqNkdSOXdPUkJHNFJPdWZ1LUsyUDdlMmVFYmhuOGd6U0xQUFFWNDBiTFRjQ3k1WnRzX3g3UW1KWUJVNWNMaU1TZl9BUjh5VUMwYkFNUE92MTV2Yw",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xV3B6YWdZNFBKbThUTUFNMHVPcy16MC0zcjliUmZCWXdqLW1KSldNREE0SkRIcHBNaFliM2llT202MXMzQ2RqZnQydS00a3ZwMkxnX1NaZGRxY0c3VDNBNlBpVkt6bzQ",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrY1VCSTBVVmxtcFlEYzZuT3JLT3JDajFadHBqcnBOMmRqZmhSZGQ1TmdFdGZtODVKOEtSVUxRcGFSbXl0NFlvemRJNXFPN0dVdkM4Z2pZREo3ams",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jRVFwZE1WSWMzVTlZdmNNUjJtNDc0QUIwWFVsaTdKbGhFcVVXTnhQekFUZWFiNVpZS2wxSG9GUFlCU0N1Mml0bi1pWEs0aUYyaEo4",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jS3FERTV3dTBjZ2NEYWJYdFlpM2Vld0VDNGpQT3BqdWhhS1M3NkxJNXlZcUFGMUFGR0MwZW1WTU1VdjVSNno3SGpmY0xMMkpoaVFOeVlqOV83TU5GdURtVkJyT1dMVVU",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WVnl2YnlsUUtDYlEwWlA5Nk9SUHZJaEtMMEswVFdtVXQwVlEwQXVBMk90Zm9TQjRFUXlOVmRkRllleHEycTJ5VjlPSHNMQ0FmSFZXLThJQkE0aW5KekRvQUs0bHZGcEFwQWVwdA",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGtDUEZGOGx5YUhDUm1YVVdLQ2JpV3ZOTEZkRGpZeVF2UDlKTjcwa2tfWERfcFZYbk1ySW1fZmRoTjdZWUpkYng3MEJsY1ZUUzFpZW41NFdTa1p6N1F4QVduX0NfTmp1TDlkdVdTbjFRRjUyNUg2dGtPVU5HM3YwNEZSeUs2aE5UbHhXckk5VERlQUdBRTcw",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOemFMalpPQUJzcE1BdWxzRU1CMVNZT01qbDlxcDdSQ1VocnozNkJaNm5kZVZJV2g2WFJFejFVaDJXaGtQQ2tyV2EyUllFSUc3NS1RT2JIQzFMUnNPSFFoYUdxOHZUTEMwZEN3OUlRaC1lRVpLMS1TSVBMLUxOWjRmcmxYUXZsNU42R240RkU1NVpnM0w0X2o0eWRGLVpzTDljNC05ZU5YLWJMa29nVGxZNHNGMG5vVkRoOWVodk5ZQnl4cnBNQzFYVDRn0gHPAUFVX3lxTE92dXRYZFI1RzE5b2xFWHpxOWg5dWNFLUlTUXB0SzVpU29CU3BsN1lSaG9TQjh6eWUtaDloai1fNGZSUXAyQkt4SGRzeUNLU0ZSckIwZS0yUHY5dTdkcFF2VE9wZEF6LTNVWlpPUS1jdlNqRVA0aDV4Vmo3Z0pVZEdFLTk3Wm1aUjZTNkJpQWJKUzY2MkRMYUQwVzdvQURMMEZRRS1YbFFQSWhJMzhqbW9yQkJ6TW82eTJOdFpCTDFHSWgxVkNxYTZySUVpZFl6bw",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM3ZVRjJiLXJUQm9vb0gyV0FEcVVteWNrRTZ2RWJqR1dNSjAyMXFIR2RGLVJSeW5aUDJxU1VKZHE0cUpfZFA0Y1Ffd25fbi14UEx0N0NteENaVlJoU0Q2b1Uza0h5SkdmNEVtVThhZmJhb3FqelVTN3UyRktQWlJRTlNNREtEQUtqUklQM0c1enE4Q0dU",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTFhiVUFnTGc5Y1g0YTBvVTBoUUFJWmZNbHljWnE2cDFSMHNsN2ZkUWxISTVsYk5tdUJ6Uzl0UEVCOEFWYVhSYjZESWRJRlZNUzBHaW1RaHBlT3p0ZFlxanpFTFMxY21XLUZtLWN3NTlXanZicWhnV29HQm9BTnFYRWQ1ZXM0eTh6OERNZ1pNWFQzY2xCU0V4d21kUUhjRUxQV2dxXzc0STZPMjhwR3c",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBCOUxLbVFwTlEzMU9GRlFMalAwd2syWXI4aUZfdTBHU1NhREVPSDhLSlkzakNCekhSQXd3",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRmNxQXIzM2lvMzRzaGFwOEZyWHBzNjFxcjY4SHA4LXQ2TEt1MWxEejVzODhwcFZkVlNjNi15amVKSkJ0VzhVdTVKbFJxcVEtdmQ2MFdjWVYxM3BnZ0V0X0NNbG5UazFzbERvYnY2YzgzVHRpRElUTElNdy1yUkVrWUJSaFZ4NXBFZmJtZ0Nn",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tM1gxUmx2aV9sMHF5d3dLZ0VaRDkzSXJjRjF2YWVLdDNIeHJiQlVROHhOdVo4ZnZvdDJBWW5tVm9OSTd0eV81d3JCN2hFRm1hVmJPVDFfVUdWdC1IeW1zVXRxY1RaVzVhR0lwNDRfMHc",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3dOMGhLekJTUmQ0N2sycVhXb1F2VFQ2YUlaSFFueW9LQUJkR0Y0LUd0SFZvSTliWS1ZRnRCaEltdjdwcWlJWTVNU3N2d1JvcU90d3FMMjFZalBnOUNYMEl3NE1EVWYyTFI5QVRLd2pPS3prOVRDcEQ2U3VScGE4Mnp6SW5TazlaMnUteFdzWXZFVTNnQmliMkN6MnBFNGxWbThvdUtkSDAyZHloYVh1WDRRQQ",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmVVdnlMSVJkTW0yWkJIRjE2MUh1VGhlUlh2d2ttQmc1aUxORko2Vm95N3BaaVVEaWg2OVpFUS1PajJUeTBRaDdYWGlDYkFkSjVUMjVUUGFaVHJ3TUdDbzRWUFdJUUtoOXhBSmNNa3hQOGRmWnI3aVVUU2puZ0owdWRVZlR4Z19feUUwMQ",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjl2SFRqSUEyZGtRbDR5UFo5NWhsS2lTNE5HMlI5cG9ZOFA1SXg4QTJLOTZLb19qaUYzN3l5Z0ZTampjdnVWVnJ4cm04Ykt0ZVE0dWRNTWV6MTkwclNjTXhZcXlZZ1BIRUE3S1RMNS0wRy1JUzk4bWZCR1dUU3BBUFhVcHdyT3F5SWxvMzV1ZkRBS3BiaWowSg",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNEd0STRCdzhoNVJlQ2Q4Wm5GS2JZTFY4U0xTOGRjU1dSQUJiWlQwVF8tdnVmU0VoT3E0VDhRNXMwYWJXQjg2bHJkaTdGM2dROWdzWkRzWkVpUDJyMTR4alpQSHd3bkw3VmJ2VDAxQ3pOcXQtUG1qMkhMcFUtQTJmcmlNTQ",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DcDhFXzJQeVRlVG1Jc3Jzd3RmVEdfaGV4NnhxM2t3dlpIV25IcHNYNUJDeDBTR2l0eWluRXJDT3hoNUJFR2szMEJwZUNVRkg5czBSWHdhVnA1em5z",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVmtJdE5iN19uc2pBUXFpMmNneTR5R25QcE15SW56VjJKcHhOdWZOYUZsejdlbVVwMm0yUVlPSHpWS0ExbzRJckE4Ml9Oc3E4Vkt6ZF9Ta0F2aXNyR3lEdmowc3NEUGcxZndIVV9YZmV6WFNSVU9IVUNWWGk5NnVpSXdzOTd3ZkRkUGFaUUJDUHhVZVJPUWc",
-      "date": "2026-12-14"
-    },
-    {
-      "key": "https://hai.stanford.edu/news/who-is-responsible-when-ai-causes-harm",
-      "date": "2026-12-14"
-    },
-    {
       "key": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
       "date": "2026-12-15"
     },
@@ -1455,6 +1035,110 @@
     {
       "key": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
       "date": "2026-12-24"
+    },
+    {
+      "key": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMEFyWG1hTXhjalNkVTZ4ZWJXS29tZlZoblVJMjlhTjItd1RHMEZiU2Y2cUp6WWZva0xGSUxldjJqMmVubVpFUXdhVU9tRFB0dmI0OW9hZnpBVGx1R3NGOS1YYjFvRmZialVBOXR4M3ZrLTR1M1JmZWM1TTdsUjgxNGNKOVd2dVJuRlQwN2VLcjN3WVM3TWZYSldB",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdFdJRk1sMEpGNy1zcWVxMUZjb2pHd1VYZGpGV1Ryankwam5pWnBiWUpqc1B3VEM4b2ZnbEZPTW1JdFBhYlQtMnNfeGc1LWFNV2FFTmpoY2s2Wk14d0RGMllYS2FPbFJQM01ZU3BUVExHa2gxQmlNN2ttTmEwMjJjS3B0ZTRJU3V5cjlBR3RIOVJNX2JoMkpOeHpUdk9CeG1LUXhIcUo3Y053d2k3LXpNZ0cwREREQk13LUtGOWw3QzFKbVNVZDc2ajVJZF9sUzB2cHhrX2k5TUU3OVpV",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LalAwMnEyWVV6WkJjYjBRSVVQSjdWUGRKcVRLSWN2UzFSancyeG1EMUhWc3Q3WjRhTUJiNVdwSVNwd0NuYWJSeWdpWG90Ri1nbl9XVGVJVWV1Q1RjSi1kS0tnSFB2enlpWUwzR1RIV0NjU0ZaVWZsY0Noaw",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRnp5WTQ3bS1nUFE2Mzlvb090SE5YZkI0TzBhQ1ViUF9yT0pUSmp4RkdFMXlrYmJLaVJHUmhLb1lYcnpEeElHUEZzUTBCQi14VWYza2tzdWVucmtHUGVSdDdoUlE1RG5hM0dEVWtZRHlYX3ozNzEzOUhmVXUwLS15ZXIzR0o2ZW9vNHAxalIwRy1Od1EzRWNjQkx3",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUk92V0hSdkl0Nl9Odmpuc21XY3NaeFJLTmptNlZuTTR4RGhwZEczMk9CTVpIMUo0WW1hSnh3Z0xYblRVSmFhUGl6eThPTlAybFNWb0RRT1F1VHJ5OUI5TzJ6U0xYZjVTNzhpdHNudUlEaGpja2xyMHhiNjd6bTRBdUZDRlY",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://hai.stanford.edu/news/the-jagged-edge-of-the-ai-boom",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOHhQcUVWVllIbHNwbUpJeVZZQmJIWDE1R1Vuc2FyVlUtY3Y2S2NKdUlRbkxNZlFNWHpyS3RwcVV5aUR1Qzk3ai0xQ2g4aWhrUVdkVm02b0E5UVloNjNYMVNCUl95MU9IeWZtYW9fMTRpVUZfd1FQM0RRcmo1eFFTR0d2RE1Rbm9fOWc",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWkNwREl2WXRuYkZiUElLck9WRHhoNXllX1V6Ri1IMVFiZF84WUVORlFINmgtNnlDYUJQdWcwM21lRWg2bnpObGpnRUdVRnVpOFR4aU5TcmphMEZsQ3ZaZXB6dXhKNE9wN2pmNW1jNDNQNmgxMV9SR2tsdzhGdU5aRHRTdTQyVjV2R041RGFiQXMzUQ",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NSk5lUFBQS251cV9qRUdkUThjMmMzVjZXODYtclBJX19LQnJ2Y2lIUGJwVTVsX2FpelBkc1lnQS1ZMEpSSGE4eU9Dc3BINlV3c2JwSWtqcXZNTnJBQ1R2Q2J6RFQ2TTlaS2xaN0hudFU",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkRZMEs5SmlsVzlZSGt6YTNZMjctRmxDajUzU0ZWdkw0OE9XbFhVT3pUT0RuRURuc3VUZnZUUzBaV05xTlZVaG54Tm9aNnZCT3B4YVg3R3JiOS1zV3ViNTllaERWeUZ6Q1NPWV9DWmYyZWZzQjRUdlkydUlaS3BCS0poWHo2WUQyTHlJdWl0RlFIZ1pkV2c",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGdzS3NfMl9rOUxmLUdoQTdaWTg2NkpZS3Y3c2trX1ZMVnZtdUIzUzZ5ZGplQ0k3ZmRIX0thejlsejVmRTlfVWlueGpobUtGY2F3MGEwMElwNE9UWEUwbWk1NzVmQTZDd0RpWmFtTW56eTJyWG5XVjl4bEcwS0d4UFQ5OC1uN19Pd2tzOWxuZm15ZHg1dS04SE40ZnA0SFE1TU5MVXhXcFBuY2VtOUdzNXRwX1E4Zw",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFJzTGRyQmJ0ZHUxQ2ZtTkgxYkl5WGhGT19HLTZ3Mk56a2k4bm82M0E5WXRTVW9CZjRBeEhtQ19LQlJCeDZobk9YYUlzMFl3c01kMVRlM0hYX0RqQ2FWamVtdmtCXzE3NEpiQ3JXM0w2YUExS0VxMW80dUxWZUJYYjRZemJ0VG1iM0dVcUhLZUpHcFJpcHNfbEM2V2tIZzVBZ2xKcVB0eHdnZk9DRVdWSklJNTAwUng1TkhqeWlvU3NvMHFBQzRMblpaRGRkZ0k",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdTc1bi0zdENqMGdVRlB3WWtKTkpxQk9IeWRoMXVzRndXX3RYa21GemRuMy1Qa0MycXVWMmRWaV9GX0FscmNiRmpicmJVQmlBWFU4a2N2LVoyc0VNcWZwejNfTzQ5eVRORE9qMzBJVXRGaDJnOFlDdDBub3AyX1lOSnV1TnI4RFRld0s1MWE4cmg3emxQTHdqMEJ2alBCTmdTYnlBT045U3VxMl96OGhYV3Z6bFAyUkdyRzhB",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV0dzWVdrOG1sU1dLRVFWTFFlRS13RlF3TnFPdU5FN3ZsY25LX3k4TjQzZlZWWUR0RUg4Z1ZweDNMUVpSTnBHSm9KVnpvbG5QREMxOHlLUE5UUlFYbFk0OWctVmppZVlnSnhHcmtvajFMNk85d1NPalFhNDV1c243RXVn",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hU002cjhiVUhvNFdQc2s3bnhMNzI5V3I2VHB6bk5HTE81ODBjcHREMjVYTlJJMEc1azlySFNta3dTd0Nqay1KN2xtMzJVbXBGN2lEWWg2WXA3Q0dZcV9tOG9ManBWdzhoV0FFVW04RUtacWpFbXc",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORFAwdl9EM2QtaFF6NThVSWJOaS12SXltNlI3TzcwaW5YakVDblEwN0txRTlfUE9SUURUV1kwUldObW82MWVoQkhKSzBvaXF2Zkw4cVpsOVRuRXN6QmU5SHJlX1h3OEFHc2dnWDlSRk55WVU1NlRYd3VRV09NVF9pTUpxOTNHZzQ",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU",
+      "date": "2026-12-28"
+    },
+    {
+      "key": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
+      "date": "2026-12-28"
     }
   ]
 }
