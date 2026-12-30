@@ -1,118 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://openai.com/index/enterprise-ai-in-2027",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://openai.com/index/dynamic-weird-machine-programming",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.19625",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.19882",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.19555",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.19734",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.19310",
-      "date": "2026-12-16"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "date": "2026-12-16"
-    },
-    {
       "key": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
       "date": "2026-12-17"
     },
@@ -1151,6 +1039,106 @@
     {
       "key": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDhsaVRmaDhHZnJuaFBEVUd3QXZLS09CZGdCSUd6T2lWdEViNUxfQnF0c1NFLTQ3TXdPd1QzU2w0ZXJVTFhqWGFXRmRfUjNxdlJCbU9xb2ZXU2J1Y3g2ZzVwcUhEeE80RmdRSG0yVDlxZUJCNERjX0JqZG0wcGpxV2NKbl9nOWdpaXdqRnV2RmtMQm5zSkp0LXc5ajROZG4zXy1LTkVtazBDUDNoaUlYaFZR",
       "date": "2026-12-29"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.wired.com/story/the-worst-hacks-of-2026",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.41689",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.41736",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.41743",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42224",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.43049",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42876",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42942",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42483",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42782",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42763",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42315",
+      "date": "2026-12-30"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.42621",
+      "date": "2026-12-30"
     }
   ]
 }
