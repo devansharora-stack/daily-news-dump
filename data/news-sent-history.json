@@ -1,110 +1,6 @@
 {
   "sent": [
     {
-      "key": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://openai.com/index/introducing-gpt-live-1-2",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/qodo",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://openai.com/index/faster-inference-with-etched",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.27320",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.27331",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.28362",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.27611",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://openai.com/index/human-oversight-of-ai-research",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.27983",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.27996",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.28321",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
-      "date": "2026-12-19"
-    },
-    {
-      "key": "https://arxiv.org/abs/2612.28144",
-      "date": "2026-12-19"
-    },
-    {
       "key": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
       "date": "2026-12-20"
     },
@@ -1131,6 +1027,106 @@
     {
       "key": "https://arxiv.org/abs/2612.48915",
       "date": "2027-01-01"
+    },
+    {
+      "key": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49247",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49572",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49931",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50914",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49782",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49771",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49614",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.51184",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49353",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49801",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50941",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49496",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50905",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.51092",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49854",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.49873",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50976",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50198",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50182",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50801",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.50363",
+      "date": "2027-01-02"
+    },
+    {
+      "key": "https://arxiv.org/abs/2612.47607",
+      "date": "2027-01-02"
     }
   ]
 }

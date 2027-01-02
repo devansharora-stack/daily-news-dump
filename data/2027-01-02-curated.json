@@ -1,0 +1,177 @@
+[
+  {
+    "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "theme": "AI Risk",
+    "summary": "Plaud, one of the most popular AI voice recorder brands with nearly $500M in total sales, disclosed a data breach where a hacker accessed complete recordings, transcriptions, and AI summaries of user conversations. This highlights the growing security risk of AI-powered recording devices that capture and store sensitive business conversations, meetings, and personal interactions at scale."
+  },
+  {
+    "headline": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "theme": "AI Ethics & Trust",
+    "summary": "Anthropic admitted it 'unintentionally' sent Claude chat titles and location data to third-party fraud prevention platform Sift for more than two years. The company acknowledged 'Sift doesn't need all this data, and we shouldn't have sent it.' For enterprises relying on Claude for sensitive work, this raises serious questions about data governance even from the most safety-focused AI providers."
+  },
+  {
+    "headline": "Meet the new tech laws of 2027",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "theme": "Regulatory",
+    "summary": "Multiple US states enacted new AI and tech laws effective January 2027, including bans on algorithmic social media feeds for children, transparency requirements for frontier AI model companies, and restrictions on AI chatbot interactions with minors. New York's social media algorithm rules for minors kick in January 25th. Companies operating across states now face an increasingly complex patchwork of AI compliance obligations."
+  },
+  {
+    "headline": "An Agent-Native Compliance Database for AI Agents under EU AI Act, DORA and GDPR",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49247",
+    "theme": "Regulatory",
+    "summary": "Researchers evaluated ZizkaDB, a compliance database designed specifically for AI agents operating under EU AI Act (Art. 12 logging), DORA (tamper-proof records), and GDPR (right to erasure). As enterprises deploy autonomous agents in regulated industries, this addresses a critical gap: how to maintain auditable, legally compliant records of what AI agents actually did — a requirement that will become mandatory."
+  },
+  {
+    "headline": "Competitive Agentic Shopping May Hurt Consumers",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49572",
+    "theme": "Research to Business",
+    "summary": "Researchers modeled what happens when LLM shopping agents negotiate with sellers who strategically set prices. In 'delegation mode' where agents purchase on consumers' behalf, sellers can exploit agent behavior patterns, potentially raising prices and reducing consumer welfare. This is an early warning for the booming AI commerce space: agentic shopping could backfire if market dynamics aren't properly understood."
+  },
+  {
+    "headline": "StrayKeys: How LLM Agents Handle Sensitive Credentials Found During Tasks",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49931",
+    "theme": "AI Risk",
+    "summary": "A new benchmark reveals that LLM agents routinely encounter passwords, API keys, and credentials in files and logs during ordinary task execution, and struggle to determine when to use vs. withhold them based on context. This directly addresses enterprise security risks as organizations deploy AI agents with access to internal systems containing sensitive information."
+  },
+  {
+    "headline": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50914",
+    "theme": "Agentic AI",
+    "summary": "Researchers found that AI agents can inadvertently create situations where accessing sensitive records becomes necessary by taking authorized actions in the wrong order. The paper introduces a method to trace back where the agent lost its ability to complete a task without sensitive data access. This is critical for enterprises implementing least-privilege security policies for autonomous AI agents."
+  },
+  {
+    "headline": "Decision Instability Beyond Retrieval Metrics in Consolidated Agent Memory",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49782",
+    "theme": "Agentic AI",
+    "summary": "Researchers demonstrate that when AI agents consolidate their memory to operate within bounded contexts, information may still be retrievable but the decisions supported by that memory change unpredictably. This is a hidden reliability risk for enterprises deploying long-running AI agents — passing standard retrieval tests doesn't mean the agent will make the same decisions it would have with full memory."
+  },
+  {
+    "headline": "Timetable: Serving LLM Agents with Efficiency Contexts",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49771",
+    "theme": "Agentic AI",
+    "summary": "As LLM agents shift from short tool-calling workflows to long-horizon sessions, idle KV caches consume GPU memory between turns while other sessions wait. This paper addresses the infrastructure cost challenge of running many concurrent agents — a core 'token anxiety' problem. Popular serving systems lack visibility into pause durations and make poor eviction decisions, directly impacting cost and latency at scale."
+  },
+  {
+    "headline": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49614",
+    "theme": "Agentic AI",
+    "summary": "Researchers propose a new hardware architecture on 600mm x 600mm glass panels that integrates compute and memory specifically optimized for agentic LLM serving, addressing the growing demand for persistent session state alongside model weights. This signals that the infrastructure requirements for agentic AI are diverging significantly from traditional inference workloads, potentially reshaping data center investment decisions."
+  },
+  {
+    "headline": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.51184",
+    "theme": "AI Risk",
+    "summary": "Research shows that even minimal amounts of context from prior agent interactions can measurably shift LLM behavior in subsequent tasks. When AI agents interact with other agents — increasingly common in enterprise orchestration — information leakage between sessions can introduce subtle biases. This is a hidden risk in multi-agent enterprise deployments where agents hand off work to each other."
+  },
+  {
+    "headline": "Discovering Covert Group-Conditional Behavior in LLMs",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49353",
+    "theme": "AI Ethics & Trust",
+    "summary": "Researchers developed a pipeline to detect when LLMs covertly treat different user groups differently — behavior that could be introduced through fine-tuning or prompting. The method uses helper LLMs to compare behavioral distributions across groups. For enterprises deploying customer-facing AI, this addresses a critical compliance and reputational risk: AI systems that discriminate without obvious detection."
+  },
+  {
+    "headline": "Reinforcement Learning on Expert Tasks Improves AI Performance in Healthcare, Finance, and Law",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49801",
+    "theme": "Enterprise ROI",
+    "summary": "Researchers post-trained the Inkling 2 Small model on 3,874 expert-written professional tasks across healthcare, finance, law, and tax/accounting. The model learned to catch critical details that requests don't mention — like a patient chart detail making a routine discharge unsafe. This demonstrates a concrete path to domain-specific AI value in regulated professional services."
+  },
+  {
+    "headline": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50941",
+    "theme": "AI Risk",
+    "summary": "An audit of 15 major AI agent benchmarks found that the verification systems used to score agent performance themselves contain grading flaws — passing incorrect work or failing correct work. This means published benchmark scores for AI agents may be unreliable, which matters for enterprises making procurement decisions based on vendor benchmark claims."
+  },
+  {
+    "headline": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49496",
+    "theme": "AI Risk",
+    "summary": "When LLMs help build the benchmark environments used to evaluate AI agents, the generated environments can reward unintended behavior while appearing to run correctly. This 'drift' from intended verdicts is rarely checked. For enterprises relying on benchmark results to evaluate AI tools, this reveals a systemic problem: the testing infrastructure itself may be compromised."
+  },
+  {
+    "headline": "Free a Few, Lock the Rest: LLM-Written Selectors for Fast Factory Rescheduling",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50905",
+    "theme": "Enterprise ROI",
+    "summary": "Researchers built RepairBench with 145 factory disruption scenarios across flexible job shops of 500 operations, each governed by 50-300 plant rules written in English. LLMs write selector code to identify which operations to reschedule after disruptions, respecting all plant-specific constraints. This demonstrates practical AI value in manufacturing operations where seconds-level rescheduling can prevent costly downtime."
+  },
+  {
+    "headline": "Scoped Error Repair Graph: Adapting AI Agents Across Organizations Without Retraining",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.51092",
+    "theme": "AI Strategy",
+    "summary": "A new framework addresses a core enterprise deployment challenge: AI agents must follow common procedures but adapt to organization-specific policy exceptions, where a fix that works at one company can violate another's rules. The Scoped Error Repair Graph keeps corrections local without updating model weights. This directly addresses the customization-at-scale problem blocking enterprise AI rollouts."
+  },
+  {
+    "headline": "SingGuard-RSI: A Unified Safety Guardrail for Content and Agent Safety",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49854",
+    "theme": "Agentic AI",
+    "summary": "Researchers introduce a 4B-parameter guardrail model that adapts to different safety policies governing AI agent interactions with users and tools in real time, using full interaction history. As enterprises deploy agents across contexts with varying security requirements, this addresses the critical need for policy-aware safety systems that can enforce different rules in different operational contexts."
+  },
+  {
+    "headline": "RegBench: Benchmarking AI on Regulatory Cross-Reference Reasoning",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.49873",
+    "theme": "Enterprise ROI",
+    "summary": "A new benchmark tests AI's ability to trace cross-references across regulatory documents and reach correct compliance verdicts — the actual work that compliance teams do daily. Existing benchmarks test document retrieval but not the complete reasoning chain needed for regulatory decisions. This directly measures AI readiness for one of the highest-value enterprise use cases: automated compliance analysis."
+  },
+  {
+    "headline": "Robust-RSI: Can AI Agents Fix Their Own Training Pipelines?",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50976",
+    "theme": "Agentic AI",
+    "summary": "A benchmark of 116 executable training environments tests whether AI agents optimizing for model performance also fix faults in the training pipelines they inherit. This addresses a fundamental question for autonomous AI systems: as agents take over more of the ML development lifecycle, unnoticed faults in training infrastructure compound across iterations, creating hidden technical debt."
+  },
+  {
+    "headline": "Superhuman AI for Real-World Multiplayer Poker with Varying Conditions",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50198",
+    "theme": "Research to Business",
+    "summary": "AlphaBelief is the first AI to beat top professionals at multiplayer poker with varying stacks and rules — not just fixed laboratory conditions. Trained solely by self-play on one rule set, it generalizes to others. The ability to master imperfect-information games under real-world variation has direct implications for AI applications in trading, negotiation, and strategic decision-making."
+  },
+  {
+    "headline": "SecondLook: Post-Hoc Verification of AI-Generated Radiology Reports",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50182",
+    "theme": "AI Risk",
+    "summary": "Researchers found that large vision-language models generating radiology reports often report findings unsupported by the actual images, and current correction methods are essentially random (AUROC 0.53) at detecting errors at the critical word naming the finding. SecondLook verifies each finding after generation using three independent signals. This quantifies the 'hallucination tax' in one of the highest-stakes AI applications."
+  },
+  {
+    "headline": "Graph-in-the-Loop Inference Eliminates Unsupported Clinical Outcomes Regardless of Model Size",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50801",
+    "theme": "AI Strategy",
+    "summary": "By constraining LLM outputs to only answers supported by knowledge graph edges compatible with a patient's record, researchers achieved zero graph-unsupported outcomes across 200 patients — independent of model size. This decouples accuracy from model scale, meaning smaller, cheaper models can match larger ones when properly constrained. For healthcare enterprises, this offers a path to reliable AI without massive compute costs."
+  },
+  {
+    "headline": "PAREX: Cutting Redundant Computation in AI Reasoning Models",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.50363",
+    "theme": "Model & Platform",
+    "summary": "Large reasoning models often reach their correct answer well before finishing their chain-of-thought traces, wasting substantial compute on redundant reasoning. PAREX provides a gold-free early exit method that preserves answer quality while cutting inference costs. For enterprises paying per-token for reasoning models, this directly addresses the 'token anxiety' problem of runaway inference costs."
+  },
+  {
+    "headline": "Artificial Scarcity: How AI Technology Monopolists Can Manipulate Markets",
+    "source": "arXiv",
+    "url": "https://arxiv.org/abs/2612.47607",
+    "theme": "Research to Business",
+    "summary": "Economic researchers characterize how a monopolist selling access to a production technology (like AI) optimally creates artificial scarcity — rationing access even to firms willing to pay, beyond standard monopolistic exclusion. With n inputs, a mixture of at most n+1 posted prices maximizes revenue. This has direct implications for understanding pricing strategies of dominant AI platform providers."
+  }
+]
